@@ -1,0 +1,2197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hán Cổ 1 - Câu 2: Lục Thư (75 Chữ) | Vũ Trụ Ôn Thi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #050714;
+      --glass: rgba(15, 22, 48, 0.7);
+      --glass-border: rgba(148, 179, 255, 0.22);
+      --accent-cyan: #38bdf8;
+      --accent-purple: #a78bfa;
+      --accent-gold: #fbbf24;
+      --accent-green: #34d399;
+      --accent-red: #fb7185;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --hanzi-font: 'Noto Serif TC', 'KaiTi', 'PMingLiU', 'Songti SC', serif;
+      --ui-font: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+
+      /* 6 Luc Thu Colors */
+      --c1: #38bdf8; /* Tượng hình */
+      --c2: #fbbf24; /* Chỉ sự */
+      --c3: #34d399; /* Hội ý */
+      --c4: #a78bfa; /* Hình thanh */
+      --c5: #fb7185; /* Chuyển chú */
+      --c6: #f97316; /* Giả tá */
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--ui-font);
+      color: var(--text-main);
+      background: var(--bg-deep);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.55;
+    }
+
+    #cosmos {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .nebula-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 60% 50% at 15% 20%, rgba(109, 40, 217, 0.28), transparent 70%),
+        radial-gradient(ellipse 55% 45% at 85% 25%, rgba(14, 165, 233, 0.22), transparent 70%),
+        radial-gradient(ellipse 50% 55% at 50% 90%, rgba(217, 70, 239, 0.16), transparent 75%);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    header {
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand h1 {
+      font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+      font-weight: 700;
+      background: linear-gradient(90deg, #e0f2fe, #c4b5fd, #fde68a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.3px;
+    }
+
+    .brand p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .stat-pill strong { color: var(--accent-gold); font-size: 0.96rem; }
+    .stat-pill.green strong { color: var(--accent-green); }
+    .stat-pill.cyan strong { color: var(--accent-cyan); }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .tab-btn {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-muted);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .tab-btn:hover {
+      background: rgba(167, 139, 250, 0.16);
+      color: #fff;
+      border-color: rgba(167, 139, 250, 0.4);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.28), rgba(167, 139, 250, 0.34));
+      color: #fff;
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.25);
+    }
+
+    .panel { display: none; animation: fadeIn 0.28s ease; }
+    .panel.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 34px rgba(0, 0, 0, 0.38);
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    input[type="text"], select {
+      background: rgba(5, 9, 24, 0.75);
+      border: 1px solid rgba(148, 179, 255, 0.28);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input[type="text"]:focus, select:focus {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
+    }
+
+    .search-input { flex: 1 1 230px; }
+
+    .btn {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn:hover:not(:disabled) { background: rgba(255, 255, 255, 0.16); transform: translateY(-1px); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #7c3aed);
+      border-color: rgba(196, 181, 253, 0.45);
+      box-shadow: 0 4px 18px rgba(124, 58, 237, 0.35);
+    }
+    .btn-primary:hover:not(:disabled) { filter: brightness(1.12); }
+
+    .btn-success { background: rgba(16, 185, 129, 0.22); border-color: var(--accent-green); color: #a7f3d0; }
+    .btn-warn { background: rgba(251, 191, 36, 0.18); border-color: var(--accent-gold); color: #fde68a; }
+    .btn-danger { background: rgba(244, 63, 94, 0.18); border-color: var(--accent-red); color: #fecdd3; }
+
+    .hanzi { font-family: var(--hanzi-font); }
+
+    /* Category Badges */
+    .cat-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 99px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+    .cat-1 { background: rgba(56, 189, 248, 0.18); border-color: rgba(56, 189, 248, 0.5); color: #7dd3fc; }
+    .cat-2 { background: rgba(251, 191, 36, 0.18); border-color: rgba(251, 191, 36, 0.5); color: #fde68a; }
+    .cat-3 { background: rgba(52, 211, 153, 0.18); border-color: rgba(52, 211, 153, 0.5); color: #6ee7b7; }
+    .cat-4 { background: rgba(167, 139, 250, 0.2); border-color: rgba(167, 139, 250, 0.55); color: #ddd6fe; }
+    .cat-5 { background: rgba(251, 113, 133, 0.18); border-color: rgba(251, 113, 133, 0.5); color: #fda4af; }
+    .cat-6 { background: rgba(249, 115, 22, 0.2); border-color: rgba(249, 115, 22, 0.55); color: #fdba74; }
+
+    .dual-tag {
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 99px;
+      background: rgba(251, 191, 36, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+      font-weight: 600;
+    }
+
+    /* Theory Grid */
+    .theory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .theory-card {
+      background: rgba(8, 13, 32, 0.72);
+      border: 1px solid rgba(148, 179, 255, 0.2);
+      border-top-width: 3px;
+      border-radius: 16px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .theory-card h3 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.05rem;
+    }
+
+    .theory-def { font-size: 0.9rem; color: #e2e8f0; }
+
+    .theory-ex {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      color: #cbd5e1;
+    }
+
+    .theory-ex ul { padding-left: 18px; margin-top: 4px; }
+    .theory-ex li { margin-bottom: 4px; }
+
+    .char-preview-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .mini-char {
+      font-family: var(--hanzi-font);
+      font-size: 1.12rem;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: 2px 8px;
+      color: #fff;
+    }
+
+    .tip-box {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(251, 191, 36, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      font-size: 0.9rem;
+    }
+
+    /* Library Grid */
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+      gap: 12px;
+    }
+
+    .vocab-item {
+      background: rgba(8, 13, 32, 0.68);
+      border: 1px solid rgba(148, 179, 255, 0.16);
+      border-radius: 15px;
+      padding: 14px 16px;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .vocab-item:hover {
+      border-color: rgba(56, 189, 248, 0.5);
+      transform: translateY(-2px);
+      background: rgba(14, 22, 52, 0.82);
+    }
+
+    .vocab-item.learned { border-color: rgba(52, 211, 153, 0.45); }
+    .vocab-item.starred { box-shadow: inset 0 0 0 1px rgba(251, 191, 36, 0.45); }
+
+    .vocab-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .vocab-hanzi {
+      font-size: 2.35rem;
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 0 16px rgba(56, 189, 248, 0.32);
+      line-height: 1.15;
+    }
+
+    .vocab-hv {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+    }
+
+    .maskable { cursor: pointer; transition: opacity 0.15s; }
+    .maskable.masked {
+      background: rgba(148, 163, 184, 0.24) !important;
+      border-color: transparent !important;
+      color: transparent !important;
+      border-radius: 8px;
+      user-select: none;
+    }
+
+    .vocab-meaning { font-size: 0.88rem; color: #e2e8f0; }
+    .vocab-explain { font-size: 0.82rem; color: #94a3b8; margin-top: 2px; }
+
+    .vocab-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 4px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .icon-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-muted);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.18s;
+    }
+    .icon-btn:hover { color: #fff; border-color: rgba(255, 255, 255, 0.3); }
+    .icon-btn.on-green { background: rgba(52, 211, 153, 0.2); border-color: var(--accent-green); color: #a7f3d0; }
+    .icon-btn.on-gold { background: rgba(251, 191, 36, 0.2); border-color: var(--accent-gold); color: #fde68a; }
+
+    /* Flashcards */
+    .fc-stage { perspective: 1200px; max-width: 620px; margin: 18px auto; }
+
+    .fc-card {
+      width: 100%;
+      min-height: 350px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+    .fc-card.flipped { transform: rotateY(180deg); }
+
+    .fc-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: linear-gradient(155deg, rgba(20, 29, 68, 0.92), rgba(9, 13, 35, 0.95));
+      border: 1px solid rgba(148, 179, 255, 0.32);
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 0 40px rgba(56, 189, 248, 0.08);
+    }
+
+    .fc-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(155deg, rgba(31, 20, 68, 0.92), rgba(10, 16, 40, 0.95));
+      border-color: rgba(167, 139, 250, 0.45);
+    }
+
+    .fc-hanzi {
+      font-size: clamp(3.8rem, 9vw, 5.2rem);
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 0 28px rgba(56, 189, 248, 0.48);
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    .fc-hv {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      margin: 10px 0 6px;
+    }
+
+    .fc-meaning { font-size: 1rem; color: #f1f5f9; font-weight: 600; margin-bottom: 8px; }
+    .fc-explain { font-size: 0.9rem; color: #cbd5e1; max-width: 480px; }
+
+    .fc-meta {
+      position: absolute;
+      top: 16px;
+      left: 20px;
+      right: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .fc-hint {
+      position: absolute;
+      bottom: 14px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .fc-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    /* Quiz */
+    .quiz-box { max-width: 760px; margin: 0 auto; }
+
+    .quiz-prompt-card {
+      text-align: center;
+      padding: 26px 20px;
+      background: rgba(7, 11, 28, 0.72);
+      border: 1px solid rgba(148, 179, 255, 0.25);
+      border-radius: 18px;
+      margin-bottom: 18px;
+    }
+
+    .quiz-question-big {
+      font-size: clamp(3rem, 7vw, 4.4rem);
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 0 22px rgba(167, 139, 250, 0.45);
+      margin: 8px 0;
+      line-height: 1.2;
+    }
+
+    .quiz-sub { font-size: 0.92rem; color: var(--text-muted); }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .options-grid.six-cols { grid-template-columns: repeat(3, 1fr); }
+
+    @media (max-width: 640px) {
+      .options-grid, .options-grid.six-cols { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .opt-btn {
+      background: rgba(15, 23, 54, 0.82);
+      border: 1px solid rgba(148, 179, 255, 0.24);
+      color: #f8fafc;
+      padding: 15px 16px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .opt-btn.correct { background: rgba(16, 185, 129, 0.28); border-color: var(--accent-green); color: #d1fae5; }
+    .opt-btn.wrong { background: rgba(244, 63, 94, 0.26); border-color: var(--accent-red); color: #ffe4e6; }
+
+    .opt-key {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+
+    .guess-form { display: flex; gap: 10px; flex-wrap: wrap; }
+    .guess-form input { flex: 1 1 220px; font-size: 1.05rem; padding: 13px 16px; }
+
+    .feedback-banner {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      font-size: 0.94rem;
+      display: none;
+    }
+    .feedback-banner.show { display: block; }
+    .feedback-banner.ok { background: rgba(16, 185, 129, 0.18); border: 1px solid var(--accent-green); color: #d1fae5; }
+    .feedback-banner.bad { background: rgba(244, 63, 94, 0.18); border: 1px solid var(--accent-red); color: #ffe4e6; }
+
+    /* EXAM SORTING BOARD (CÂU 2: 75 CHỮ -> 6 NHÓM) */
+    .exam-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      background: rgba(8, 12, 32, 0.8);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 14px;
+      margin-bottom: 16px;
+    }
+
+    .timer-badge {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pool-box {
+      background: rgba(7, 11, 28, 0.78);
+      border: 1px solid rgba(148, 179, 255, 0.28);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .pool-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .chips-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      min-height: 44px;
+    }
+
+    .hz-chip {
+      font-family: var(--hanzi-font);
+      font-size: 1.45rem;
+      font-weight: 700;
+      min-width: 46px;
+      height: 46px;
+      padding: 0 10px;
+      border-radius: 12px;
+      background: rgba(20, 30, 68, 0.9);
+      border: 1px solid rgba(148, 179, 255, 0.34);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.16s ease;
+      position: relative;
+    }
+
+    .hz-chip:hover {
+      border-color: var(--accent-cyan);
+      transform: translateY(-2px);
+      background: rgba(56, 189, 248, 0.2);
+    }
+
+    .hz-chip.selected {
+      background: linear-gradient(135deg, #0284c7, #7c3aed);
+      border-color: #fde68a;
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.6);
+      transform: scale(1.08);
+    }
+
+    .hz-chip.graded-ok {
+      background: rgba(16, 185, 129, 0.25);
+      border-color: var(--accent-green);
+      color: #d1fae5;
+      cursor: default;
+    }
+
+    .hz-chip.graded-wrong {
+      background: rgba(244, 63, 94, 0.25);
+      border-color: var(--accent-red);
+      color: #fecdd3;
+      cursor: default;
+    }
+
+    .hz-chip.graded-missing {
+      background: rgba(251, 191, 36, 0.14);
+      border: 1px dashed var(--accent-gold);
+      color: #fde68a;
+      cursor: default;
+    }
+
+    .chip-sub-fix {
+      font-family: var(--ui-font);
+      font-size: 0.65rem;
+      font-weight: 700;
+      margin-left: 4px;
+      opacity: 0.95;
+    }
+
+    .buckets-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .buckets-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 580px) {
+      .buckets-grid { grid-template-columns: 1fr; }
+    }
+
+    .bucket {
+      background: rgba(8, 13, 34, 0.78);
+      border: 1px solid rgba(148, 179, 255, 0.22);
+      border-top-width: 3px;
+      border-radius: 16px;
+      padding: 14px;
+      min-height: 155px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .bucket:hover {
+      background: rgba(18, 28, 64, 0.85);
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.14);
+    }
+
+    .bucket.drag-over {
+      background: rgba(56, 189, 248, 0.16);
+      transform: scale(1.01);
+    }
+
+    .bucket-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .bucket-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .kbd-key {
+      font-size: 0.72rem;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+    }
+
+    .bucket-count {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .bucket .hz-chip {
+      font-size: 1.28rem;
+      min-width: 40px;
+      height: 40px;
+      padding: 0 8px;
+    }
+
+    .score-hero {
+      text-align: center;
+      padding: 22px;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.18), rgba(124, 58, 237, 0.24));
+      border: 1px solid rgba(196, 181, 253, 0.4);
+      border-radius: 18px;
+      margin-bottom: 18px;
+    }
+
+    .score-hero .big-score {
+      font-size: 2.7rem;
+      font-weight: 800;
+      color: var(--accent-gold);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--text-muted);
+    }
+
+    .pill-info {
+      display: inline-block;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 99px;
+      background: rgba(167, 139, 250, 0.18);
+      border: 1px solid rgba(167, 139, 250, 0.35);
+      color: #ddd6fe;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cosmos"></canvas>
+  <div class="nebula-overlay"></div>
+
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div class="brand">
+          <h1>✦ HÁN CỔ 1 — CÂU 2: LỤC THƯ (75 CHỮ HÁN)</h1>
+          <p>Không gian vũ trụ ôn tập Lý thuyết • 75 chữ Lục thư • Đố từ • Thi thử xếp 6 nhóm chuẩn đề (20 điểm)</p>
+        </div>
+        <div class="stats-bar">
+          <div class="stat-pill green">Đã thuộc: <strong id="stat-learned">0</strong>/75</div>
+          <div class="stat-pill">Cần ôn: <strong id="stat-starred">0</strong></div>
+          <div class="stat-pill cyan">Điểm thi cao nhất: <strong id="stat-best">—</strong></div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs">
+        <button class="tab-btn active" data-tab="theory">📖 Lý thuyết Lục thư</button>
+        <button class="tab-btn" data-tab="library">📚 Bảng 75 chữ</button>
+        <button class="tab-btn" data-tab="flashcards">🃏 Flashcard 3D</button>
+        <button class="tab-btn" data-tab="quiz">🎯 Đố từ &amp; Phân loại</button>
+        <button class="tab-btn" data-tab="exam">📝 Thi thử Câu 2 (20đ)</button>
+      </nav>
+    </header>
+
+    <!-- TAB 1: THEORY -->
+    <section id="tab-theory" class="panel active">
+      <div class="card">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+          <div>
+            <h2 style="font-size:1.3rem;">🌌 Tổng quan Câu 2: Xác định cấu tạo Lục thư</h2>
+            <p style="color:var(--text-muted); font-size:0.9rem; margin-top:2px;">
+              <strong>1 câu lớn — 20 điểm</strong> • Đề thi cho <strong>75 Hán tự</strong>, thí sinh xếp vào đúng <strong>6 loại Lục thư</strong>.
+            </p>
+          </div>
+          <button class="btn btn-primary" onclick="switchTab('exam')">🚀 Vào thi thử xếp 75 chữ ngay</button>
+        </div>
+
+        <div class="theory-grid" id="theory-grid"></div>
+
+        <div class="tip-box">
+          <strong>⚠️ ĐẶC BIỆT LƯU Ý — 5 CHỮ XUẤT HIỆN Ở 2 NHÓM TRONG ĐỀ THI:</strong>
+          <div style="margin-top:8px; display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:8px; color:#f1f5f9; font-size:0.86rem;">
+            <div>• <strong class="hanzi" style="font-size:1.15rem;">日</strong>: <em>Tượng hình</em> (Mặt trời) + <em>Chuyển chú</em> (Ngày)</div>
+            <div>• <strong class="hanzi" style="font-size:1.15rem;">月</strong>: <em>Tượng hình</em> (Mặt trăng) + <em>Chuyển chú</em> (Tháng)</div>
+            <div>• <strong class="hanzi" style="font-size:1.15rem;">上</strong>: <em>Chỉ sự</em> (Thượng - Trên) + <em>Chuyển chú</em> (Thướng - Đi lên)</div>
+            <div>• <strong class="hanzi" style="font-size:1.15rem;">下</strong>: <em>Chỉ sự</em> (Hạ - Dưới) + <em>Chuyển chú</em> (Há - Đi xuống)</div>
+            <div>• <strong class="hanzi" style="font-size:1.15rem;">好</strong>: <em>Hội ý</em> (Hảo - Tốt, đẹp) + <em>Giả tá</em> (Hiếu - Yêu thích)</div>
+          </div>
+          <p style="margin-top:10px; color:#cbd5e1; font-size:0.85rem;">
+            <strong>💡 Mẹo nhớ nhanh 14 chữ Hình thanh:</strong> Tất cả 14 chữ trong danh sách đều thuộc đúng 2 họ âm thanh:
+            <strong>Họ Hồ 胡 (7 chữ):</strong> <span class="hanzi">胡 湖 煳 瑚 糊 葫 蝴</span> và
+            <strong>Họ Thanh 青 (7 chữ):</strong> <span class="hanzi">青 清 請 睛 精 情 晴</span>.
+          </p>
+        </div>
+
+        <div style="margin-top:16px; display:flex; justify-content:flex-end;">
+          <button class="btn btn-danger" id="btn-reset-progress">🗑️ Đặt lại tiến độ đã lưu</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: LIBRARY 75 -->
+    <section id="tab-library" class="panel">
+      <div class="card">
+        <div class="controls-row">
+          <input type="text" id="lib-search" class="search-input" placeholder="Tìm chữ Hán, Hán Việt, nghĩa hoặc giải thích..." />
+          <select id="lib-filter">
+            <option value="all">Tất cả 75 chữ</option>
+            <option value="1">1. Tượng hình (21 chữ)</option>
+            <option value="2">2. Chỉ sự (5 chữ)</option>
+            <option value="3">3. Hội ý (23 chữ)</option>
+            <option value="4">4. Hình thanh (14 chữ)</option>
+            <option value="5">5. Chuyển chú (6 chữ)</option>
+            <option value="6">6. Giả tá (6 chữ)</option>
+            <option value="dual">⚠ 5 chữ xuất hiện ở 2 nhóm (10 mục)</option>
+            <option value="unlearned">Chưa thuộc</option>
+            <option value="learned">Đã thuộc</option>
+            <option value="starred">Đánh dấu cần ôn ★</option>
+          </select>
+          <button class="btn" id="btn-toggle-mask">👁️ Ẩn Lục thư &amp; Hán Việt</button>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:14px; font-size:0.85rem; color:var(--text-muted);">
+          <span id="lib-count">Hiển thị 75 / 75 chữ</span>
+          <span>Mẹo: Khi bật chế độ ẩn, bấm trực tiếp vào nhãn mờ để tự kiểm tra từng chữ.</span>
+        </div>
+        <div id="vocab-grid" class="vocab-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: FLASHCARDS 3D -->
+    <section id="tab-flashcards" class="panel">
+      <div class="card">
+        <div class="controls-row" style="justify-content:space-between;">
+          <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+            <select id="fc-deck">
+              <option value="all">Toàn bộ 75 thẻ</option>
+              <option value="1">1. Tượng hình (21)</option>
+              <option value="2">2. Chỉ sự (5)</option>
+              <option value="3">3. Hội ý (23)</option>
+              <option value="4">4. Hình thanh (14)</option>
+              <option value="5">5. Chuyển chú (6)</option>
+              <option value="6">6. Giả tá (6)</option>
+              <option value="dual">⚠ 5 chữ trùng 2 nhóm</option>
+              <option value="unlearned">Chỉ thẻ chưa thuộc</option>
+              <option value="starred">Chỉ thẻ đánh dấu ★</option>
+            </select>
+            <button class="btn" id="fc-shuffle">🔀 Trộn thẻ</button>
+          </div>
+          <span class="pill-info" id="fc-progress">Thẻ 1 / 75</span>
+        </div>
+
+        <div class="fc-stage">
+          <div class="fc-card" id="fc-card">
+            <div class="fc-face fc-front">
+              <div class="fc-meta">
+                <span id="fc-front-id">#1</span>
+                <span id="fc-front-dual"></span>
+              </div>
+              <div class="fc-hanzi hanzi" id="fc-hanzi">田</div>
+              <div id="fc-front-cue" style="font-size:0.95rem; color:#cbd5e1;"></div>
+              <div class="fc-hint">Bấm vào thẻ hoặc phím Space để lật xem nhóm Lục thư &amp; giải thích</div>
+            </div>
+            <div class="fc-face fc-back">
+              <div class="fc-meta">
+                <span id="fc-back-id">#1</span>
+                <span id="fc-back-hanzi" class="hanzi" style="font-size:1.3rem; color:#fff;">田</span>
+              </div>
+              <div id="fc-cat-badge"></div>
+              <div class="fc-hv" id="fc-hv">Điền</div>
+              <div class="fc-meaning" id="fc-meaning">Ruộng</div>
+              <div class="fc-explain" id="fc-explain">Ruộng chia ô vuông – mô phỏng ruộng canh tác.</div>
+              <div class="fc-hint">Phím ← / → chuyển thẻ • Phím 1: Cần ôn • Phím 2: Đã thuộc</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fc-controls">
+          <button class="btn" id="fc-prev">← Trước</button>
+          <button class="btn btn-warn" id="fc-star">☆ Đánh dấu cần ôn</button>
+          <button class="btn btn-success" id="fc-learned">✓ Đã thuộc</button>
+          <button class="btn btn-primary" id="fc-next">Tiếp →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: WORD QUIZ -->
+    <section id="tab-quiz" class="panel">
+      <div class="card">
+        <div class="controls-row" style="justify-content:space-between;">
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <select id="quiz-mode">
+              <option value="classify">Đố Lục thư: Nhìn Chữ Hán → Chọn 1 trong 6 loại (Phím 1–6)</option>
+              <option value="mc-hz-hv">Trắc nghiệm: Chữ Hán → Hán Việt &amp; Nghĩa</option>
+              <option value="mc-exp-hz">Đố cấu tạo: Đọc Giải thích → Chọn Chữ Hán</option>
+              <option value="type-hz-hv">Đố gõ từ: Nhìn Chữ Hán → Gõ Hán Việt</option>
+            </select>
+            <select id="quiz-scope">
+              <option value="all">Toàn bộ 75 chữ</option>
+              <option value="dual">Chỉ 5 chữ xuất hiện 2 nhóm</option>
+              <option value="starred">Chỉ chữ đánh dấu ★</option>
+              <option value="unlearned">Chỉ chữ chưa thuộc</option>
+            </select>
+            <button class="btn btn-primary" id="quiz-new">↻ Đổi câu</button>
+          </div>
+          <div style="display:flex; gap:12px; align-items:center; font-size:0.9rem;">
+            <span>Chuỗi đúng: <strong id="quiz-streak" style="color:var(--accent-gold);">0</strong> 🔥</span>
+            <span>Đúng: <strong id="quiz-score" style="color:var(--accent-green);">0/0</strong></span>
+          </div>
+        </div>
+
+        <div class="quiz-box">
+          <div class="quiz-prompt-card">
+            <div class="quiz-sub" id="quiz-label">Chữ Hán này thuộc loại nào trong Lục thư?</div>
+            <div class="quiz-question-big hanzi" id="quiz-question">田</div>
+            <div class="quiz-sub" id="quiz-extra"></div>
+          </div>
+
+          <div id="quiz-mc-area" class="options-grid"></div>
+
+          <div id="quiz-type-area" style="display:none;">
+            <form class="guess-form" id="quiz-type-form">
+              <input type="text" id="quiz-type-input" placeholder="Nhập âm Hán Việt (vd: Điền)..." autocomplete="off" />
+              <button type="submit" class="btn btn-primary">Kiểm tra</button>
+              <button type="button" class="btn" id="quiz-hint-btn">💡 Gợi ý nghĩa</button>
+            </form>
+          </div>
+
+          <div id="quiz-feedback" class="feedback-banner"></div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:16px; flex-wrap:wrap; gap:10px;">
+            <button class="btn btn-warn" id="quiz-star-cur">★ Lưu chữ này vào Cần ôn</button>
+            <button class="btn btn-primary" id="quiz-next-btn" style="display:none;">Câu tiếp theo (Enter) →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: MOCK EXAM (SORT 75 CHARS INTO 6 CATEGORIES) -->
+    <section id="tab-exam" class="panel">
+      <div class="card">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px;">
+          <div>
+            <h2 style="font-size:1.25rem;">📝 Thi thử Câu 2: Xếp chữ Hán vào 6 loại Lục thư (20 điểm)</h2>
+            <p style="font-size:0.88rem; color:var(--text-muted);">
+              Chọn chữ đang sáng (tự động chọn chữ đầu tiên) rồi <strong>bấm vào 1 trong 6 ô nhóm</strong>, hoặc <strong>nhấn phím 1–6</strong>, hoặc <strong>kéo thả</strong>. Bấm chữ trong ô để trả lại kho.
+            </p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <select id="exam-size">
+              <option value="75">Đề chuẩn Full 75 chữ (20 phút)</option>
+              <option value="30">Luyện nhanh 30 chữ ngẫu nhiên (8 phút)</option>
+              <option value="focus">Chuyên đề Cần ôn / Chưa thuộc</option>
+            </select>
+            <button class="btn btn-primary" id="btn-start-exam">🚀 Bắt đầu làm bài</button>
+          </div>
+        </div>
+
+        <div id="exam-intro" class="empty-state">
+          <p style="font-size:1.05rem; color:#e2e8f0; margin-bottom:8px;">Mô phỏng 100% dạng đề Câu 2 — Xếp 75 Hán tự thành 6 nhóm Lục thư</p>
+          <p>Hỗ trợ chấm chính xác cả 5 chữ xuất hiện 2 lần (<strong>日, 月, 上, 下, 好</strong>): chỉ cần bạn xếp mỗi chữ vào đủ 2 nhóm tương ứng là đạt trọn điểm!</p>
+        </div>
+
+        <div id="exam-active-area" style="display:none;">
+          <div class="exam-header-bar">
+            <div>Đã xếp: <strong id="exam-placed" style="color:var(--accent-cyan);">0</strong> / <span id="exam-total">75</span> chữ</div>
+            <div class="timer-badge">⏱ <span id="exam-timer">20:00</span></div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <button class="btn" id="btn-exam-clear">↩ Hoàn tác hết</button>
+              <button class="btn btn-success" id="btn-submit-exam">✓ Nộp bài &amp; Chấm điểm</button>
+            </div>
+          </div>
+
+          <div id="exam-result-box" style="display:none;" class="score-hero"></div>
+
+          <div class="pool-box" id="exam-pool-box">
+            <div class="pool-header">
+              <span><strong>Kho chữ chưa xếp</strong> (<span id="pool-remain">75</span> chữ) — Chữ đang chọn: <strong id="active-char-label" class="hanzi" style="color:var(--accent-gold); font-size:1.15rem;">—</strong></span>
+              <span>Phím tắt: <strong>1</strong> Tượng hình • <strong>2</strong> Chỉ sự • <strong>3</strong> Hội ý • <strong>4</strong> Hình thanh • <strong>5</strong> Chuyển chú • <strong>6</strong> Giả tá</span>
+            </div>
+            <div id="exam-pool" class="chips-wrap"></div>
+          </div>
+
+          <div id="exam-buckets" class="buckets-grid"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // =========================================================
+    // 1. CATEGORIES & THEORY DATA
+    // =========================================================
+    const CATEGORIES = [
+      {
+        id: 1,
+        name: "Tượng hình",
+        color: "#38bdf8",
+        cls: "cat-1",
+        countExpected: 21,
+        def: "Vẽ mô phỏng các vật cụ thể, vẽ lại đời thật — thấy cái gì thì vẽ lại cái đấy.",
+        examples: [
+          "Mô phỏng thiên nhiên & sự vật: 日 (mặt trời), 月 (mặt trăng), 山 (ba đỉnh núi), 水 (dòng nước), 木 (cây có thân, cành), 田 (ruộng chia ô vuông)..."
+        ]
+      },
+      {
+        id: 2,
+        name: "Chỉ sự",
+        color: "#fbbf24",
+        cls: "cat-2",
+        countExpected: 5,
+        def: "Từ những chữ tượng hình hoặc nét cơ bản, thêm kí hiệu vào để chỉ cụ thể vị trí hoặc khái niệm trừu tượng muốn nói.",
+        examples: [
+          "Số đếm cơ bản: 一 (1 nét), 二 (2 nét), 三 (3 nét).",
+          "Chỉ vị trí: 上 (nét trên chỉ vị trí cao hơn), 下 (nét dưới chỉ vị trí thấp hơn)."
+        ]
+      },
+      {
+        id: 3,
+        name: "Hội ý",
+        color: "#34d399",
+        cls: "cat-3",
+        countExpected: 23,
+        def: "Ghép nghĩa của 2 (hoặc nhiều) thành phần lại với nhau để tạo ra một ý nghĩa mới.",
+        examples: [
+          "安 (An): Nữ 女 (phụ nữ) ở dưới Miên 宀 (mái nhà) → trong nhà có phụ nữ chăm lo thì yên ổn.",
+          "好 (Hảo): Bên trái bộ Nữ 女 (mẹ) + bên phải chữ Tử 子 (con) → mẹ gần con là điều tốt đẹp nhất.",
+          "明 (Minh): Nhật 日 (mặt trời) + Nguyệt 月 (mặt trăng) → sáng sủa, rõ ràng."
+        ]
+      },
+      {
+        id: 4,
+        name: "Hình thanh",
+        color: "#a78bfa",
+        cls: "cat-4",
+        countExpected: 14,
+        def: "Chiếm ~80% chữ Hán. Một chữ gồm 2 phần: 1 phần biểu nghĩa (hình phù) và 1 phần biểu âm đọc (thanh phù).",
+        examples: [
+          "Họ 青 (Thanh): 情 (tình cảm), 晴 (tạnh mưa, trời trong sáng), 睛 (con ngươi, mắt), 精 (gạo giã trắng, thuần, sạch, tinh luyện), 菁 (vu tinh), 清 (trong sạch), 請 (thỉnh cầu).",
+          "Họ 胡 (Hồ): 胡, 湖 (hồ nước), 煳 (khét, cháy), 瑚 (san hô), 糊 (hồ đồ), 葫 (quả bầu), 蝴 (hồ điệp)."
+        ]
+      },
+      {
+        id: 5,
+        name: "Chuyển chú",
+        color: "#fb7185",
+        cls: "cat-5",
+        countExpected: 6,
+        def: "Mở rộng nghĩa gốc: từ nghĩa chính của một chữ suy ra nghĩa tương quan (có thể kèm đổi âm đọc).",
+        examples: [
+          "日 (Nhật): mặt trời → chuyển thành nghĩa “ngày”.",
+          "月 (Nguyệt): mặt trăng → chuyển thành nghĩa “tháng”.",
+          "上 (Thượng: ở trên) → “đi lên”, đọc là “thướng”; 下 (Hạ: ở dưới) → “đi xuống”, đọc là “há”.",
+          "少 (Thiểu → Thiếu); 中 (Trúng → Trung)."
+        ]
+      },
+      {
+        id: 6,
+        name: "Giả tá",
+        color: "#f97316",
+        cls: "cat-6",
+        countExpected: 6,
+        def: "Tạo/dùng chữ Hán bằng cách mượn âm đọc sẵn có để ghi khái niệm khác.",
+        examples: [
+          "長 (trường: dài) → 長 (trưởng: lớn, trưởng thành).",
+          "好 (hảo: tốt) → 好 (hiếu: yêu thích, hiếu học).",
+          "和 (hòa: hòa hợp) → 和 (họa: xướng họa).",
+          "令 (lệnh: hiệu lệnh) → 令 (lệnh: huyện lệnh).",
+          "道 (con đường → đạo đức); 離 (tên chim → ly biệt)."
+        ]
+      }
+    ];
+
+    const CAT_MAP = Object.fromEntries(CATEGORIES.map(c => [c.id, c]));
+
+    // =========================================================
+    // 2. COMPLETE DATASET: ALL 75 LUC THU CHARACTERS
+    // =========================================================
+    const RAW_DATA = [
+      // 1. Tượng hình (1 - 21)
+      [1, "田", 1, "Điền", "Ruộng", "Ruộng chia ô vuông – mô phỏng ruộng canh tác."],
+      [2, "電", 1, "Điện", "Điện lực, sét", "Mưa giông tạo sấm sét."],
+      [3, "禾", 1, "Hòa", "Lúa, cây lúa", "Hình cây lúa trổ bông."],
+      [4, "火", 1, "Hỏa", "Lửa", "Hình ngọn lửa bốc cháy."],
+      [5, "口", 1, "Khẩu", "Miệng, lời nói", "Mô phỏng hình cái miệng, khung tròn/ô vuông."],
+      [6, "气", 1, "Khí", "Khí, hơi", "Hơi nước bay lên."],
+      [7, "金", 1, "Kim", "Vàng, kim loại", "Hình tượng kim loại tỏa sáng → vàng, kim loại."],
+      [8, "米", 1, "Mễ", "Gạo", "Mô phỏng hạt gạo đã xay."],
+      [9, "木", 1, "Mộc", "Cây, gỗ", "Hình cây có thân, cành."],
+      [10, "玉", 1, "Ngọc", "Đá quý, ngọc", "Hình khối ngọc có dây xâu → tượng trưng cho ngọc quý."],
+      [11, "月", 1, "Nguyệt", "Mặt trăng, tháng", "Mô phỏng hình trăng lưỡi liềm."],
+      [12, "日", 1, "Nhật", "Mặt trời", "Hình mặt trời tròn có tia sáng."],
+      [13, "山", 1, "Sơn", "Núi", "Mô phỏng ba đỉnh núi."],
+      [14, "石", 1, "Thạch", "Đá", "Hình tảng đá – đơn giản mô phỏng vật thể tự nhiên."],
+      [15, "艸", 1, "Thảo", "Cỏ, cây cỏ", "Hình tượng hai chồi cỏ → cỏ cây."],
+      [16, "土", 1, "Thổ", "Đất", "Mô phỏng ụ đất, gò đất nhô lên."],
+      [17, "水", 1, "Thủy", "Nước", "Dòng nước chảy có nhánh → mô phỏng hình ảnh nước."],
+      [18, "竹", 1, "Trúc", "Cây tre", "Mô phỏng nhánh tre/chồi non."],
+      [19, "雲", 1, "Vân", "Mây", "Mưa và bộ mây 云."],
+      [20, "雨", 1, "Vũ", "Mưa", "Mô tả mưa rơi (trên có mây, dưới là các hạt mưa)."],
+      [21, "川", 1, "Xuyên", "Sông, dòng nước", "Mô phỏng ba dòng nước chảy → sông."],
+
+      // 2. Chỉ sự (22 - 26)
+      [22, "下", 2, "Hạ", "Dưới", "Dấu gạch ngang phía trên chỉ vị trí cao hơn, nét dưới chỉ vị trí thấp hơn."],
+      [23, "一", 2, "Nhất", "Một", "Một nét ngang tượng trưng cho số 1."],
+      [24, "二", 2, "Nhị", "Hai", "Hai nét ngang biểu thị con số \"hai\"."],
+      [25, "三", 2, "Tam", "Ba", "Ba nét ngang biểu thị số 3."],
+      [26, "上", 2, "Thượng", "Trên, phía trên", "Dấu gạch ngang phía dưới chỉ vị trí thấp hơn, nét trên chỉ vị trí cao hơn."],
+
+      // 3. Hội ý (27 - 49)
+      [27, "安", 3, "An", "Yên ổn, bình an", "Trong nhà \"宀\" có người \"女\" (phụ nữ) chăm lo thì yên ổn."],
+      [28, "本", 3, "Bản", "Gốc, căn bản, quyển (sách)", "Cây (木) có dấu gốc bên dưới → gốc rễ, căn bản."],
+      [29, "吉", 3, "Cát", "Tốt lành, may mắn", "Kẻ sĩ 士 khi nói 口 là phải nói ra những điều hay lẽ đẹp."],
+      [30, "众", 3, "Chúng", "Đám đông, nhiều người", "Ba người hợp lại → đám đông."],
+      [31, "灭", 3, "Diệt", "Dập tắt, tiêu diệt", "Tay (nét ngang) dập lửa 火 → tắt, diệt."],
+      [32, "閒", 3, "Gian / Nhàn", "Khoảng trống, yên tĩnh, nhàn rỗi", "Nguyệt \"月\" lai môn \"門\" hạ nhàn (月來門下閒)."],
+      [33, "好", 3, "Hảo", "Tốt, đẹp", "Mẹ \"女\" đứng gần con \"子\" là điều tuyệt vời nhất và tốt đẹp nhất."],
+      [34, "休", 3, "Hưu", "Nghỉ ngơi", "\"亻\" (người) dựa vào \"木\" (cây) → nghỉ ngơi."],
+      [35, "看", 3, "Khán", "Nhìn, xem", "\"手\" (tay) trên \"目\" (mắt) → tay che mắt để nhìn."],
+      [36, "林", 3, "Lâm", "Rừng", "Hai cây \"木\" → rừng cây."],
+      [37, "明", 3, "Minh", "Sáng, rõ ràng", "\"日\" (mặt trời) + \"月\" (mặt trăng) → ánh sáng, rõ ràng."],
+      [38, "男", 3, "Nam", "Nam giới, đàn ông", "Người đàn ông 男 phải bỏ sức \"力\" ra cày ruộng \"田\"."],
+      [39, "閙", 3, "Náo", "Ồn ào, náo nhiệt", "Thị 市 tại môn tiền 門 náo 閙 — 市在門前閙 (Chợ ở trước cửa, ồn ào)."],
+      [40, "森", 3, "Sâm", "Rừng rậm", "Ba cây \"木\" → rừng rậm."],
+      [41, "採", 3, "Thái", "Hái", "Bộ Trảo ở trên Mộc + bộ Thủ \"扌\": dùng tay để lấy trái cây là “hái”."],
+      [42, "天", 3, "Thiên", "Trời", "Nhất đại vi thiên (一大為天)."],
+      [43, "尖", 3, "Tiêm", "Nhọn, sắc nhọn", "Cái gì lớn 大 mà nhỏ 小 dần ở trên thì sẽ nhọn."],
+      [44, "仙", 3, "Tiên", "Người siêu thoát, thần tiên", "Muốn đắc đạo thành tiên 仙 thì con người 亻 phải lên núi 山 tu luyện."],
+      [45, "信", 3, "Tín", "Niềm tin, tin tưởng, lời hứa", "Người 亻 đã nói ra lời 言 thì phải giữ lời, tạo uy tín 信."],
+      [46, "尘", 3, "Trần", "Bụi bặm, trần gian", "Bộ \"小\" (nhỏ) + \"土\" (đất) → bụi đất nhỏ."],
+      [47, "囚", 3, "Tù", "Bị giam giữ, tù nhân", "\"人\" (người) bị nhốt trong \"囗\" (khung) → tù nhân."],
+      [48, "問", 3, "Vấn", "Hỏi, vấn đề", "Muốn hỏi 口 thì phải đến cửa nhà 門 người ta mà hỏi 問."],
+      [49, "王", 3, "Vương", "Vua, vương giả", "Ba nét ngang tượng trưng cho thiên – địa – nhân, nối lại bởi nét sổ → ông vua làm chủ khắp 3 cõi."],
+
+      // 4. Hình thanh (50 - 63)
+      [50, "胡", 4, "Hồ", "Họ Hồ", "Họ Hồ (胡志明) — chữ thanh phù gốc cho nhóm Hồ."],
+      [51, "湖", 4, "Hồ", "Hồ nước", "Bộ \"氵\" (nước) + âm hồ 胡 thành ao hồ."],
+      [52, "煳", 4, "Hồ", "Khét, cháy", "Bộ \"火\" (hỏa) + \"胡\" (hồ) → khét, cháy."],
+      [53, "瑚", 4, "Hồ", "San hô", "Bộ \"玉\" (ngọc) + \"胡\" (hồ) → một loại ngọc quý (san hô)."],
+      [54, "糊", 4, "Hồ", "Hồ đồ", "Bộ \"米\" (gạo) + \"胡\" (hồ) → Hồ đồ 糊塗, lộn xộn."],
+      [55, "葫", 4, "Hồ", "Quả bầu", "Bộ \"艹\" (cỏ, thực vật) + âm hồ 胡 thành bầu bí."],
+      [56, "蝴", 4, "Hồ", "Hồ điệp", "Bộ \"虫\" (sâu bọ) + \"胡\" (hồ) → con bướm."],
+      [57, "青", 4, "Thanh", "Màu xanh, tuổi trẻ", "Bộ Thanh 青 — chữ thanh phù gốc cho nhóm Thanh."],
+      [58, "清", 4, "Thanh", "Trong sạch", "Bộ \"氵\" (nước) + \"青\" (thanh) → trong, sạch."],
+      [59, "請", 4, "Thỉnh", "Mời, xin, thỉnh cầu", "Bộ \"言\" (lời nói) + \"青\" (thanh) → mời, thỉnh cầu."],
+      [60, "睛", 4, "Tinh", "Con ngươi, tròng mắt", "Bộ \"目\" (mắt) + \"青\" (thanh) → con ngươi."],
+      [61, "精", 4, "Tinh", "Tinh chất, tinh luyện", "Bộ \"米\" (gạo) + \"青\" (thanh) → giã trắng, thuần, sạch, tốt, đẹp."],
+      [62, "情", 4, "Tình", "Tình cảm", "Bộ \"忄\" (tâm) + \"青\" (thanh) → tình cảm."],
+      [63, "晴", 4, "Tình", "Trời trong sáng", "Bộ \"日\" (trời) + \"青\" (thanh) → nắng, quang đãng."],
+
+      // 5. Chuyển chú (64 - 69)
+      [64, "下", 5, "Há", "Đi xuống", "Hạ 下 nghĩa “ở dưới”, chuyển thành nghĩa đi xuống, đọc là há."],
+      [65, "月", 5, "Nguyệt", "Tháng", "Nguyệt 月 mặt trăng có nghĩa “tháng”."],
+      [66, "日", 5, "Nhật", "Ngày", "Nhật 日 là mặt trời, chuyển thành nghĩa “ngày”."],
+      [67, "少", 5, "Thiểu / Thiếu", "Ít / Nhỏ tuổi", "Chữ 少 “thiểu” chuyển chú đọc thành “thiếu”."],
+      [68, "上", 5, "Thướng", "Đi lên", "Thượng 上 nghĩa “ở trên”, chuyển thành nghĩa “đi lên”, đọc là thướng."],
+      [69, "中", 5, "Trúng / Trung", "Đúng / Ở giữa", "Chữ 中 “trúng” chuyển chú thành “trung”."],
+
+      // 6. Giả tá (70 - 75)
+      [70, "道", 6, "Đạo", "Con đường / Đạo đức", "Con đường → Đạo đức, đạo lý."],
+      [71, "好", 6, "Hảo / Hiếu", "Tốt / Yêu thích", "Hảo (tốt) → Hiếu (thích) — như Hiếu học."],
+      [72, "和", 6, "Hòa / Họa", "Hòa hợp / Xướng họa", "Hòa (hòa hợp) → Họa trong xướng họa."],
+      [73, "令", 6, "Lệnh", "Hiệu lệnh / Huyện lệnh", "Hiệu lệnh → Huyện lệnh (chức quan)."],
+      [74, "離", 6, "Ly", "Tên chim / Rời xa", "Ly (tên chim) → Ly trong ly biệt."],
+      [75, "長", 6, "Trường / Trưởng", "Dài / Trưởng thành", "Trường (dài) → Trưởng (lớn, trưởng thành)."]
+    ];
+
+    // Detect duplicate Hanzi across categories
+    const CHAR_CATS = {};
+    RAW_DATA.forEach(([, ch, cat]) => {
+      if (!CHAR_CATS[ch]) CHAR_CATS[ch] = [];
+      if (!CHAR_CATS[ch].includes(cat)) CHAR_CATS[ch].push(cat);
+    });
+
+    const DATA = RAW_DATA.map(([id, hanzi, catId, hv, meaning, explain]) => ({
+      id,
+      hanzi,
+      catId,
+      catName: CAT_MAP[catId].name,
+      hv,
+      meaning,
+      explain,
+      isDual: CHAR_CATS[hanzi].length > 1,
+      allCats: CHAR_CATS[hanzi]
+    }));
+
+    // =========================================================
+    // 3. COSMIC ANIMATED BACKGROUND
+    // =========================================================
+    (function initCosmos() {
+      const canvas = document.getElementById("cosmos");
+      const ctx = canvas.getContext("2d");
+      let w = (canvas.width = window.innerWidth);
+      let h = (canvas.height = window.innerHeight);
+
+      const stars = [];
+      const shootingStars = [];
+
+      function createStars() {
+        stars.length = 0;
+        for (let i = 0; i < 210; i++) {
+          stars.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: Math.random() * 1.6 + 0.3,
+            alpha: Math.random() * 0.8 + 0.2,
+            speed: Math.random() * 0.015 + 0.004,
+            phase: Math.random() * Math.PI * 2,
+            hue: Math.random() < 0.2 ? 200 : Math.random() < 0.35 ? 265 : 48
+          });
+        }
+      }
+
+      function spawnShootingStar() {
+        shootingStars.push({
+          x: Math.random() * w * 0.8 + w * 0.1,
+          y: Math.random() * h * 0.35,
+          vx: (Math.random() * 6 + 7) * (Math.random() < 0.5 ? 1 : -1),
+          vy: Math.random() * 4 + 3.5,
+          life: 1
+        });
+      }
+
+      createStars();
+      window.addEventListener("resize", () => {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+        createStars();
+      });
+
+      let frame = 0;
+      function animate() {
+        frame++;
+        ctx.fillStyle = "#050714";
+        ctx.fillRect(0, 0, w, h);
+
+        for (const s of stars) {
+          s.phase += s.speed;
+          const a = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(s.phase));
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = `hsla(${s.hue}, 85%, 90%, ${a * s.alpha})`;
+          ctx.fill();
+        }
+
+        if (frame % 260 === 0 && Math.random() < 0.75) spawnShootingStar();
+
+        for (let i = shootingStars.length - 1; i >= 0; i--) {
+          const st = shootingStars[i];
+          st.x += st.vx;
+          st.y += st.vy;
+          st.life -= 0.022;
+          if (st.life <= 0) { shootingStars.splice(i, 1); continue; }
+          const grad = ctx.createLinearGradient(st.x, st.y, st.x - st.vx * 8, st.y - st.vy * 8);
+          grad.addColorStop(0, `rgba(255,255,255,${st.life})`);
+          grad.addColorStop(1, "rgba(56,189,248,0)");
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.moveTo(st.x, st.y);
+          ctx.lineTo(st.x - st.vx * 8, st.y - st.vy * 8);
+          ctx.stroke();
+        }
+
+        requestAnimationFrame(animate);
+      }
+      animate();
+    })();
+
+    // =========================================================
+    // 4. STORAGE & HELPERS
+    // =========================================================
+    const STORAGE_KEY = "hanco1_cau2_lucthu_v1";
+    let state = { learned: [], starred: [], bestScore: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if (saved && Array.isArray(saved.learned) && Array.isArray(saved.starred)) state = saved;
+    } catch (e) {}
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateStatsBar();
+    }
+
+    function isLearned(id) { return state.learned.includes(id); }
+    function isStarred(id) { return state.starred.includes(id); }
+    function toggleLearned(id) {
+      state.learned = isLearned(id) ? state.learned.filter(x => x !== id) : [...state.learned, id];
+      saveState();
+    }
+    function toggleStarred(id) {
+      state.starred = isStarred(id) ? state.starred.filter(x => x !== id) : [...state.starred, id];
+      saveState();
+    }
+    function addStarred(id) {
+      if (!isStarred(id)) { state.starred.push(id); saveState(); }
+    }
+
+    function updateStatsBar() {
+      document.getElementById("stat-learned").textContent = state.learned.length;
+      document.getElementById("stat-starred").textContent = state.starred.length;
+      document.getElementById("stat-best").textContent = state.bestScore !== null ? `${state.bestScore}/20` : "—";
+    }
+
+    function normalizeHV(str) {
+      return (str || "")
+        .normalize("NFC")
+        .toLowerCase()
+        .trim()
+        .replace(/\s+/g, " ")
+        .replace(/hoà/g, "hòa")
+        .replace(/hoả/g, "hỏa")
+        .replace(/hoạ/g, "họa")
+        .replace(/thuỷ/g, "thủy");
+    }
+
+    function removeDiacritics(str) {
+      return (str || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").toLowerCase();
+    }
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    // Check if typed HV matches any slash-separated variant (e.g. "Gian / Nhàn" -> accepts "gian", "nhàn", or "gian / nhàn")
+    function matchesHV(userInput, targetHV) {
+      const u = normalizeHV(userInput);
+      if (!u) return false;
+      if (u === normalizeHV(targetHV)) return true;
+      const parts = targetHV.split("/").map(p => normalizeHV(p));
+      return parts.includes(u);
+    }
+
+    // =========================================================
+    // 5. TAB NAVIGATION
+    // =========================================================
+    window.switchTab = function(tabName) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+      document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + tabName));
+      if (tabName === "library") renderLibrary();
+      if (tabName === "flashcards") buildFlashcardDeck(false);
+      if (tabName === "quiz" && !quizState.current) loadNextQuiz();
+    };
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    // =========================================================
+    // 6. TAB 1: THEORY RENDER
+    // =========================================================
+    function renderTheory() {
+      const grid = document.getElementById("theory-grid");
+      grid.innerHTML = CATEGORIES.map(cat => {
+        const chars = DATA.filter(x => x.catId === cat.id);
+        return `
+          <div class="theory-card" style="border-top-color:${cat.color};">
+            <h3>
+              <span>${cat.id}. ${cat.name}</span>
+              <span class="cat-badge ${cat.cls}">${chars.length} chữ</span>
+            </h3>
+            <p class="theory-def">${cat.def}</p>
+            <div class="theory-ex">
+              <strong>Ví dụ trọng tâm:</strong>
+              <ul>${cat.examples.map(ex => `<li>${ex}</li>`).join("")}</ul>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:5px;">Danh sách ${chars.length} chữ trong đề:</div>
+              <div class="char-preview-strip">
+                ${chars.map(c => `<span class="mini-char" title="#${c.id} ${c.hv}: ${c.meaning}">${c.hanzi}</span>`).join("")}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // =========================================================
+    // 7. TAB 2: LIBRARY 75
+    // =========================================================
+    let maskInfo = false;
+
+    function renderLibrary() {
+      const q = document.getElementById("lib-search").value.trim();
+      const qNorm = removeDiacritics(q);
+      const filter = document.getElementById("lib-filter").value;
+
+      const filtered = DATA.filter(item => {
+        if (["1", "2", "3", "4", "5", "6"].includes(filter) && item.catId !== Number(filter)) return false;
+        if (filter === "dual" && !item.isDual) return false;
+        if (filter === "learned" && !isLearned(item.id)) return false;
+        if (filter === "unlearned" && isLearned(item.id)) return false;
+        if (filter === "starred" && !isStarred(item.id)) return false;
+
+        if (q) {
+          return (
+            item.hanzi.includes(q) ||
+            String(item.id) === q ||
+            removeDiacritics(item.hv).includes(qNorm) ||
+            removeDiacritics(item.catName).includes(qNorm) ||
+            removeDiacritics(item.meaning).includes(qNorm) ||
+            removeDiacritics(item.explain).includes(qNorm)
+          );
+        }
+        return true;
+      });
+
+      document.getElementById("lib-count").textContent = `Hiển thị ${filtered.length} / ${DATA.length} chữ`;
+      const grid = document.getElementById("vocab-grid");
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">Không tìm thấy chữ nào phù hợp bộ lọc.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const cat = CAT_MAP[item.catId];
+        const learned = isLearned(item.id);
+        const starred = isStarred(item.id);
+        return `
+          <div class="vocab-item ${learned ? "learned" : ""} ${starred ? "starred" : ""}">
+            <div>
+              <div class="vocab-head">
+                <div style="display:flex; align-items:center; gap:12px;">
+                  <div class="vocab-hanzi hanzi">${item.hanzi}</div>
+                  <div>
+                    <span class="cat-badge ${cat.cls} maskable ${maskInfo ? "masked" : ""}" onclick="this.classList.toggle('masked')">${cat.id}. ${cat.name}</span>
+                    <div style="margin-top:5px;">
+                      <span class="vocab-hv maskable ${maskInfo ? "masked" : ""}" onclick="this.classList.toggle('masked')">${item.hv}</span>
+                    </div>
+                  </div>
+                </div>
+                <div style="text-align:right;">
+                  <span style="font-size:0.75rem; color:var(--text-muted);">#${item.id}</span>
+                  ${item.isDual ? `<div style="margin-top:4px;"><span class="dual-tag" title="Xuất hiện ở 2 nhóm Lục thư">2 nhóm</span></div>` : ""}
+                </div>
+              </div>
+              <div class="vocab-meaning" style="margin-top:8px;"><strong>Nghĩa:</strong> ${item.meaning}</div>
+              <div class="vocab-explain">${item.explain}</div>
+            </div>
+            <div class="vocab-actions">
+              <span style="font-size:0.74rem; color:var(--text-muted);">${item.isDual ? "⚠ Nhớ xếp đủ 2 nhóm" : "Lục thư"}</span>
+              <div style="display:flex; gap:6px;">
+                <button class="icon-btn ${starred ? "on-gold" : ""}" onclick="libToggleStar(${item.id})">${starred ? "★ Cần ôn" : "☆ Đánh dấu"}</button>
+                <button class="icon-btn ${learned ? "on-green" : ""}" onclick="libToggleLearned(${item.id})">${learned ? "✓ Đã thuộc" : "○ Chưa thuộc"}</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    window.libToggleStar = id => { toggleStarred(id); renderLibrary(); };
+    window.libToggleLearned = id => { toggleLearned(id); renderLibrary(); };
+
+    document.getElementById("lib-search").addEventListener("input", renderLibrary);
+    document.getElementById("lib-filter").addEventListener("change", renderLibrary);
+    document.getElementById("btn-toggle-mask").addEventListener("click", function() {
+      maskInfo = !maskInfo;
+      this.textContent = maskInfo ? "👁️ Hiện lại Lục thư & Hán Việt" : "👁️ Ẩn Lục thư & Hán Việt";
+      this.classList.toggle("btn-warn", maskInfo);
+      renderLibrary();
+    });
+
+    // =========================================================
+    // 8. TAB 3: FLASHCARDS 3D
+    // =========================================================
+    let fcDeck = DATA.slice();
+    let fcIndex = 0;
+
+    function buildFlashcardDeck(doShuffle = false) {
+      const mode = document.getElementById("fc-deck").value;
+      let list = DATA.slice();
+      if (["1", "2", "3", "4", "5", "6"].includes(mode)) list = list.filter(x => x.catId === Number(mode));
+      else if (mode === "dual") list = list.filter(x => x.isDual);
+      else if (mode === "unlearned") list = list.filter(x => !isLearned(x.id));
+      else if (mode === "starred") list = list.filter(x => isStarred(x.id));
+
+      if (doShuffle) list = shuffle(list);
+      fcDeck = list;
+      fcIndex = 0;
+      renderFlashcard();
+    }
+
+    function renderFlashcard() {
+      const cardEl = document.getElementById("fc-card");
+      cardEl.classList.remove("flipped");
+
+      if (!fcDeck.length) {
+        document.getElementById("fc-progress").textContent = "0 / 0";
+        document.getElementById("fc-hanzi").textContent = "✦";
+        document.getElementById("fc-front-cue").textContent = "Bộ thẻ hiện đang trống";
+        document.getElementById("fc-hv").textContent = "Không có thẻ";
+        document.getElementById("fc-meaning").textContent = "";
+        document.getElementById("fc-explain").textContent = "Hãy chọn bộ thẻ khác ở menu trên.";
+        document.getElementById("fc-cat-badge").innerHTML = "";
+        return;
+      }
+
+      if (fcIndex < 0) fcIndex = fcDeck.length - 1;
+      if (fcIndex >= fcDeck.length) fcIndex = 0;
+
+      const item = fcDeck[fcIndex];
+      const cat = CAT_MAP[item.catId];
+      document.getElementById("fc-progress").textContent = `Thẻ ${fcIndex + 1} / ${fcDeck.length}`;
+      document.getElementById("fc-front-id").textContent = `#${item.id}`;
+      document.getElementById("fc-front-dual").innerHTML = item.isDual ? `<span class="dual-tag">⚠ Chữ có 2 nhóm</span>` : "";
+      document.getElementById("fc-hanzi").textContent = item.hanzi;
+      document.getElementById("fc-front-cue").textContent = item.isDual ? `Ngữ cảnh thẻ này: ${item.hv} (${item.meaning})` : "";
+
+      document.getElementById("fc-back-id").textContent = `#${item.id}`;
+      document.getElementById("fc-back-hanzi").textContent = item.hanzi;
+      document.getElementById("fc-cat-badge").innerHTML = `<span class="cat-badge ${cat.cls}" style="font-size:0.95rem; padding:5px 14px;">${cat.id}. ${cat.name}</span>`;
+      document.getElementById("fc-hv").textContent = item.hv;
+      document.getElementById("fc-meaning").textContent = item.meaning;
+      document.getElementById("fc-explain").textContent = item.explain;
+
+      document.getElementById("fc-star").textContent = isStarred(item.id) ? "★ Đã lưu Cần ôn" : "☆ Đánh dấu cần ôn";
+      document.getElementById("fc-learned").textContent = isLearned(item.id) ? "✓ Đã thuộc" : "○ Đánh dấu đã thuộc";
+    }
+
+    document.getElementById("fc-card").addEventListener("click", () => document.getElementById("fc-card").classList.toggle("flipped"));
+    document.getElementById("fc-deck").addEventListener("change", () => buildFlashcardDeck(false));
+    document.getElementById("fc-shuffle").addEventListener("click", () => buildFlashcardDeck(true));
+    document.getElementById("fc-prev").addEventListener("click", () => { fcIndex--; renderFlashcard(); });
+    document.getElementById("fc-next").addEventListener("click", () => { fcIndex++; renderFlashcard(); });
+    document.getElementById("fc-star").addEventListener("click", () => { if (fcDeck.length) { toggleStarred(fcDeck[fcIndex].id); renderFlashcard(); } });
+    document.getElementById("fc-learned").addEventListener("click", () => { if (fcDeck.length) { toggleLearned(fcDeck[fcIndex].id); fcIndex++; renderFlashcard(); } });
+
+    // =========================================================
+    // 9. TAB 4: QUIZ & WORD GUESSING
+    // =========================================================
+    const quizState = { current: null, answered: false, streak: 0, correct: 0, total: 0 };
+
+    function getQuizPool() {
+      const scope = document.getElementById("quiz-scope").value;
+      let pool = DATA.slice();
+      if (scope === "dual") pool = pool.filter(x => x.isDual);
+      else if (scope === "starred") pool = pool.filter(x => isStarred(x.id));
+      else if (scope === "unlearned") pool = pool.filter(x => !isLearned(x.id));
+      return pool.length ? pool : DATA.slice();
+    }
+
+    function updateQuizScoreUI() {
+      document.getElementById("quiz-streak").textContent = quizState.streak;
+      document.getElementById("quiz-score").textContent = `${quizState.correct}/${quizState.total}`;
+    }
+
+    function loadNextQuiz() {
+      const mode = document.getElementById("quiz-mode").value;
+      const pool = getQuizPool();
+      const target = pool[Math.floor(Math.random() * pool.length)];
+
+      quizState.current = target;
+      quizState.answered = false;
+
+      const labelEl = document.getElementById("quiz-label");
+      const qEl = document.getElementById("quiz-question");
+      const extraEl = document.getElementById("quiz-extra");
+      const mcArea = document.getElementById("quiz-mc-area");
+      const typeArea = document.getElementById("quiz-type-area");
+      const fb = document.getElementById("quiz-feedback");
+      const nextBtn = document.getElementById("quiz-next-btn");
+
+      fb.className = "feedback-banner";
+      fb.innerHTML = "";
+      nextBtn.style.display = "none";
+      extraEl.textContent = "";
+      qEl.style.fontSize = "";
+
+      document.getElementById("quiz-star-cur").textContent = isStarred(target.id) ? "★ Đã có trong Cần ôn" : "★ Lưu chữ này vào Cần ôn";
+
+      if (mode === "type-hz-hv") {
+        mcArea.style.display = "none";
+        typeArea.style.display = "block";
+        labelEl.textContent = `Đố gõ âm Hán Việt (#${target.id} — ${target.catName}):`;
+        qEl.textContent = target.hanzi;
+        qEl.className = "quiz-question-big hanzi";
+        if (target.isDual) extraEl.textContent = `Gợi ý ngữ cảnh (vì chữ xuất hiện 2 nhóm): Nghĩa "${target.meaning}"`;
+        const inp = document.getElementById("quiz-type-input");
+        inp.value = "";
+        inp.disabled = false;
+        setTimeout(() => inp.focus(), 40);
+        return;
+      }
+
+      mcArea.style.display = "grid";
+      typeArea.style.display = "none";
+
+      if (mode === "classify") {
+        mcArea.className = "options-grid six-cols";
+        labelEl.textContent = `Chữ Hán này thuộc loại nào trong Lục thư? (#${target.id})`;
+        qEl.textContent = target.hanzi;
+        qEl.className = "quiz-question-big hanzi";
+        extraEl.textContent = target.isDual
+          ? `⚠ Chữ xuất hiện ở 2 nhóm — Câu này đang hỏi nét nghĩa: "${target.hv}: ${target.meaning}"`
+          : `Nhấn phím 1–6 để chọn nhanh`;
+
+        mcArea.innerHTML = CATEGORIES.map(c => `
+          <button class="opt-btn" data-cat="${c.id}" style="border-left:3px solid ${c.color};">
+            <span class="opt-key">${c.id}</span>
+            <span>${c.name}</span>
+          </button>
+        `).join("");
+
+        mcArea.querySelectorAll(".opt-btn").forEach(btn => {
+          btn.addEventListener("click", () => handleClassifyChoice(btn, Number(btn.dataset.cat)));
+        });
+        return;
+      }
+
+      mcArea.className = "options-grid";
+      const uniqueDistractors = shuffle(DATA.filter(x => x.hanzi !== target.hanzi && x.hv !== target.hv)).slice(0, 3);
+      const choices = shuffle([target, ...uniqueDistractors]);
+      const keys = ["A", "B", "C", "D"];
+
+      if (mode === "mc-hz-hv") {
+        labelEl.textContent = `Chọn Hán Việt & nghĩa đúng cho chữ này (#${target.id} — ${target.catName}):`;
+        qEl.textContent = target.hanzi;
+        qEl.className = "quiz-question-big hanzi";
+        mcArea.innerHTML = choices.map((c, idx) => `
+          <button class="opt-btn" data-id="${c.id}">
+            <span class="opt-key">${keys[idx]}</span>
+            <span><strong>${c.hv}</strong> — <span style="font-weight:400; color:#cbd5e1;">${c.meaning}</span></span>
+          </button>
+        `).join("");
+      } else if (mode === "mc-exp-hz") {
+        labelEl.textContent = `Đố cấu tạo Lục thư (${target.catName}) — Đây là chữ Hán nào?`;
+        qEl.textContent = target.explain;
+        qEl.className = "quiz-question-big";
+        qEl.style.fontSize = "clamp(1.1rem, 2.3vw, 1.4rem)";
+        mcArea.innerHTML = choices.map((c, idx) => `
+          <button class="opt-btn" data-id="${c.id}">
+            <span class="opt-key">${keys[idx]}</span>
+            <span class="hanzi" style="font-size:1.7rem;">${c.hanzi}</span>
+            <span style="font-size:0.86rem; color:#94a3b8;">(${c.hv})</span>
+          </button>
+        `).join("");
+      }
+
+      mcArea.querySelectorAll(".opt-btn").forEach(btn => {
+        btn.addEventListener("click", () => handleMcChoice(btn, Number(btn.dataset.id)));
+      });
+    }
+
+    function handleClassifyChoice(clickedBtn, pickedCat) {
+      if (quizState.answered) return;
+      quizState.answered = true;
+      quizState.total++;
+
+      const target = quizState.current;
+      const isOk = pickedCat === target.catId;
+      document.querySelectorAll("#quiz-mc-area .opt-btn").forEach(b => {
+        b.disabled = true;
+        if (Number(b.dataset.cat) === target.catId) b.classList.add("correct");
+      });
+
+      const fb = document.getElementById("quiz-feedback");
+      const dualNote = target.isDual
+        ? `<br><span style="color:#fde68a; font-size:0.84rem;">★ Lưu ý đi thi: Chữ ${target.hanzi} xuất hiện ở cả 2 nhóm: ${target.allCats.map(id => CAT_MAP[id].name).join(" & ")}.</span>`
+        : "";
+
+      if (isOk) {
+        quizState.correct++;
+        quizState.streak++;
+        fb.className = "feedback-banner show ok";
+        fb.innerHTML = `<strong>✓ Chính xác!</strong> <span class="hanzi" style="font-size:1.2rem;">${target.hanzi}</span> (${target.hv} — ${target.meaning}) thuộc <strong>${target.catName}</strong>.<br>${target.explain}${dualNote}`;
+      } else {
+        quizState.streak = 0;
+        clickedBtn.classList.add("wrong");
+        fb.className = "feedback-banner show bad";
+        fb.innerHTML = `<strong>✗ Chưa đúng!</strong> <span class="hanzi" style="font-size:1.2rem;">${target.hanzi}</span> (${target.hv} — ${target.meaning}) thuộc <strong>${target.catName}</strong>.<br>${target.explain}${dualNote}`;
+      }
+
+      updateQuizScoreUI();
+      document.getElementById("quiz-next-btn").style.display = "inline-flex";
+    }
+
+    function handleMcChoice(clickedBtn, pickedId) {
+      if (quizState.answered) return;
+      quizState.answered = true;
+      quizState.total++;
+
+      const target = quizState.current;
+      const isOk = pickedId === target.id;
+      document.querySelectorAll("#quiz-mc-area .opt-btn").forEach(b => {
+        b.disabled = true;
+        if (Number(b.dataset.id) === target.id) b.classList.add("correct");
+      });
+
+      const fb = document.getElementById("quiz-feedback");
+      if (isOk) {
+        quizState.correct++;
+        quizState.streak++;
+        fb.className = "feedback-banner show ok";
+        fb.innerHTML = `<strong>✓ Chính xác!</strong> <span class="hanzi" style="font-size:1.2rem;">${target.hanzi}</span> = <strong>${target.hv}</strong> (${target.catName}) — ${target.explain}`;
+      } else {
+        quizState.streak = 0;
+        clickedBtn.classList.add("wrong");
+        fb.className = "feedback-banner show bad";
+        fb.innerHTML = `<strong>✗ Chưa đúng!</strong> Đáp án: <span class="hanzi" style="font-size:1.2rem;">${target.hanzi}</span> = <strong>${target.hv}</strong> (${target.catName}) — ${target.explain}`;
+      }
+
+      updateQuizScoreUI();
+      document.getElementById("quiz-next-btn").style.display = "inline-flex";
+    }
+
+    document.getElementById("quiz-type-form").addEventListener("submit", e => {
+      e.preventDefault();
+      if (quizState.answered) { loadNextQuiz(); return; }
+      const inp = document.getElementById("quiz-type-input");
+      const val = inp.value.trim();
+      if (!val) return;
+
+      quizState.answered = true;
+      quizState.total++;
+      inp.disabled = true;
+
+      const target = quizState.current;
+      const isOk = matchesHV(val, target.hv);
+      const fb = document.getElementById("quiz-feedback");
+
+      if (isOk) {
+        quizState.correct++;
+        quizState.streak++;
+        fb.className = "feedback-banner show ok";
+        fb.innerHTML = `<strong>✓ Chuẩn xác!</strong> <span class="hanzi" style="font-size:1.2rem;">${target.hanzi}</span> = <strong>${target.hv}</strong> (${target.catName}) — ${target.meaning}. ${target.explain}`;
+      } else {
+        quizState.streak = 0;
+        fb.className = "feedback-banner show bad";
+        fb.innerHTML = `<strong>✗ Chưa khớp!</strong> Đáp án đúng: <strong>${target.hv}</strong> (${target.catName} — ${target.meaning}). ${target.explain}`;
+      }
+
+      updateQuizScoreUI();
+      document.getElementById("quiz-next-btn").style.display = "inline-flex";
+    });
+
+    document.getElementById("quiz-hint-btn").addEventListener("click", () => {
+      if (quizState.current) {
+        document.getElementById("quiz-extra").textContent = `💡 Gợi ý: ${quizState.current.meaning} — ${quizState.current.explain}`;
+      }
+    });
+
+    document.getElementById("quiz-star-cur").addEventListener("click", () => {
+      if (!quizState.current) return;
+      toggleStarred(quizState.current.id);
+      document.getElementById("quiz-star-cur").textContent = isStarred(quizState.current.id) ? "★ Đã có trong Cần ôn" : "★ Lưu chữ này vào Cần ôn";
+    });
+
+    document.getElementById("quiz-new").addEventListener("click", loadNextQuiz);
+    document.getElementById("quiz-next-btn").addEventListener("click", loadNextQuiz);
+    document.getElementById("quiz-mode").addEventListener("change", loadNextQuiz);
+    document.getElementById("quiz-scope").addEventListener("change", loadNextQuiz);
+
+    // =========================================================
+    // 10. TAB 5: MOCK EXAM (SORT 75 HANZI INTO 6 BUCKETS)
+    // =========================================================
+    let examTokens = [];      // [{ uid, itemId, hanzi, expectedCat }]
+    let examPlacements = {};  // uid -> catId (1..6) | null
+    let selectedUid = null;
+    let examSubmitted = false;
+    let examTimerId = null;
+    let examTotalSec = 1200;
+    let examSecLeft = 1200;
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function stopExamTimer() {
+      if (examTimerId) { clearInterval(examTimerId); examTimerId = null; }
+    }
+
+    function startNewExam() {
+      stopExamTimer();
+      examSubmitted = false;
+      const mode = document.getElementById("exam-size").value;
+
+      let chosen = [];
+      if (mode === "75") {
+        chosen = shuffle(DATA.slice());
+        examTotalSec = 20 * 60;
+      } else if (mode === "30") {
+        chosen = shuffle(DATA.slice()).slice(0, 30);
+        examTotalSec = 8 * 60;
+      } else {
+        const focus = DATA.filter(x => isStarred(x.id) || !isLearned(x.id));
+        chosen = shuffle(focus.length ? focus : DATA.slice());
+        examTotalSec = Math.max(5, Math.ceil(chosen.length * 0.25)) * 60;
+      }
+
+      examSecLeft = examTotalSec;
+      examTokens = chosen.map((item, idx) => ({
+        uid: "t" + idx,
+        itemId: item.id,
+        hanzi: item.hanzi,
+        hv: item.hv,
+        expectedCat: item.catId
+      }));
+      examPlacements = {};
+      examTokens.forEach(t => { examPlacements[t.uid] = null; });
+      selectedUid = examTokens.length ? examTokens[0].uid : null;
+
+      document.getElementById("exam-intro").style.display = "none";
+      document.getElementById("exam-active-area").style.display = "block";
+      document.getElementById("exam-result-box").style.display = "none";
+      document.getElementById("exam-pool-box").style.display = "block";
+      document.getElementById("exam-total").textContent = examTokens.length;
+      document.getElementById("exam-timer").textContent = formatTime(examSecLeft);
+      document.getElementById("btn-submit-exam").disabled = false;
+      document.getElementById("btn-submit-exam").textContent = "✓ Nộp bài & Chấm điểm";
+      document.getElementById("btn-exam-clear").disabled = false;
+
+      renderExamBoard();
+
+      examTimerId = setInterval(() => {
+        examSecLeft--;
+        document.getElementById("exam-timer").textContent = formatTime(Math.max(0, examSecLeft));
+        if (examSecLeft <= 0) {
+          stopExamTimer();
+          gradeExam();
+        }
+      }, 1000);
+    }
+
+    function autoSelectNextPoolToken() {
+      const next = examTokens.find(t => examPlacements[t.uid] === null);
+      selectedUid = next ? next.uid : null;
+    }
+
+    function placeToken(uid, catId) {
+      if (examSubmitted || !uid) return;
+      examPlacements[uid] = catId;
+      if (selectedUid === uid) autoSelectNextPoolToken();
+      renderExamBoard();
+    }
+
+    function removeTokenFromBucket(uid) {
+      if (examSubmitted) return;
+      examPlacements[uid] = null;
+      selectedUid = uid;
+      renderExamBoard();
+    }
+
+    function renderExamBoard() {
+      const poolTokens = examTokens.filter(t => examPlacements[t.uid] === null);
+      const placedCount = examTokens.length - poolTokens.length;
+
+      document.getElementById("exam-placed").textContent = placedCount;
+      document.getElementById("pool-remain").textContent = poolTokens.length;
+
+      const activeTok = examTokens.find(t => t.uid === selectedUid);
+      document.getElementById("active-char-label").textContent = activeTok ? activeTok.hanzi : "Đã xếp hết!";
+
+      const poolEl = document.getElementById("exam-pool");
+      if (!poolTokens.length) {
+        poolEl.innerHTML = `<span style="color:var(--accent-green); font-size:0.9rem;">✓ Tuyệt vời! Bạn đã xếp hết toàn bộ chữ vào 6 nhóm. Hãy kiểm tra lại rồi nhấn "Nộp bài &amp; Chấm điểm".</span>`;
+      } else {
+        poolEl.innerHTML = poolTokens.map(t => `
+          <div class="hz-chip ${t.uid === selectedUid ? "selected" : ""}"
+               draggable="true"
+               data-uid="${t.uid}"
+               onclick="selectExamToken('${t.uid}')">
+            ${t.hanzi}
+          </div>
+        `).join("");
+
+        poolEl.querySelectorAll(".hz-chip").forEach(el => {
+          el.addEventListener("dragstart", e => {
+            selectedUid = el.dataset.uid;
+            e.dataTransfer.setData("text/plain", el.dataset.uid);
+          });
+        });
+      }
+
+      const bucketsEl = document.getElementById("exam-buckets");
+      bucketsEl.innerHTML = CATEGORIES.map(cat => {
+        const itemsHere = examTokens.filter(t => examPlacements[t.uid] === cat.id);
+        return `
+          <div class="bucket" data-cat="${cat.id}" style="border-top-color:${cat.color};" onclick="handleBucketClick(${cat.id})">
+            <div class="bucket-head">
+              <div class="bucket-title" style="color:${cat.color};">
+                <span class="kbd-key">${cat.id}</span>
+                <span>${cat.name}</span>
+              </div>
+              <span class="bucket-count">${itemsHere.length} chữ</span>
+            </div>
+            <div class="chips-wrap">
+              ${itemsHere.map(t => `
+                <div class="hz-chip"
+                     draggable="true"
+                     data-uid="${t.uid}"
+                     title="Bấm để trả về kho"
+                     onclick="event.stopPropagation(); removeTokenFromBucket('${t.uid}')">
+                  ${t.hanzi}
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      bucketsEl.querySelectorAll(".bucket").forEach(bEl => {
+        const catId = Number(bEl.dataset.cat);
+        bEl.addEventListener("dragover", e => { e.preventDefault(); bEl.classList.add("drag-over"); });
+        bEl.addEventListener("dragleave", () => bEl.classList.remove("drag-over"));
+        bEl.addEventListener("drop", e => {
+          e.preventDefault();
+          bEl.classList.remove("drag-over");
+          const uid = e.dataTransfer.getData("text/plain") || selectedUid;
+          placeToken(uid, catId);
+        });
+      });
+
+      bucketsEl.querySelectorAll(".hz-chip").forEach(el => {
+        el.addEventListener("dragstart", e => {
+          e.dataTransfer.setData("text/plain", el.dataset.uid);
+        });
+      });
+    }
+
+    window.selectExamToken = function(uid) {
+      if (examSubmitted) return;
+      selectedUid = uid;
+      renderExamBoard();
+    };
+
+    window.handleBucketClick = function(catId) {
+      if (examSubmitted || !selectedUid) return;
+      placeToken(selectedUid, catId);
+    };
+
+    window.removeTokenFromBucket = removeTokenFromBucket;
+
+    // Fair multiset grading: handles duplicate Hanzi (日, 月, 上, 下, 好) seamlessly!
+    function gradeExam() {
+      if (examSubmitted) return;
+      examSubmitted = true;
+      stopExamTimer();
+
+      // Build expected multiset per category based on examTokens in this exam
+      const expectedByCat = { 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] };
+      examTokens.forEach(t => expectedByCat[t.expectedCat].push(t));
+
+      let totalCorrect = 0;
+      const wrongItemIds = new Set();
+      const bucketResults = {};
+
+      CATEGORIES.forEach(cat => {
+        const expectedList = expectedByCat[cat.id].slice(); // copy
+        const placedList = examTokens.filter(t => examPlacements[t.uid] === cat.id);
+
+        const gradedPlaced = [];
+        const remainingExpected = expectedList.slice();
+
+        placedList.forEach(p => {
+          const matchIdx = remainingExpected.findIndex(exp => exp.hanzi === p.hanzi);
+          if (matchIdx !== -1) {
+            totalCorrect++;
+            remainingExpected.splice(matchIdx, 1);
+            gradedPlaced.push({ hanzi: p.hanzi, ok: true });
+          } else {
+            // Find valid category names for this char
+            const validCats = CHAR_CATS[p.hanzi] || [p.expectedCat];
+            gradedPlaced.push({
+              hanzi: p.hanzi,
+              ok: false,
+              hint: validCats.map(id => CAT_MAP[id].name).join("/")
+            });
+            wrongItemIds.add(p.itemId);
+          }
+        });
+
+        // Remaining expected tokens were missed (either left in pool or placed in wrong bucket)
+        remainingExpected.forEach(exp => wrongItemIds.add(exp.itemId));
+
+        bucketResults[cat.id] = {
+          expectedCount: expectedList.length,
+          correctCount: expectedList.length - remainingExpected.length,
+          gradedPlaced,
+          missing: remainingExpected
+        };
+      });
+
+      const score20 = Number(((totalCorrect / examTokens.length) * 20).toFixed(2));
+
+      if (examTokens.length === 75 && (state.bestScore === null || score20 > state.bestScore)) {
+        state.bestScore = score20;
+        saveState();
+      } else if (state.bestScore === null) {
+        state.bestScore = score20;
+        saveState();
+      }
+
+      // Render graded buckets
+      document.getElementById("exam-pool-box").style.display = "none";
+      const bucketsEl = document.getElementById("exam-buckets");
+      bucketsEl.innerHTML = CATEGORIES.map(cat => {
+        const r = bucketResults[cat.id];
+        return `
+          <div class="bucket" style="border-top-color:${cat.color}; cursor:default;">
+            <div class="bucket-head">
+              <div class="bucket-title" style="color:${cat.color};">
+                <span>${cat.id}. ${cat.name}</span>
+              </div>
+              <span class="bucket-count" style="color:${r.correctCount === r.expectedCount && r.gradedPlaced.every(x => x.ok) ? "var(--accent-green)" : "var(--accent-gold)"};">
+                Đúng ${r.correctCount}/${r.expectedCount}
+              </span>
+            </div>
+            <div class="chips-wrap">
+              ${r.gradedPlaced.map(g => g.ok
+                ? `<div class="hz-chip graded-ok" title="Xếp đúng">${g.hanzi}</div>`
+                : `<div class="hz-chip graded-wrong" title="Xếp nhầm — Thuộc: ${g.hint}">${g.hanzi}<span class="chip-sub-fix">→${g.hint}</span></div>`
+              ).join("")}
+              ${r.missing.map(m => `
+                <div class="hz-chip graded-missing" title="Thiếu chữ này ở nhóm ${cat.name} (${m.hv})">${m.hanzi}<span class="chip-sub-fix">thiếu</span></div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const usedSec = examTotalSec - examSecLeft;
+      let comment = "Hãy ôn kỹ lại các chữ đánh dấu đỏ và vàng (thiếu) nhé!";
+      if (totalCorrect === examTokens.length) comment = "Tuyệt đối 20/20! Bạn đã làm chủ hoàn toàn 6 loại Lục thư!";
+      else if (score20 >= 17) comment = "Rất xuất sắc! Chỉ còn vài chữ nhỏ dễ nhầm nữa thôi.";
+      else if (score20 >= 13) comment = "Khá chắc tay! Chú ý thêm 5 chữ trùng 2 nhóm và nhóm Chuyển chú / Giả tá.";
+
+      const wrongArr = Array.from(wrongItemIds);
+      const resBox = document.getElementById("exam-result-box");
+      resBox.style.display = "block";
+      resBox.innerHTML = `
+        <div style="font-size:0.88rem; color:var(--text-muted);">KẾT QUẢ BÀI THI THỬ CÂU 2 (${totalCorrect}/${examTokens.length} CHỮ ĐÚNG)</div>
+        <div class="big-score">${score20} / 20 điểm</div>
+        <div style="margin:6px 0 12px; color:#e2e8f0;">${comment} (Thời gian: ${formatTime(usedSec)})</div>
+        <div style="font-size:0.82rem; color:var(--text-muted); margin-bottom:14px;">
+          Chú thích: <span style="color:var(--accent-green);">■ Xanh = Đúng</span> •
+          <span style="color:var(--accent-red);">■ Đỏ = Xếp sai nhóm (kèm nhóm đúng)</span> •
+          <span style="color:var(--accent-gold);">■ Viền nét đứt vàng = Chữ bị thiếu trong nhóm</span>
+        </div>
+        <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px;">
+          ${wrongArr.length ? `<button class="btn btn-warn" id="btn-save-wrong">★ Lưu ${wrongArr.length} chữ sai/thiếu vào Cần ôn</button>` : ""}
+          <button class="btn btn-primary" onclick="startNewExam()">↻ Làm lại đề mới</button>
+        </div>
+      `;
+
+      const saveBtn = document.getElementById("btn-save-wrong");
+      if (saveBtn) {
+        saveBtn.addEventListener("click", () => {
+          wrongArr.forEach(addStarred);
+          saveBtn.textContent = `✓ Đã lưu ${wrongArr.length} chữ vào Cần ôn`;
+          saveBtn.disabled = true;
+        });
+      }
+
+      document.getElementById("btn-submit-exam").disabled = true;
+      document.getElementById("btn-submit-exam").textContent = "Đã chấm bài";
+      document.getElementById("btn-exam-clear").disabled = true;
+      resBox.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    document.getElementById("btn-start-exam").addEventListener("click", startNewExam);
+    document.getElementById("btn-submit-exam").addEventListener("click", gradeExam);
+    document.getElementById("btn-exam-clear").addEventListener("click", () => {
+      if (examSubmitted) return;
+      examTokens.forEach(t => { examPlacements[t.uid] = null; });
+      selectedUid = examTokens.length ? examTokens[0].uid : null;
+      renderExamBoard();
+    });
+
+    // =========================================================
+    // 11. GLOBAL KEYBOARD SHORTCUTS (FLASHCARDS, QUIZ, EXAM)
+    // =========================================================
+    document.addEventListener("keydown", e => {
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+      // Flashcards
+      if (document.getElementById("tab-flashcards").classList.contains("active")) {
+        if (e.code === "Space") { e.preventDefault(); document.getElementById("fc-card").classList.toggle("flipped"); }
+        if (e.code === "ArrowRight") { fcIndex++; renderFlashcard(); }
+        if (e.code === "ArrowLeft") { fcIndex--; renderFlashcard(); }
+        if (e.key === "1" && fcDeck.length) { toggleStarred(fcDeck[fcIndex].id); renderFlashcard(); }
+        if (e.key === "2" && fcDeck.length) { toggleLearned(fcDeck[fcIndex].id); fcIndex++; renderFlashcard(); }
+        return;
+      }
+
+      // Quiz (Classify mode keys 1-6 & Enter for next)
+      if (document.getElementById("tab-quiz").classList.contains("active")) {
+        if (e.key === "Enter" && quizState.answered) {
+          e.preventDefault();
+          loadNextQuiz();
+          return;
+        }
+        if (document.getElementById("quiz-mode").value === "classify" && !quizState.answered && ["1","2","3","4","5","6"].includes(e.key)) {
+          const btn = document.querySelector(`#quiz-mc-area .opt-btn[data-cat="${e.key}"]`);
+          if (btn) btn.click();
+        }
+        return;
+      }
+
+      // Exam sorting fast keys 1-6
+      if (document.getElementById("tab-exam").classList.contains("active") && !examSubmitted && selectedUid) {
+        if (["1","2","3","4","5","6"].includes(e.key)) {
+          e.preventDefault();
+          placeToken(selectedUid, Number(e.key));
+        }
+      }
+    });
+
+    // Reset progress
+    document.getElementById("btn-reset-progress").addEventListener("click", () => {
+      if (confirm("Bạn có chắc muốn xóa toàn bộ tiến độ Đã thuộc, Cần ôn và Điểm cao nhất của Câu 2 không?")) {
+        state = { learned: [], starred: [], bestScore: null };
+        saveState();
+        renderLibrary();
+        alert("Đã đặt lại toàn bộ tiến độ!");
+      }
+    });
+
+    // Init
+    updateStatsBar();
+    renderTheory();
+    renderLibrary();
+  </script>
+</body>
+</html>
