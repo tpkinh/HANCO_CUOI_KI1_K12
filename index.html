@@ -1,422 +1,734 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07152c"><title>Hán Cổ 1 · Ôn thi Khóa XII</title><meta name="description" content="Học và ôn thi Hán Cổ 1 theo đề cương cuối học kỳ I Khóa XII."><style>
-:root{--ink:#24342f;--green:#28594a;--dark:#21463d;--muted:#74837c;--paper:#f6f8f5;--line:#e1e8e1;--white:#fff;--soft:#e8f1e9;--gold:#d3ab64;--red:#a7483f}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:"Be Vietnam Pro",Arial,sans-serif;color:var(--ink);font-size:15px;line-height:1.5}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.45}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #87ac94;outline-offset:2px}.app{min-height:100vh;display:grid;grid-template-columns:260px minmax(0,1fr)}aside{position:sticky;top:0;height:100vh;background:#fff;border-right:1px solid var(--line);padding:26px 16px;display:flex;flex-direction:column;z-index:10}.brand{display:flex;gap:12px;align-items:center;margin:0 10px 35px}.seal{width:48px;height:48px;background:var(--dark);color:#f6e6bf;border-radius:13px;display:grid;place-items:center;font-family:"Noto Serif SC",serif;font-size:30px;font-weight:600}.brand strong{font-size:19px;letter-spacing:.04em;color:var(--dark)}.brand strong span{color:#9e7540}.brand small,.sidebar-bottom small{display:block;font-size:12px;color:var(--muted)}nav{display:grid;gap:4px}.nav-section{font-size:11px;letter-spacing:.11em;text-transform:uppercase;font-weight:700;color:#8a978e;padding:16px 14px 7px}.nav-link{border:0;background:none;color:#51645b;width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:12px 13px;border-radius:9px;font-size:14px;font-weight:500}.nav-link .ni{width:24px;text-align:center;font-size:19px;color:#6d887a}.nav-link.active{background:#e5efe8;color:#255a47;font-weight:700}.nav-link.active .ni{color:#28594a}.nav-link:hover{background:#f2f6f1}.sidebar-bottom{margin-top:auto;padding:20px 12px;border-top:1px solid var(--line)}.sidebar-bottom a{font-size:14px;color:var(--green);text-decoration:none;display:block;margin-bottom:12px}.sidebar-bottom small{line-height:1.6}main{min-width:0}header{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:0 38px;gap:12px}.header-left,.header-right{display:flex;align-items:center;gap:12px}.header-right{font-size:13px;color:var(--muted)}.online{width:8px;height:8px;background:#82a68e;border-radius:50%}.avatar{width:34px;height:34px;border-radius:50%;background:#e7efe8;color:var(--green);display:grid;place-items:center;font:19px "Noto Serif SC",serif}.mobile-menu{display:none}#breadcrumb{color:#76857c;font-size:13px}.content{max-width:1240px;margin:auto;padding:32px 38px 42px}h1,h2,h3,p{margin-top:0}h1{font-size:30px;letter-spacing:-.04em;line-height:1.3;margin-bottom:10px}h2{font-size:21px;letter-spacing:-.025em}h3{font-size:16px;margin-bottom:6px}p{color:var(--muted)}.hero{background:var(--dark);color:white;border-radius:18px;padding:34px 36px;position:relative;overflow:hidden;min-height:232px;display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}.hero-content{max-width:75%;position:relative;z-index:1}.hero .eyebrow{color:#d8c596;letter-spacing:.14em;font-size:12px;font-weight:600;margin-bottom:11px}.hero h1{font-size:35px;max-width:530px;color:#fff}.hero p{color:#dbe7dd;margin-bottom:22px;font-size:15px}.hero-char{position:absolute;right:27px;top:-10px;font-size:178px;font-family:"Noto Serif SC",serif;color:#c6dfc8;opacity:.12;transform:rotate(-8deg);line-height:1.4;pointer-events:none}.btn{border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);padding:11px 17px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:background .16s}.btn:hover{background:#f0f5ef}.btn.primary{background:var(--green);border-color:var(--green);color:white}.btn.primary:hover{background:#21483c}.btn.gold{background:#e5c17e;border-color:#e5c17e;color:#29372d}.btn.danger{background:#fff1ee;color:#a7483f;border-color:#f1d5cf}.btn.good{background:#ebf5eb;color:#28603c;border-color:#d4e7d9}.btn.tiny{padding:7px 10px;font-size:12px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:30px}.stat{background:white;border:1px solid var(--line);border-radius:14px;padding:18px}.stat-label{color:var(--muted);font-size:13px}.stat-value{font-size:28px;font-weight:700;letter-spacing:-.05em;margin:5px 0}.stat-description{font-size:12px;color:var(--muted)}.section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.section-head h2{margin:0}.muted{color:var(--muted)}.lesson-list{display:grid;gap:10px}.lesson{padding:17px;background:#fff;border:1px solid var(--line);border-radius:13px;display:grid;grid-template-columns:56px minmax(0,1fr) 136px auto;align-items:center;gap:16px}.lesson-icon{width:52px;height:52px;background:#edf3ec;border-radius:13px;display:grid;place-items:center;color:#2c5b4d;font-family:"Noto Serif SC",serif;font-size:28px}.lesson h3{font-size:15px;margin-bottom:3px}.lesson p{font-size:13px;margin:0}.progress{height:7px;background:#e9eeea;border-radius:20px;overflow:hidden}.progress>i{display:block;height:100%;background:#719e7a;border-radius:20px}.progress-label{font-size:12px;color:#708378;margin-bottom:5px;display:flex;justify-content:space-between}.bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.panel{border:1px solid var(--line);background:white;border-radius:15px;padding:22px}.panel p{font-size:14px;margin-bottom:16px}.subhead{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:20px}.subhead p{margin:0}.tabs{display:flex;gap:5px;flex-wrap:wrap;padding:5px;border:1px solid var(--line);border-radius:12px;background:#fff;width:fit-content;margin-bottom:18px}.tab{border:none;background:transparent;color:#63756a;font-size:14px;font-weight:600;border-radius:8px;padding:10px 15px}.tab.active{background:var(--soft);color:var(--green)}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-bottom:17px}.toolbar select,.toolbar input{min-height:42px;border:1px solid var(--line);background:white;border-radius:9px;padding:8px 11px;color:var(--ink)}.toolbar label{font-size:13px;color:var(--muted)}.toolbar .grow{flex:1}.study-wrap{max-width:840px;margin:auto}.session-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;gap:10px;font-size:13px;color:var(--muted)}.session-progress{margin-bottom:16px}.study-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px;min-height:340px;box-shadow:0 8px 24px #23463d08;text-align:center}.kicker{text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:#849187;font-weight:600;margin-bottom:12px}.han{font-family:"Noto Serif SC","Microsoft YaHei",serif;line-height:1.35;letter-spacing:.07em;font-weight:500;font-size:clamp(43px,7vw,80px);overflow-wrap:anywhere;color:#244638;margin:16px 0 20px}.han.small{font-size:32px;margin:0}.prompt{font-size:14px;color:var(--muted);margin:0 0 16px}.answer{margin:18px auto 0;border-top:1px solid var(--line);padding:20px 0 0;text-align:center;max-width:680px}.answer strong{font-size:23px;display:block;color:var(--green);margin-bottom:8px}.answer p{line-height:1.65;font-size:15px;margin:6px 0;color:#53645a}.control-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}.muted-hint{font-size:12px;color:#8b9a90;margin-top:12px}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px auto;max-width:680px}.choice{border:1px solid #dce5dc;border-radius:10px;background:#f9fbf8;color:var(--ink);padding:14px;min-height:53px;font-weight:600;text-align:left}.choice:hover{border-color:#86a991}.choice.correct{background:#e8f5e8;border-color:#71ab80;color:#285a36}.choice.wrong{background:#fff1ed;border-color:#d8978e;color:#963d34}.field{width:100%;padding:13px;border:1px solid #d9e4d9;border-radius:10px;background:#f8faf8;outline:none;font-size:16px}.fieldwrap{max-width:610px;margin:12px auto;text-align:left}.fieldwrap label{display:block;font-size:13px;font-weight:600;color:#596f62;margin:8px 0}.fieldwrap textarea{min-height:118px;resize:vertical}.feedback{border-radius:10px;padding:12px 16px;margin:16px auto 0;max-width:680px;text-align:left;font-size:14px;background:#e9f3e9;color:#285c3f}.feedback.fail{background:#fdf0ec;color:#9d483e}.gridhan{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;margin:16px 0}.gridcell{position:relative;background:#f8faf7;border:1px solid var(--line);border-radius:8px;min-height:68px;display:grid;place-items:center;color:var(--ink);font-family:"Noto Serif SC",serif;font-size:27px}.gridcell small{font:10px Arial;position:absolute;top:5px;left:6px;color:var(--muted)}.gridcell.selected{background:#e4f0e5;border-color:#629779;box-shadow:inset 0 0 0 1px #629779;color:#1c553d}.gridcell.correct{background:#e6f4e7;border-color:#75aa83}.gridcell.wrong{background:#fff0ec;border-color:#d58f87}.table-wrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:13px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:12px;color:#697d6e;background:#f2f6f1;white-space:nowrap}td{font-size:14px}tr:last-child td{border-bottom:0}.tablehan{font:25px "Noto Serif SC",serif;color:var(--green);white-space:nowrap}.tag{display:inline-block;padding:4px 8px;border-radius:6px;font-size:12px;background:#edf2ec;color:#6d7e72;white-space:nowrap}.tag.good{background:#e2f2e6;color:#307348}.tag.bad{background:#fff0eb;color:#a44f42}.table-tools{display:flex;gap:9px;align-items:center}.empty{background:#fff;border:1px dashed #ccd9ce;border-radius:14px;padding:45px 20px;text-align:center}.note{background:#f4efe0;color:#785c2b;font-size:13px;padding:12px 15px;border-radius:10px;margin-bottom:16px}.exam-summary{display:grid;gap:10px;margin:20px 0}.exam-line{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}.score-big{font-size:54px;color:var(--green);font-weight:800;letter-spacing:-.07em}.score-big small{font-size:20px;color:var(--muted);letter-spacing:0}.exam-pill{background:#f0e9d9;padding:5px 9px;border-radius:8px;color:#8b6537;font-size:12px;font-weight:700}footer{padding:10px 30px 24px;text-align:center;color:#97a098;font-size:12px}#toast{position:fixed;bottom:20px;right:20px;background:var(--dark);color:#fff;border-radius:10px;padding:13px 17px;opacity:0;transform:translateY(12px);pointer-events:none;transition:.2s;z-index:50}#toast.show{opacity:1;transform:translateY(0)}
-@media(max-width:1050px){.app{grid-template-columns:220px 1fr}.content{padding:25px}.lesson{grid-template-columns:48px minmax(0,1fr) 100px auto;gap:11px}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:720px){.app{display:block}aside{position:fixed;left:0;top:0;width:250px;transform:translateX(-100%);transition:.2s;box-shadow:10px 0 30px #0002}aside.open{transform:translateX(0)}.mobile-menu{display:block;border:0;background:#edf3ec;border-radius:7px;font-size:22px;color:var(--green)}header{height:60px;padding:0 15px}.header-right{font-size:0;gap:8px}.content{padding:18px 13px 28px}.hero{padding:25px 19px;min-height:220px}.hero h1{font-size:28px}.hero-content{max-width:100%}.hero-char{right:0;font-size:155px}.stats{gap:8px}.stat{padding:13px}.stat-label{font-size:12px}.stat-value{font-size:23px}.lesson{grid-template-columns:44px minmax(0,1fr) auto;padding:13px;gap:9px}.lesson-icon{width:42px;height:42px;font-size:23px}.lesson .lesson-progress{display:none}.lesson h3{font-size:14px}.lesson p{font-size:12px}.lesson .btn{padding:9px 11px;font-size:12px}.bottom-grid{grid-template-columns:1fr}.subhead{flex-direction:column}.study-card{padding:23px 14px}.gridhan{grid-template-columns:repeat(5,1fr)}.gridcell{min-height:60px}.choices{gap:8px}.choice{padding:11px}.toolbar{gap:7px}.toolbar input{max-width:100%}.header-right .online{display:none}.tablehan{font-size:22px}.tab{font-size:12px;padding:8px 10px}h1{font-size:25px}.study-wrap{width:100%}}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hán Cổ 1 - Khóa XII | Cổng Vũ Trụ Ôn Thi Cuối Kỳ I</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #050714;
+      --glass: rgba(15, 22, 48, 0.7);
+      --glass-hover: rgba(22, 33, 72, 0.84);
+      --glass-border: rgba(148, 179, 255, 0.22);
+      --accent-cyan: #38bdf8;
+      --accent-purple: #a78bfa;
+      --accent-gold: #fbbf24;
+      --accent-green: #34d399;
+      --accent-pink: #f472b6;
+      --accent-orange: #fb923c;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --hanzi-font: 'Noto Serif TC', 'KaiTi', 'PMingLiU', 'Songti SC', serif;
+      --ui-font: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    }
 
-/* Offline midnight-blue cosmic theme */
-:root{
-  --ink:#edf6ff;--green:#6ed8ff;--dark:#071424;--muted:#a6bdd8;
-  --paper:#061123;--line:rgba(134,197,255,.20);--white:#10253f;
-  --soft:rgba(63,166,229,.17);--gold:#8ddaff;--red:#ffaaa6;
-  color-scheme:dark;
-}
-html{background:#050d20}
-body{
-  background:
-    radial-gradient(ellipse at 89% 8%,rgba(30,111,188,.41),transparent 38%),
-    radial-gradient(ellipse at 64% 75%,rgba(0,100,181,.27),transparent 48%),
-    radial-gradient(ellipse at 27% 36%,rgba(29,51,143,.32),transparent 44%),
-    linear-gradient(145deg,#050a1b 0%,#0a1939 49%,#041022 100%);
-  background-attachment:fixed;color:var(--ink);min-height:100vh;
-  font-family:"Be Vietnam Pro","Segoe UI",Arial,sans-serif;
-}
-body::before{
-  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-  background-image:radial-gradient(circle at 13.28% 1.37%,rgba(174,226,255,0.29) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 91.98% 3.52%,rgba(174,226,255,0.65) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 74.47% 19.26%,rgba(174,226,255,0.75) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 69.68% 97.40%,rgba(174,226,255,0.64) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 96.86% 79.10%,rgba(174,226,255,0.75) 0 1.8px,transparent 2.16px),
-    radial-gradient(circle at 52.80% 41.90%,rgba(174,226,255,0.40) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 27.12% 63.27%,rgba(174,226,255,0.27) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 87.77% 11.94%,rgba(174,226,255,0.79) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 81.31% 52.09%,rgba(174,226,255,0.70) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 8.64% 59.71%,rgba(174,226,255,0.81) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 27.09% 13.95%,rgba(174,226,255,0.56) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 17.63% 32.79%,rgba(174,226,255,0.78) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 98.86% 3.00%,rgba(174,226,255,0.42) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 8.41% 53.27%,rgba(174,226,255,0.66) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 5.73% 31.31%,rgba(174,226,255,0.73) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 22.55% 54.72%,rgba(174,226,255,0.79) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 86.86% 56.35%,rgba(174,226,255,0.59) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 68.66% 93.53%,rgba(174,226,255,0.79) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 44.95% 91.34%,rgba(174,226,255,0.79) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 25.13% 16.17%,rgba(174,226,255,0.54) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 66.77% 28.24%,rgba(174,226,255,0.76) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 14.68% 64.15%,rgba(174,226,255,0.26) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 52.91% 91.99%,rgba(174,226,255,0.38) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 26.58% 59.31%,rgba(174,226,255,0.74) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 72.23% 14.65%,rgba(174,226,255,0.67) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 20.93% 93.95%,rgba(174,226,255,0.27) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 52.75% 18.11%,rgba(174,226,255,0.36) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 72.05% 74.59%,rgba(174,226,255,0.32) 0 1.8px,transparent 2.16px),
-    radial-gradient(circle at 63.36% 47.26%,rgba(174,226,255,0.64) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 39.96% 48.87%,rgba(174,226,255,0.25) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 53.90% 40.58%,rgba(174,226,255,0.46) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 98.53% 75.99%,rgba(174,226,255,0.73) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 10.55% 23.04%,rgba(174,226,255,0.50) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 33.40% 84.15%,rgba(174,226,255,0.43) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 88.50% 72.35%,rgba(174,226,255,0.19) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 60.08% 95.37%,rgba(174,226,255,0.69) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 25.87% 83.85%,rgba(174,226,255,0.23) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 69.02% 40.90%,rgba(174,226,255,0.55) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 21.36% 36.98%,rgba(174,226,255,0.75) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 62.54% 98.00%,rgba(174,226,255,0.39) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 92.69% 47.60%,rgba(174,226,255,0.33) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 34.49% 70.22%,rgba(174,226,255,0.73) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 65.90% 14.47%,rgba(174,226,255,0.69) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 69.39% 10.51%,rgba(174,226,255,0.52) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 62.26% 64.72%,rgba(174,226,255,0.57) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 38.51% 47.45%,rgba(174,226,255,0.54) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 12.97% 68.23%,rgba(174,226,255,0.42) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 47.67% 9.23%,rgba(174,226,255,0.73) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 83.76% 6.69%,rgba(174,226,255,0.75) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 80.12% 30.45%,rgba(174,226,255,0.74) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 75.39% 10.55%,rgba(174,226,255,0.30) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 3.31% 31.39%,rgba(174,226,255,0.78) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 63.26% 46.13%,rgba(174,226,255,0.26) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 32.42% 59.75%,rgba(174,226,255,0.55) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 86.47% 97.49%,rgba(174,226,255,0.25) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 67.49% 50.63%,rgba(174,226,255,0.80) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 84.52% 98.30%,rgba(174,226,255,0.38) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 99.44% 9.64%,rgba(174,226,255,0.46) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 65.36% 54.06%,rgba(174,226,255,0.33) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 52.31% 29.80%,rgba(174,226,255,0.33) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 75.59% 30.37%,rgba(174,226,255,0.44) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 60.30% 25.66%,rgba(174,226,255,0.27) 0 1.8px,transparent 2.16px),
-    radial-gradient(circle at 90.03% 21.50%,rgba(174,226,255,0.25) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 18.80% 17.80%,rgba(174,226,255,0.41) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 18.39% 8.46%,rgba(174,226,255,0.23) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 24.04% 85.80%,rgba(174,226,255,0.63) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 91.12% 13.70%,rgba(174,226,255,0.47) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 18.61% 17.60%,rgba(174,226,255,0.73) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 20.28% 81.71%,rgba(174,226,255,0.34) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 6.51% 10.21%,rgba(174,226,255,0.53) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 2.58% 53.43%,rgba(174,226,255,0.74) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 75.82% 4.50%,rgba(174,226,255,0.66) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 86.10% 68.95%,rgba(174,226,255,0.44) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 54.79% 25.34%,rgba(174,226,255,0.59) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 39.94% 75.12%,rgba(174,226,255,0.29) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 46.90% 52.32%,rgba(174,226,255,0.24) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 38.36% 2.97%,rgba(174,226,255,0.48) 0 1.8px,transparent 2.16px),
-    radial-gradient(circle at 61.31% 79.01%,rgba(174,226,255,0.53) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 59.56% 1.81%,rgba(174,226,255,0.59) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 87.33% 30.01%,rgba(174,226,255,0.45) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 60.38% 86.15%,rgba(174,226,255,0.54) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 26.76% 90.96%,rgba(174,226,255,0.49) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 4.33% 84.29%,rgba(174,226,255,0.51) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 90.94% 25.32%,rgba(174,226,255,0.40) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 25.85% 45.48%,rgba(174,226,255,0.71) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 85.37% 3.12%,rgba(174,226,255,0.59) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 3.98% 67.43%,rgba(174,226,255,0.46) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 7.38% 82.34%,rgba(174,226,255,0.35) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 14.05% 78.47%,rgba(174,226,255,0.69) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 34.82% 85.09%,rgba(174,226,255,0.77) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 83.53% 39.65%,rgba(174,226,255,0.40) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 89.22% 72.79%,rgba(174,226,255,0.73) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 12.11% 60.80%,rgba(174,226,255,0.57) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 83.71% 23.24%,rgba(174,226,255,0.19) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 43.88% 93.24%,rgba(174,226,255,0.49) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 81.38% 30.62%,rgba(174,226,255,0.80) 0 1.8px,transparent 2.16px),
-    radial-gradient(circle at 69.96% 59.31%,rgba(174,226,255,0.38) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 13.51% 50.77%,rgba(174,226,255,0.70) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 74.85% 30.66%,rgba(174,226,255,0.48) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 5.35% 79.26%,rgba(174,226,255,0.29) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 1.24% 11.61%,rgba(174,226,255,0.36) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 0.32% 39.36%,rgba(174,226,255,0.61) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 34.80% 37.69%,rgba(174,226,255,0.77) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 55.31% 17.44%,rgba(174,226,255,0.28) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 4.74% 69.46%,rgba(174,226,255,0.35) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 61.03% 57.10%,rgba(174,226,255,0.64) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 2.04% 90.10%,rgba(174,226,255,0.42) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 71.12% 20.82%,rgba(174,226,255,0.68) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 81.13% 89.07%,rgba(174,226,255,0.43) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 31.26% 75.66%,rgba(174,226,255,0.28) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 7.47% 88.81%,rgba(174,226,255,0.70) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 67.63% 71.03%,rgba(174,226,255,0.72) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 7.96% 50.58%,rgba(174,226,255,0.45) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 34.28% 10.83%,rgba(174,226,255,0.24) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 66.58% 82.24%,rgba(174,226,255,0.26) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 22.38% 59.70%,rgba(174,226,255,0.20) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 88.51% 54.55%,rgba(174,226,255,0.70) 0 1.8px,transparent 2.16px),
-    radial-gradient(circle at 7.41% 80.89%,rgba(174,226,255,0.57) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 22.24% 39.54%,rgba(174,226,255,0.25) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 79.66% 45.51%,rgba(174,226,255,0.74) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 87.54% 25.81%,rgba(174,226,255,0.66) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 97.77% 39.53%,rgba(174,226,255,0.33) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 28.60% 87.01%,rgba(174,226,255,0.44) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 49.89% 56.13%,rgba(174,226,255,0.21) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 44.56% 56.37%,rgba(174,226,255,0.37) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 72.89% 9.97%,rgba(174,226,255,0.74) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 70.03% 11.07%,rgba(174,226,255,0.48) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 49.83% 16.72%,rgba(174,226,255,0.51) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 37.68% 6.86%,rgba(174,226,255,0.33) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 87.58% 71.48%,rgba(174,226,255,0.70) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 11.97% 62.37%,rgba(174,226,255,0.51) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 40.61% 54.31%,rgba(174,226,255,0.48) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 9.83% 83.42%,rgba(174,226,255,0.44) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 77.42% 13.10%,rgba(174,226,255,0.79) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 2.45% 9.18%,rgba(174,226,255,0.74) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 39.98% 11.65%,rgba(174,226,255,0.57) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 78.71% 7.58%,rgba(174,226,255,0.74) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 5.27% 70.29%,rgba(174,226,255,0.54) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 87.36% 82.98%,rgba(174,226,255,0.80) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 89.14% 18.19%,rgba(174,226,255,0.20) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 24.40% 29.83%,rgba(174,226,255,0.52) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 28.90% 56.66%,rgba(174,226,255,0.41) 0 1.8px,transparent 2.16px),
-    radial-gradient(circle at 20.62% 1.60%,rgba(174,226,255,0.23) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 30.44% 0.40%,rgba(174,226,255,0.52) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 33.19% 64.27%,rgba(174,226,255,0.80) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 74.15% 11.46%,rgba(174,226,255,0.50) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 2.77% 43.43%,rgba(174,226,255,0.72) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 8.38% 63.67%,rgba(174,226,255,0.73) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 92.67% 74.99%,rgba(174,226,255,0.27) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 33.63% 1.59%,rgba(174,226,255,0.23) 0 1.8px,transparent 2.16px),
-    radial-gradient(circle at 44.32% 76.94%,rgba(174,226,255,0.47) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 1.55% 27.57%,rgba(174,226,255,0.71) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 35.80% 74.65%,rgba(174,226,255,0.68) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 90.04% 55.67%,rgba(174,226,255,0.34) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 17.40% 92.10%,rgba(174,226,255,0.19) 0 1.3px,transparent 1.66px);
-  background-size:100% 100%;opacity:.72;
-}
-.app{position:relative;z-index:1}
-aside{background:linear-gradient(155deg,rgba(8,23,49,.98),rgba(7,17,36,.96));border-right:1px solid rgba(113,186,252,.2);box-shadow:10px 0 36px #020a1d32}
-.brand .seal{background:radial-gradient(circle at 32% 25%,#2a80b9,#142f64 66%,#0c193c);border:1px solid #84d7ff7a;color:#e0f7ff;box-shadow:0 0 22px #58bbff29}
-.brand strong{color:#edf7ff}.brand strong span{color:#a7e9fc}.brand small,.sidebar-bottom small{color:#92acc8}
-.nav-section{color:#7e9cbc}
-.nav-link{color:#a8c5de}.nav-link .ni{color:#7bbae3}
-.nav-link:hover{background:#17416b65;color:#f2faff}
-.nav-link.active{background:linear-gradient(100deg,#2476b74f,#143b6260);color:#d9f4ff;box-shadow:inset 3px 0 0 #72d6ff}
-.nav-link.active .ni,.sidebar-bottom a{color:#9bdfff}
-header{background:#07152cd6;backdrop-filter:blur(20px);border-color:var(--line)}
-.header-right,#breadcrumb{color:#a6bfda}.online{background:#54c8ff;box-shadow:0 0 12px #6bd7ff91}
-.avatar{background:#14375e;border:1px solid #55baf454;color:#b9ecff}
-.mobile-menu{background:#183c68;color:#c7edff}
-.content{padding-top:30px}
-.hero{
-  isolation:isolate;background:
-    radial-gradient(ellipse at 78% 50%,#1a72b64d,transparent 45%),
-    radial-gradient(ellipse at 99% 10%,#244b984a,transparent 38%),
-    linear-gradient(115deg,#0c2a4f 0%,#102b53 48%,#081a36 100%);
-  border:1px solid #65bcff50;box-shadow:0 16px 40px #020a1e66,inset 0 1px 0 #afd7ff12;
-  min-height:256px;
-}
-.hero::before{
-  content:"";position:absolute;z-index:-1;pointer-events:none;
-  width:350px;height:350px;right:-24px;top:10px;border-radius:50%;
-  background:
-    radial-gradient(ellipse at 24% 18%,#a7e9ff80 0%,#318bc7a6 15%,#24477d38 37%,transparent 54%),
-    repeating-linear-gradient(156deg,transparent 0 14px,#407cb822 29px,#60a5d521 33px,transparent 42px),
-    radial-gradient(circle at 22% 18%,#4499d2,#205893 38%,#0b254f 70%,#051123 90%);
-  box-shadow:-12px -10px 32px #87dfff40,inset 7px 6px 12px #a9f1ff8a,inset -28px -35px 78px #020c25;
-  border:1px solid #7ed5ff53;transform:rotate(-12deg)
-}
-.hero::after{
-  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:radial-gradient(circle at 20.05% 61.66%,rgba(174,226,255,0.31) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 37.74% 55.65%,rgba(174,226,255,0.49) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 26.72% 7.32%,rgba(174,226,255,0.53) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 61.23% 46.34%,rgba(174,226,255,0.39) 0 1.8px,transparent 2.16px),
-    radial-gradient(circle at 56.18% 69.62%,rgba(174,226,255,0.48) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 96.04% 44.37%,rgba(174,226,255,0.46) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 94.80% 43.72%,rgba(174,226,255,0.66) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 35.65% 91.05%,rgba(174,226,255,0.39) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 73.37% 55.56%,rgba(174,226,255,0.38) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 87.30% 65.97%,rgba(174,226,255,0.28) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 92.32% 42.37%,rgba(174,226,255,0.76) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 26.43% 12.52%,rgba(174,226,255,0.63) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 42.06% 64.71%,rgba(174,226,255,0.73) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 85.38% 89.62%,rgba(174,226,255,0.53) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 92.21% 80.91%,rgba(174,226,255,0.82) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 69.89% 67.94%,rgba(174,226,255,0.28) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 55.31% 87.88%,rgba(174,226,255,0.61) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 67.90% 39.30%,rgba(174,226,255,0.79) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 61.23% 68.93%,rgba(174,226,255,0.24) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 45.74% 72.38%,rgba(174,226,255,0.60) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 19.05% 84.04%,rgba(174,226,255,0.31) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 23.10% 65.56%,rgba(174,226,255,0.59) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 64.95% 74.10%,rgba(174,226,255,0.58) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 1.91% 1.23%,rgba(174,226,255,0.66) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 89.34% 37.27%,rgba(174,226,255,0.44) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 52.67% 5.11%,rgba(174,226,255,0.72) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 48.47% 17.03%,rgba(174,226,255,0.24) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 67.26% 75.05%,rgba(174,226,255,0.44) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 62.13% 56.59%,rgba(174,226,255,0.25) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 24.59% 29.25%,rgba(174,226,255,0.78) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 69.40% 58.39%,rgba(174,226,255,0.60) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 21.35% 65.08%,rgba(174,226,255,0.79) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 11.19% 79.86%,rgba(174,226,255,0.36) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 19.39% 38.22%,rgba(174,226,255,0.54) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 75.95% 45.61%,rgba(174,226,255,0.57) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 78.57% 95.10%,rgba(174,226,255,0.50) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 50.39% 85.51%,rgba(174,226,255,0.28) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 75.84% 79.72%,rgba(174,226,255,0.81) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 9.58% 79.60%,rgba(174,226,255,0.76) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 53.83% 28.70%,rgba(174,226,255,0.52) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 20.11% 59.40%,rgba(174,226,255,0.20) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 15.63% 42.51%,rgba(174,226,255,0.33) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 4.64% 53.73%,rgba(174,226,255,0.26) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 65.33% 84.98%,rgba(174,226,255,0.60) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 93.90% 38.88%,rgba(174,226,255,0.27) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 13.66% 34.43%,rgba(174,226,255,0.32) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 24.97% 46.28%,rgba(174,226,255,0.38) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 49.47% 88.13%,rgba(174,226,255,0.57) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 46.38% 27.49%,rgba(174,226,255,0.36) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 24.53% 11.87%,rgba(174,226,255,0.48) 0 0.7px,transparent 1.06px),
-    radial-gradient(circle at 49.05% 10.16%,rgba(174,226,255,0.22) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 49.18% 39.08%,rgba(174,226,255,0.63) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 95.98% 1.72%,rgba(174,226,255,0.39) 0 1px,transparent 1.36px),
-    radial-gradient(circle at 69.84% 95.63%,rgba(174,226,255,0.48) 0 1.3px,transparent 1.66px),
-    radial-gradient(circle at 91.10% 75.78%,rgba(174,226,255,0.52) 0 1px,transparent 1.36px);
-}
-.hero-content{max-width:70%}.hero .eyebrow{color:#8ad9ff}.hero h1{color:#f3faff;text-shadow:0 2px 24px #1a75ba84;font-size:37px}.hero p{color:#bfdbf0}
-.hero-char{font-family:"Noto Serif SC","Microsoft YaHei","SimSun",serif;color:#ddf5ff;opacity:.33;font-size:147px;right:70px;top:37px;z-index:0;text-shadow:0 0 28px #aeeaff75;transform:rotate(0)}
-.btn{background:linear-gradient(180deg,#17375a,#102844);color:#cfeaff;border-color:#78bbec38;box-shadow:0 2px 5px #020b1d38}
-.btn:hover{background:#214e78;border-color:#76ceff8c}
-.btn.primary{background:linear-gradient(180deg,#147ebd,#12639c);border-color:#4dc8ff83;color:#fff;box-shadow:0 5px 18px #0c6cb23d}
-.btn.primary:hover{background:#208dcd}
-.btn.gold{background:linear-gradient(125deg,#9eeeff,#60c4f4);border:1px solid #b6f1ff;color:#092641;box-shadow:0 5px 23px #39aeea49}
-.btn.gold:hover{background:#bdf1ff}
-.btn.danger{background:#6029336b;color:#ffbabc;border-color:#e37b925e}
-.btn.good{background:#0b5a634d;color:#9cece7;border-color:#44c5c871}
-.stats{gap:14px}
-.stat,.lesson,.panel,.table-wrap,.study-card,.tabs,.empty{
-  background:linear-gradient(150deg,rgba(19,45,76,.93),rgba(10,29,55,.94));
-  border-color:var(--line);box-shadow:0 8px 24px #020b2028,inset 0 1px 0 #c5e9ff08
-}
-.stat{position:relative;overflow:hidden}
-.stat::after{content:"";position:absolute;right:-20px;bottom:-46px;height:100px;width:100px;border-radius:50%;background:radial-gradient(circle,#268ccd28,transparent 72%);pointer-events:none}
-.stat-value{color:#b3e4ff;text-shadow:0 0 24px #47b5f330}.stat-label,.stat-description,.lesson p{color:#a6bdd8}
-.lesson-icon{background:radial-gradient(circle at 27% 20%,#2d74a6,#123d6a);border:1px solid #77caff44;color:#b8ebff;box-shadow:0 0 20px #268cdf19;font-family:"Noto Serif SC","Microsoft YaHei","SimSun",serif}
-.lesson h3,.panel h2,.section-head h2{color:#eef7ff}
-.progress{background:#06182fa6;border:1px solid #78b4df18;height:8px}
-.progress>i{background:linear-gradient(90deg,#1b89d1,#6ce0f8);box-shadow:0 0 9px #55d7ff50}
-.progress-label,.muted,.session-top,.prompt,.kicker,.muted-hint{color:#a2bad5}
-.tab{color:#a8bfda}.tab.active{background:#2870ac52;color:#aee9ff;border:1px solid #5caddc35}
-.toolbar select,.toolbar input,.field,select{background:#0b203b;color:#e4f6ff;border:1px solid #71b5df42;border-radius:9px}
-.toolbar label,.fieldwrap label{color:#b4cce4}
-select{padding:8px 10px}
-.field::placeholder,.toolbar input::placeholder{color:#789bbd}
-.han,.tablehan{font-family:"Noto Serif SC","Microsoft YaHei","SimSun",serif;color:#d4f2ff;text-shadow:0 0 22px #69cdff36}
-.study-card{background:radial-gradient(ellipse at 50% 25%,#24639b34,transparent 50%),linear-gradient(150deg,rgba(16,41,73,.98),rgba(9,26,51,.98));border-color:#6abfff42;min-height:360px}
-.answer strong{color:#8be1ff}.answer p{color:#c4d8eb}.answer{border-top-color:#8ccef52b}
-.choice,.gridcell{background:#102e5080;border-color:#72c1fc30;color:#d9f1ff}
-.choice:hover,.gridcell:hover{background:#1e4e797d;border-color:#72c1fc83}
-.choice.correct,.gridcell.correct{background:#126c6d60;border-color:#53dabd90;color:#b8f9e6}
-.choice.wrong,.gridcell.wrong{background:#682e3c9c;border-color:#e17b9290;color:#ffd2cf}
-.gridcell{font-family:"Noto Serif SC","Microsoft YaHei","SimSun",serif}
-.gridcell.selected{background:#1e78ac78;border-color:#7bdcff;color:#d9f8ff;box-shadow:inset 0 0 0 1px #71d5ff67}
-.gridcell small{color:#87b2d9}
-.feedback{background:#176c694d;color:#a5f4df;border:1px solid #51d6b650}
-.feedback.fail{background:#692f3e64;color:#ffbfbd;border-color:#d977935e}
-th{background:#112d50;color:#9dc5e7;border-color:#6cb4ef24}td{border-color:#6cb4ef22;color:#d6e8f6}
-.tag{background:#2b567d44;color:#afcfe7}.tag.good{background:#18635b5c;color:#9cf0d7}.tag.bad{background:#843b454e;color:#ffb7ae}
-.note{background:#3546647d;color:#d9d9f6;border:1px solid #acc7ff33}
-.exam-pill{background:#1b57796e;color:#a9e9ff}
-.score-big{color:#9de7ff}.score-big small{color:#abc2dc}
-footer{color:#8aa8c6}#toast{background:#14375c;color:#d9f6ff;border:1px solid #73c7ff4a;box-shadow:0 12px 25px #0007}
-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline-color:#7bd9ff}
-@media(max-width:720px){
-  .hero{min-height:245px}.hero::before{width:250px;height:250px;right:-80px;top:55px;opacity:.62}.hero-char{font-size:115px;right:2px;top:75px;opacity:.13}.hero-content{max-width:100%}.hero h1{font-size:29px}.stat{padding:13px}.stat-value{font-size:24px}.nav-link{font-size:14px}
-}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-</style></head><body><div class="app"><aside id="sidebar"><div class="brand"><div class="seal">漢</div><div><strong>HÁN CỔ <span>1</span></strong><small>Khóa XII · Học kỳ I</small></div></div><nav id="nav"></nav><div class="sidebar-bottom"><a href="https://drive.google.com/file/d/1NRDzt-BQ-uZW9ehSuAGw38_QRq4a-imo/view" target="_blank" rel="noopener">▤ &nbsp; Đề cương gốc</a><small>Học offline · Tiến độ lưu trên trình duyệt.</small></div></aside><main><header><div class="header-left"><button class="mobile-menu" aria-label="Mở menu" onclick="toggleNav()">☰</button><div id="breadcrumb">Ôn tập / Tổng quan</div></div><div class="header-right"><span class="online"></span> Học offline <div class="avatar">學</div></div></header><div id="main-content" class="content"></div><footer>Hán Cổ 1 · Dữ liệu theo đề cương cuối học kỳ I Khóa XII</footer></main></div><div id="toast" role="status"></div><script>
-const DATA = {"vocab": [{"id": "v1", "q": "安好", "answer": "An hảo", "note": "Bình an, khỏe mạnh."}, {"id": "v2", "q": "安家", "answer": "An gia", "note": "Ổn định chỗ ở, gây dựng nếp nhà."}, {"id": "v3", "q": "安全", "answer": "An toàn", "note": "Yên ổn, tránh được nguy hiểm."}, {"id": "v4", "q": "安生", "answer": "An sinh", "note": "Sống yên ổn, yên phận."}, {"id": "v5", "q": "安閒", "answer": "An nhàn", "note": "Yên ổn, thảnh thơi."}, {"id": "v6", "q": "安心", "answer": "An tâm", "note": "Yên lòng."}, {"id": "v7", "q": "八仙", "answer": "Bát tiên", "note": "Tám vị tiên trong truyện dân gian Trung Hoa."}, {"id": "v8", "q": "本道", "answer": "Bổn đạo", "note": "Đạo gốc, đường tu căn bản (nghĩa theo mặt chữ)."}, {"id": "v9", "q": "本末", "answer": "Bổn mạt", "note": "Gốc và ngọn, đầu và cuối."}, {"id": "v10", "q": "本人", "answer": "Bổn nhân", "note": "Chính người đang được nói đến."}, {"id": "v11", "q": "本生", "answer": "Bổn sinh", "note": "Những đời trước của Đức Phật, như trong các truyện kể về tiền thân."}, {"id": "v12", "q": "边/邊和", "answer": "Biên Hòa", "note": "Biên Hòa (tên địa danh)."}, {"id": "v13", "q": "不安", "answer": "Bất an", "note": "Không yên lòng, lo lắng."}, {"id": "v14", "q": "不道", "answer": "Bất đạo", "note": "Trái đạo lý."}, {"id": "v15", "q": "不和", "answer": "Bất hoà", "note": "Không hòa thuận."}, {"id": "v16", "q": "不滅/灭", "answer": "Bất diệt", "note": "Không mất đi."}, {"id": "v17", "q": "不明", "answer": "Bất minh", "note": "Không rõ ràng, không sáng tỏ."}, {"id": "v18", "q": "不孝", "answer": "Bất hiếu", "note": "Không biết kính yêu, chăm lo cho cha mẹ."}, {"id": "v19", "q": "不信", "answer": "Bất tín", "note": "Không đáng tin hoặc không giữ lời."}, {"id": "v20", "q": "長安", "answer": "Trường An", "note": "Trường An, tên một kinh đô xưa của Trung Hoa."}, {"id": "v21", "q": "長老", "answer": "Trưởng lão", "note": "Bậc cao tuổi. Trong nhà Phật, cũng là cách tôn xưng vị tu hành lớn tuổi hạ."}, {"id": "v22", "q": "長男", "answer": "Trưởng nam", "note": "Con trai cả."}, {"id": "v23", "q": "長女", "answer": "Trưởng nữ", "note": "Con gái cả."}, {"id": "v24", "q": "長上", "answer": "Trưởng thượng", "note": "Người bề trên, bậc lớn tuổi hơn."}, {"id": "v25", "q": "長生", "answer": "Trường sinh", "note": "Sống lâu."}, {"id": "v26", "q": "長者", "answer": "Trưởng giả", "note": "Người có tuổi hoặc có địa vị. Trong kinh Phật, thường chỉ người giàu có, được kính trọng."}, {"id": "v27", "q": "長子", "answer": "Trưởng tử", "note": "Người con cả, thường chỉ con trai cả."}, {"id": "v28", "q": "倡和", "answer": "Xướng họa", "note": "Một người cất tiếng, người khác hưởng ứng."}, {"id": "v29", "q": "大道", "answer": "Đại đạo", "note": "Con đường lớn. Cũng chỉ đạo lý lớn."}, {"id": "v30", "q": "大德", "answer": "Đại đức", "note": "Bậc có đức lớn, cũng là cách tôn xưng trong Phật giáo."}, {"id": "v31", "q": "大气", "answer": "Đại khí", "note": "Bầu khí bao quanh Trái Đất. Khi nói về tính cách, có thể chỉ sự rộng rãi, độ lượng."}, {"id": "v32", "q": "大僧", "answer": "Đại tăng", "note": "Vị tăng đã thọ giới đầy đủ. Trong một số ngữ cảnh, cũng là cách tôn xưng một vị tăng."}, {"id": "v33", "q": "大眾/众", "answer": "Đại chúng", "note": "Đông người. Trong chùa, thường chỉ toàn thể những người đang cùng tu học."}, {"id": "v34", "q": "道德", "answer": "Đạo đức", "note": "Những điều làm người nên giữ trong cách sống và cư xử."}, {"id": "v35", "q": "道法", "answer": "Đạo pháp", "note": "Giáo lý và phép tu của một đạo."}, {"id": "v36", "q": "道家", "answer": "Đạo gia", "note": "Người hoặc trường phái theo tư tưởng Lão– Trang."}, {"id": "v37", "q": "道路", "answer": "Đạo lộ", "note": "Đường đi."}, {"id": "v38", "q": "道人", "answer": "Đạo nhân", "note": "Người tu đạo."}, {"id": "v39", "q": "道士", "answer": "Đạo sĩ", "note": "Người tu theo Đạo giáo."}, {"id": "v40", "q": "道心", "answer": "Đạo tâm", "note": "Lòng hướng về đạo, muốn tu học."}, {"id": "v41", "q": "道行", "answer": "Đạo hạnh", "note": "Nếp sống và phẩm hạnh của người tu."}, {"id": "v42", "q": "德行", "answer": "Đức hạnh", "note": "Nết tốt thể hiện qua cách sống và việc làm."}, {"id": "v43", "q": "地道", "answer": "Địa đạo", "note": "Đường hầm dưới đất."}, {"id": "v44", "q": "地下", "answer": "Địa hạ", "note": "Dưới mặt đất."}, {"id": "v45", "q": "法家", "answer": "Pháp gia", "note": "Trường phái thời cổ Trung Hoa chủ trương dùng luật pháp để cai trị."}, {"id": "v46", "q": "法力", "answer": "Pháp lực", "note": "Sức mạnh của giáo pháp hoặc của phép tu."}, {"id": "v47", "q": "法門", "answer": "Pháp môn", "note": "Cách tu, con đường thực hành lời Phật dạy."}, {"id": "v48", "q": "法人", "answer": "Pháp nhân", "note": "Tổ chức có tư cách riêng trước pháp luật."}, {"id": "v49", "q": "法王", "answer": "Pháp vương", "note": "Bậc vua của giáo pháp, danh hiệu chỉ Đức Phật."}, {"id": "v50", "q": "法文", "answer": "Pháp văn", "note": "Văn bản về giáo pháp (theo nghĩa Phật học)."}, {"id": "v51", "q": "法學/学", "answer": "Pháp học", "note": "Việc học giáo pháp (theo nghĩa Phật học)."}, {"id": "v52", "q": "法雨", "answer": "Pháp vũ", "note": "Mưa pháp, ví lời dạy thấm vào lòng người như mưa thấm đất."}, {"id": "v53", "q": "法主", "answer": "Pháp chủ", "note": "Bậc đứng đầu về đạo pháp. Trong Phật giáo Việt Nam, đây cũng là một danh xưng."}, {"id": "v54", "q": "非法", "answer": "Phi pháp", "note": "Trái luật."}, {"id": "v55", "q": "風雨", "answer": "Phong vũ", "note": "Gió và mưa."}, {"id": "v56", "q": "全好", "answer": "Toàn hảo", "note": "Tốt đẹp mọi mặt (nghĩa theo mặt chữ)."}, {"id": "v57", "q": "人本", "answer": "Nhân bản", "note": "Lấy con người làm gốc."}, {"id": "v58", "q": "人道", "answer": "Nhân đạo", "note": "Đạo làm người. Trong Phật học, còn chỉ cõi người."}, {"id": "v59", "q": "人生", "answer": "Nhân sinh", "note": "Đời người, cuộc sống con người."}, {"id": "v60", "q": "日本", "answer": "Nhật Bản", "note": "Nước Nhật."}, {"id": "v61", "q": "入道", "answer": "Nhập đạo", "note": "Bước vào đường tu."}, {"id": "v62", "q": "入滅/灭", "answer": "Nhập diệt", "note": "Qua đời, cách nói kính trọng trong nhà Phật. Với Đức Phật, chỉ việc vào Niết-bàn."}, {"id": "v63", "q": "竹林", "answer": "Trúc Lâm", "note": "Rừng tre. Cũng là tên một dòng thiền Việt Nam."}, {"id": "v64", "q": "佛道", "answer": "Phật đạo", "note": "Con đường tu theo Đức Phật, cũng có thể chỉ quả vị Phật."}, {"id": "v65", "q": "佛法", "answer": "Phật pháp", "note": "Lời Phật dạy và con đường thực hành lời dạy ấy."}, {"id": "v66", "q": "佛日", "answer": "Phật nhật", "note": "Mặt trời Phật, hình ảnh ví ánh sáng trí tuệ của Đức Phật."}, {"id": "v67", "q": "佛土", "answer": "Phật thổ", "note": "Cõi của một vị Phật."}, {"id": "v68", "q": "佛心", "answer": "Phật tâm", "note": "Tâm của Phật."}, {"id": "v69", "q": "佛子", "answer": "Phật tử", "note": "Người theo học và thực hành lời Phật dạy."}, {"id": "v70", "q": "高明", "answer": "Cao minh", "note": "Hiểu biết sâu, sáng suốt."}, {"id": "v71", "q": "共和", "answer": "Cộng hòa", "note": "Thể chế mà người đứng đầu nhà nước không giữ ngôi theo lối cha truyền con nối."}, {"id": "v72", "q": "古本", "answer": "Cổ bản", "note": "Bản sách xưa, bản chép hoặc bản in cổ."}, {"id": "v73", "q": "古人", "answer": "Cổ nhân", "note": "Người thời xưa."}, {"id": "v74", "q": "古文", "answer": "Cổ văn", "note": "Văn viết thời xưa."}, {"id": "v75", "q": "古學", "answer": "Cổ học", "note": "Việc học sách vở và học thuật thời xưa."}, {"id": "v76", "q": "好汉", "answer": "Hảo hán", "note": "Người đàn ông gan dạ, có khí phách."}, {"id": "v77", "q": "好看", "answer": "Hảo khán", "note": "Đẹp mắt, dễ nhìn."}, {"id": "v78", "q": "好名", "answer": "Hảo danh", "note": "Ham tiếng tăm, thích được người khác biết đến."}, {"id": "v79", "q": "好生", "answer": "Hảo sinh", "note": "Quý sự sống, có lòng gìn giữ mạng sống."}, {"id": "v80", "q": "好學", "answer": "Hảo học", "note": "Ham học."}, {"id": "v81", "q": "和好", "answer": "Hòa hảo", "note": "Giữ quan hệ hòa thuận, thân thiện."}, {"id": "v82", "q": "和气", "answer": "Hòa khí", "note": "Sự hòa thuận, không khí êm ấm giữa mọi người."}, {"id": "v83", "q": "河仙", "answer": "Hà Tiên", "note": "Hà Tiên (tên địa danh)."}, {"id": "v84", "q": "吉地", "answer": "Cát địa", "note": "Đất lành, nơi được xem là tốt."}, {"id": "v85", "q": "吉人", "answer": "Cát nhân", "note": "Người có phúc, gặp điều lành."}, {"id": "v86", "q": "吉日", "answer": "Cát nhật", "note": "Ngày lành, ngày tốt."}, {"id": "v87", "q": "吉士", "answer": "Cát sĩ", "note": "Người có phẩm chất tốt (nghĩa theo mặt chữ)."}, {"id": "v88", "q": "家道", "answer": "Gia đạo", "note": "Nề nếp và cảnh sống của một gia đình."}, {"id": "v89", "q": "家信", "answer": "Gia tín", "note": "Thư hoặc tin tức từ gia đình."}, {"id": "v90", "q": "交好", "answer": "Giao hảo", "note": "Kết giao thân thiện với nhau."}, {"id": "v91", "q": "交時", "answer": "Giao thời", "note": "Lúc chuyển tiếp hoặc giao nhau giữa hai thời điểm (nghĩa theo mặt chữ)."}, {"id": "v92", "q": "金門", "answer": "Kim môn", "note": "Cửa vàng. Tùy văn cảnh, cũng có thể là tên riêng."}, {"id": "v93", "q": "金人", "answer": "Kim nhân", "note": "Tượng người bằng kim loại. Trong sử liệu, có thể chỉ người nước Kim."}, {"id": "v94", "q": "金石", "answer": "Kim thạch", "note": "Kim loại và đá. Cũng chỉ đồ đồng, bia đá có khắc chữ hoặc vật bền chắc."}, {"id": "v95", "q": "金言", "answer": "Kim ngôn", "note": "Lời quý giá, đáng ghi nhớ."}, {"id": "v96", "q": "金玉", "answer": "Kim ngọc", "note": "Vàng và ngọc, chỉ vật quý."}, {"id": "v97", "q": "口气", "answer": "Khẩu khí", "note": "Giọng điệu, cách nói năng."}, {"id": "v98", "q": "力田", "answer": "Lực điền", "note": "Dốc sức cày cấy, chăm làm ruộng."}, {"id": "v99", "q": "立德", "answer": "Lập đức", "note": "Gây dựng đức hạnh bằng việc làm."}, {"id": "v100", "q": "林地", "answer": "Lâm địa", "note": "Đất rừng."}, {"id": "v101", "q": "林木", "answer": "lâm mộc", "note": "Cây cối trong rừng."}, {"id": "v102", "q": "六道", "answer": "Lục đạo", "note": "Sáu nẻo tái sinh."}, {"id": "v103", "q": "六和", "answer": "Lục hòa", "note": "Sáu phép sống hòa thuận của người cùng tu."}, {"id": "v104", "q": "馬上", "answer": "mã thượng", "note": "Trên lưng ngựa. Trong tiếng Hán hiện đại, còn có nghĩa là ngay lập tức."}, {"id": "v105", "q": "明道", "answer": "Minh đạo", "note": "Làm sáng tỏ đạo lý."}, {"id": "v106", "q": "明徳", "answer": "Minh đức", "note": "Đức sáng. Cũng có thể hiểu là làm sáng đức tốt, tùy câu."}, {"id": "v107", "q": "明目", "answer": "Minh mục", "note": "Mắt sáng hoặc làm cho mắt sáng."}, {"id": "v108", "q": "明年", "answer": "Minh niên", "note": "Năm sau."}, {"id": "v109", "q": "明日", "answer": "Minh nhật", "note": "Ngày mai."}, {"id": "v110", "q": "明天", "answer": "Minh thiên", "note": "Ngày mai."}, {"id": "v111", "q": "明心", "answer": "Minh tâm", "note": "Hiểu rõ tâm mình, làm sáng tỏ tâm mình."}, {"id": "v112", "q": "明言", "answer": "Minh ngôn", "note": "Lời nói có ý nghĩa, đáng ghi nhớ."}, {"id": "v113", "q": "明月", "answer": "Minh nguyệt", "note": "Trăng sáng."}, {"id": "v114", "q": "男人", "answer": "Nam nhân", "note": "Người đàn ông."}, {"id": "v115", "q": "男生", "answer": "Nam sinh", "note": "Học sinh hoặc sinh viên nam."}, {"id": "v116", "q": "男子", "answer": "Nam tử", "note": "Con trai, người đàn ông."}, {"id": "v117", "q": "念法", "answer": "Niệm Pháp", "note": "Nhớ nghĩ đến lời Phật dạy."}, {"id": "v118", "q": "念佛", "answer": "Niệm Phật", "note": "Nhớ nghĩ đến Phật. Trong một số cách tu, thực hành bằng cách xưng danh Phật."}, {"id": "v119", "q": "念僧", "answer": "Niệm Tăng", "note": "Nhớ nghĩ đến Tăng đoàn và các phẩm hạnh của Tăng."}, {"id": "v120", "q": "千古", "answer": "Thiên cổ", "note": "Nghìn đời, từ rất lâu hoặc mãi về sau, tùy câu."}, {"id": "v121", "q": "千金", "answer": "Thiên kim", "note": "Nghìn lượng vàng, chỉ của cải hoặc điều rất quý."}, {"id": "v122", "q": "雲水", "answer": "Vân thủy", "note": "Mây và nước. Trong nhà Phật, có thể chỉ người tu đi đây đó để học đạo."}, {"id": "v123", "q": "正道", "answer": "Chính đạo", "note": "Đường ngay, con đường đúng đắn."}, {"id": "v124", "q": "中道", "answer": "Trung đạo", "note": "Con đường tu tránh hai cực đoan."}, {"id": "v125", "q": "中古", "answer": "Trung cổ", "note": "Thời kỳ ở giữa các giai đoạn cổ, tùy cách chia thời đại."}, {"id": "v126", "q": "众/眾生", "answer": "Chúng sinh", "note": "Các loài có sự sống và cảm nhận, theo cách dùng trong Phật giáo."}, {"id": "v127", "q": "僧人", "answer": "Tăng nhân", "note": "Người xuất gia tu Phật."}, {"id": "v128", "q": "僧士", "answer": "Tăng sĩ", "note": "Vị tu sĩ Phật giáo."}, {"id": "v129", "q": "僧眾/众", "answer": "Tăng chúng", "note": "Các vị tăng cùng sinh hoạt, tu học."}, {"id": "v130", "q": "山林", "answer": "Sơn lâm", "note": "Núi rừng."}, {"id": "v131", "q": "上古", "answer": "Thượng cổ", "note": "Thời xa xưa nhất, tùy cách chia thời đại."}, {"id": "v132", "q": "少女", "answer": "Thiếu nữ", "note": "Cô gái trẻ."}, {"id": "v133", "q": "石信", "answer": "Thạch tín", "note": "Tên một loại chất khoáng rất độc."}, {"id": "v134", "q": "水道", "answer": "Thủy đạo", "note": "Đường dẫn nước hoặc lối đi bằng đường thủy, tùy câu."}, {"id": "v135", "q": "水仙", "answer": "Thủy tiên", "note": "Hoa thủy tiên. Cũng có thể chỉ vị tiên ở dưới nước."}, {"id": "v136", "q": "思想", "answer": "Tư tưởng", "note": "Ý nghĩ hoặc hệ thống quan điểm của một người, một trường phái."}, {"id": "v137", "q": "四時", "answer": "Tứ thời", "note": "Bốn mùa."}, {"id": "v138", "q": "天道", "answer": "Thiên đạo", "note": "Lẽ vận hành của trời đất."}, {"id": "v139", "q": "天气", "answer": "Thiên khí", "note": "Thời tiết."}, {"id": "v140", "q": "天時", "answer": "Thiên thời", "note": "Thời điểm thuận lợi do thời thế hoặc trời đất đưa đến."}, {"id": "v141", "q": "天仙", "answer": "Thiên tiên", "note": "Vị tiên trên trời."}, {"id": "v142", "q": "天竹", "answer": "Thiên Trúc", "note": "Nếu chỉ nước Ấn Độ xưa, tên Thiên Trúc thường viết là 天竺. File gốc ghi 天竹."}, {"id": "v143", "q": "田地", "answer": "Điền địa", "note": "Ruộng đất. Cũng có thể chỉ hoàn cảnh, mức đạt được, tùy câu."}, {"id": "v144", "q": "田土", "answer": "Điền thổ", "note": "Đất ruộng."}, {"id": "v145", "q": "田主", "answer": "Điền chủ", "note": "Người làm chủ ruộng đất."}, {"id": "v146", "q": "同道", "answer": "Đồng đạo", "note": "Người cùng theo một đạo hoặc cùng chí hướng."}, {"id": "v147", "q": "同時", "answer": "Đồng thời", "note": "Cùng lúc."}, {"id": "v148", "q": "王道", "answer": "Vương đạo", "note": "Đường lối trị nước bằng nhân nghĩa."}, {"id": "v149", "q": "問安", "answer": "Vấn an", "note": "Hỏi thăm sức khỏe, thăm xem có được bình an không."}, {"id": "v150", "q": "問道", "answer": "Vấn đạo", "note": "Hỏi về đạo lý hoặc cách tu."}, {"id": "v151", "q": "午時", "answer": "Ngọ thời", "note": "Giờ Ngọ, khoảng từ 11 giờ đến 13 giờ."}, {"id": "v152", "q": "下士", "answer": "Hạ sĩ", "note": "Người bậc dưới hoặc người có phẩm bậc thấp, tùy văn cảnh."}, {"id": "v153", "q": "下土", "answer": "Hạ thổ", "note": "Cõi đất bên dưới, cõi người (trong lối nói cổ)."}, {"id": "v154", "q": "仙風", "answer": "Tiên phong", "note": "Phong thái thanh thoát như tiên."}, {"id": "v155", "q": "仙女", "answer": "Tiên nữ", "note": "Nàng tiên."}, {"id": "v156", "q": "仙子", "answer": "Tiên tử", "note": "Vị tiên."}, {"id": "v157", "q": "閒心", "answer": "Nhàn tâm", "note": "Lòng thảnh thơi, không vướng bận."}, {"id": "v158", "q": "小气", "answer": "Tiểu khí", "note": "Keo kiệt hoặc nhỏ nhen."}, {"id": "v159", "q": "孝道", "answer": "Hiếu đạo", "note": "Đạo làm con đối với cha mẹ."}, {"id": "v160", "q": "孝行", "answer": "Hiếu hành", "note": "Việc làm thể hiện lòng hiếu thảo."}, {"id": "v161", "q": "孝子", "answer": "Hiếu tử", "note": "Người con có hiếu."}, {"id": "v162", "q": "心目", "answer": "Tâm mục", "note": "Điều hiện ra trong tâm trí, hoặc trong lòng và trong mắt, tùy câu."}, {"id": "v163", "q": "心思", "answer": "Tâm tư", "note": "Những điều suy nghĩ và cảm nhận trong lòng."}, {"id": "v164", "q": "信女", "answer": "Tín nữ", "note": "Người nữ có lòng tin và theo học Phật."}, {"id": "v165", "q": "信心", "answer": "Tín tâm", "note": "Lòng tin."}, {"id": "v166", "q": "信用", "answer": "Tín dụng", "note": "Sự tin cậy. Trong việc vay mượn, chỉ việc cấp vốn với cam kết hoàn trả."}, {"id": "v167", "q": "信主", "answer": "Tín chủ", "note": "Người có lòng tin đứng ra cúng dường hoặc làm thí chủ."}, {"id": "v168", "q": "休閒", "answer": "Hưu nhàn", "note": "Nghỉ ngơi, thư thả."}, {"id": "v169", "q": "休学/學", "answer": "Hưu học", "note": "Tạm nghỉ học."}, {"id": "v170", "q": "修道", "answer": "Tu đạo", "note": "Rèn mình, thực hành theo đường đạo."}, {"id": "v171", "q": "学/學問", "answer": "Học vấn", "note": "Kiến thức và sự hiểu biết có được nhờ học hỏi."}, {"id": "v172", "q": "一時", "answer": "Nhất thời", "note": "Trong chốc lát, trong một lúc."}, {"id": "v173", "q": "因明", "answer": "Nhân minh", "note": "Môn lý luận Phật giáo về cách lập luận và chứng minh."}, {"id": "v174", "q": "雨衣", "answer": "Vũ y", "note": "Áo mưa."}, {"id": "v175", "q": "玉女", "answer": "Ngọc nữ", "note": "Cô gái đẹp như ngọc. Cũng chỉ tiên nữ trong một số truyện."}, {"id": "v176", "q": "玉山", "answer": "Ngọc sơn", "note": "Núi Ngọc (nghĩa mặt chữ), cũng có thể là tên riêng."}, {"id": "v177", "q": "玉石", "answer": "Ngọc thạch", "note": "Ngọc và đá. Tùy câu, có thể ví cho thứ quý và thứ thường."}, {"id": "v178", "q": "玉手", "answer": "Ngọc thủ", "note": "Bàn tay đẹp như ngọc."}, {"id": "v179", "q": "八不中道", "answer": "Bát bất trung đạo", "note": "Phép quán Trung đạo dùng tám phủ định để lìa những cách hiểu cực đoan."}, {"id": "v180", "q": "八大家", "answer": "Bát đại gia", "note": "Tám bậc văn gia lớn. Trong văn học Trung Hoa, thường chỉ tám nhà văn đời Đường và Tống."}, {"id": "v181", "q": "八大人觉/覺", "answer": "Bát đại nhân giác", "note": "Tám điều tỉnh thức của bậc đại nhân."}, {"id": "v182", "q": "八正道", "answer": "Bát chánh đạo", "note": "Tám cách tu chân chính dẫn đến thoát khổ."}, {"id": "v183", "q": "半字為師", "answer": "Bán tự vi sư", "note": "Dạy nửa chữ cũng đáng được kính là thầy."}, {"id": "v184", "q": "不二法门/門", "answer": "Bất nhị pháp môn", "note": "Cửa vào chỗ hiểu rằng các cặp đối đãi không tách thành hai thực thể riêng biệt."}, {"id": "v185", "q": "不生不灭/滅", "answer": "Bất sinh bất diệt", "note": "Không sinh ra, không mất đi."}, {"id": "v186", "q": "長生不老", "answer": "Trường sinh bất lão", "note": "Sống lâu mà không già."}, {"id": "v187", "q": "安生王", "answer": "An sinh vương", "note": "Tước hiệu của Trần Liễu, thân phụ Trần Hưng Đạo."}, {"id": "v188", "q": "大力士", "answer": "Đại lực sĩ", "note": "Người có sức mạnh hơn hẳn người thường."}, {"id": "v189", "q": "大小不一", "answer": "Đại tiểu bất nhất", "note": "Lớn nhỏ không đều."}, {"id": "v190", "q": "二十四孝", "answer": "Nhị thập tứ hiếu", "note": "Hai mươi bốn truyện kể về lòng hiếu thảo."}, {"id": "v191", "q": "佛法僧", "answer": "Phật Pháp Tăng", "note": "Đức Phật, lời dạy của Phật và Tăng đoàn."}, {"id": "v192", "q": "狗馬之心", "answer": "Cẩu mã chi tâm", "note": "Lòng trung thành của bề tôi đối với vua, ví như chó ngựa hết lòng với chủ."}, {"id": "v193", "q": "好人好事", "answer": "Hảo nhân hảo sự", "note": "Người tốt, việc tốt."}, {"id": "v194", "q": "金童玉女", "answer": "Kim đồng ngọc nữ", "note": "Cậu bé vàng, cô gái ngọc, thường chỉ đôi đồng nam và đồng nữ hầu cận tiên."}, {"id": "v195", "q": "九天玄女", "answer": "Cửu thiên huyền nữ", "note": "Nữ thần Huyền Nữ trên chín tầng trời."}, {"id": "v196", "q": "九玄七祖", "answer": "Cửu huyền thất tổ", "note": "Cách gọi chung nhiều đời tổ tiên trong tín ngưỡng thờ cúng."}, {"id": "v197", "q": "念佛法門", "answer": "Niệm Phật pháp môn", "note": "Cách tu bằng việc nhớ nghĩ đến Phật hoặc xưng danh Phật."}, {"id": "v198", "q": "女主人", "answer": "Nữ chủ nhân", "note": "Người phụ nữ làm chủ nhà hoặc chủ một nơi."}, {"id": "v199", "q": "犬馬之心", "answer": "Khuyển mã chi tâm", "note": "Lòng trung thành của bề tôi đối với vua, ví như chó ngựa hết lòng với chủ."}, {"id": "v200", "q": "三木成森", "answer": "Tam mộc thành sâm", "note": "Ba cây hợp thành rừng, gợi cách ghép ba chữ 木 thành chữ 森."}, {"id": "v201", "q": "三千大千", "answer": "Tam thiên đại thiên", "note": "Một hệ thế giới lớn gồm ba tầng nhóm nghìn thế giới, theo vũ trụ quan Phật giáo."}, {"id": "v202", "q": "三人同行", "answer": "Tam nhân đồng hành", "note": "Ba người cùng đi."}, {"id": "v203", "q": "三十六計", "answer": "Tam thập lục kế", "note": "Ba mươi sáu mưu kế."}, {"id": "v204", "q": "山高水長", "answer": "Sơn cao thủy trường", "note": "Núi cao, nước chảy dài. Thường ví đức độ hoặc ảnh hưởng còn mãi."}, {"id": "v205", "q": "思想家", "answer": "Tư tưởng gia", "note": "Người có hệ thống suy nghĩ và quan điểm sâu sắc, có ảnh hưởng."}, {"id": "v206", "q": "四大天王", "answer": "Tứ đại thiên vương", "note": "Bốn vị vua trời hộ trì bốn phương."}, {"id": "v207", "q": "四生之慈父", "answer": "Tứ sinh chi từ phụ", "note": "Người cha hiền của các loài sinh theo bốn cách, cách tôn xưng Đức Phật."}, {"id": "v208", "q": "天人之導師", "answer": "Thiên nhân chi đạo sư", "note": "Bậc thầy dẫn đường cho chư thiên và loài người, cách tôn xưng Đức Phật."}, {"id": "v209", "q": "天時地利人和", "answer": "Thiên thời địa lợi nhân hòa", "note": "Thời thế thuận, địa thế có lợi và lòng người hòa hợp."}, {"id": "v210", "q": "五行水火木金土", "answer": "Ngũ hành thủy hỏa mộc kim thổ", "note": "Năm hành gồm nước, lửa, gỗ, kim loại và đất."}, {"id": "v211", "q": "仙風道骨", "answer": "Tiên phong đạo cốt", "note": "Phong thái thanh thoát như tiên, cốt cách của người tu đạo."}, {"id": "v212", "q": "一日在囚", "answer": "Nhất nhật tại tù", "note": "Một ngày ở trong tù."}, {"id": "v213", "q": "一僧一寺", "answer": "Nhất tăng nhất tự", "note": "Một vị tăng, một ngôi chùa."}, {"id": "v214", "q": "一心念佛", "answer": "Nhất tâm niệm Phật", "note": "Một lòng nhớ nghĩ đến Phật hoặc xưng danh Phật."}, {"id": "v215", "q": "一字千金", "answer": "Nhất tự thiên kim", "note": "Một chữ đáng giá nghìn vàng, khen lời văn rất quý."}, {"id": "v216", "q": "一字為師", "answer": "Nhất tự vi sư", "note": "Dạy một chữ cũng đáng được kính là thầy."}], "classify": [{"id": "l1", "q": "田", "answer": "Tượng hình", "note": "Điền Ruộng Ruộng chia ô vuông – mô phỏng ruộng canh tác."}, {"id": "l2", "q": "電", "answer": "Tượng hình", "note": "Điện Điện lực, sét Mưa giông tạo sấm sét"}, {"id": "l3", "q": "禾", "answer": "Tượng hình", "note": "Hòa Lúa, cây lúa Hình cây lúa trổ bông."}, {"id": "l4", "q": "火", "answer": "Tượng hình", "note": "Hỏa Lửa Hình ngọn lửa bốc cháy."}, {"id": "l5", "q": "口", "answer": "Tượng hình", "note": "Khẩu Miệng, lời nói Mô phỏng hình cái miệng, khung tròn/ô vuông."}, {"id": "l6", "q": "气", "answer": "Tượng hình", "note": "Khí Khí, hơi Hơi nước hay lên"}, {"id": "l7", "q": "金", "answer": "Tượng hình", "note": "Kim Vàng, kim loại Hình tượng kim loại tỏa sáng → vàng, kim loại."}, {"id": "l8", "q": "米", "answer": "Tượng hình", "note": "Mễ Gạo Mô phỏng hạt gạo đã xay."}, {"id": "l9", "q": "木", "answer": "Tượng hình", "note": "Mộc Cây, gỗ Hình cây có thân, cành."}, {"id": "l10", "q": "玉", "answer": "Tượng hình", "note": "Ngọc Đá quý, ngọc Hình khối ngọc có dây xâu → tượng trưng cho ngọc quý."}, {"id": "l11", "q": "月", "answer": "Tượng hình", "note": "Nguyệt Mặt trăng, tháng Mô phỏng hình trăng lưỡi liềm."}, {"id": "l12", "q": "日", "answer": "Tượng hình", "note": "Nhật Mặt trời Hình mặt trời tròn có tia sáng."}, {"id": "l13", "q": "山", "answer": "Tượng hình", "note": "Sơn Núi Mô phỏng ba đỉnh núi."}, {"id": "l14", "q": "石", "answer": "Tượng hình", "note": "Thạch Đá Hình tảng đá – đơn giản mô phỏng vật thể tự nhiên."}, {"id": "l15", "q": "艸", "answer": "Tượng hình", "note": "Thảo Cỏ, cây cỏ Hình tượng hai chồi cỏ → cỏ cây."}, {"id": "l16", "q": "土", "answer": "Tượng hình", "note": "Thổ Đất Mô phỏng ụ đất, gò đất nhô lên."}, {"id": "l17", "q": "水", "answer": "Tượng hình", "note": "Thủy Nước Dòng nước chảy có nhánh → mô phỏng hình ảnh nước."}, {"id": "l18", "q": "竹", "answer": "Tượng hình", "note": "Trúc Cây tre Mô phỏng nhánh tre/chồi non."}, {"id": "l19", "q": "雲", "answer": "Tượng hình", "note": "Vân Mây Mưa và bộ mây 云"}, {"id": "l20", "q": "雨", "answer": "Tượng hình", "note": "Vũ Mưa Mô tả mưa rơi (trên có mây, dưới là các hạt mưa)."}, {"id": "l21", "q": "川", "answer": "Tượng hình", "note": "Xuyên Sông, dòng nước Mô phỏng ba dòng nước chảy → sông."}, {"id": "l22", "q": "下", "answer": "Chỉ sự", "note": "Hạ Dưới Dấu gạch ngang phía trên chỉ vị trí cao hơn, nét dưới chỉ vị trí thấp hơn."}, {"id": "l23", "q": "一", "answer": "Chỉ sự", "note": "Nhất Một Một nét ngang tượng trưng cho số 1."}, {"id": "l24", "q": "二", "answer": "Chỉ sự", "note": "Nhị Hai Hai nét ngang biểu thị con số \\\"hai\\\"."}, {"id": "l25", "q": "三", "answer": "Chỉ sự", "note": "Tam Ba Ba nét ngang biểu thị số 3."}, {"id": "l26", "q": "上", "answer": "Chỉ sự", "note": "Thượng Trên, phía trên Dấu gạch ngang phía dưới chỉ vị trí thấp hơn, nét trên chỉ vị trí cao hơn."}, {"id": "l27", "q": "安", "answer": "Hội ý", "note": "An Yên ổn, bình an Trong nhà \"宀\" có người \"女 (phụ nữ) chăm lo thì yên ổn"}, {"id": "l28", "q": "本", "answer": "Hội ý", "note": "Bản Gốc, căn bản, quyển (sách) Cây (木) có dấu gốc bên dưới → gốc rễ, căn bản."}, {"id": "l29", "q": "吉", "answer": "Hội ý", "note": "Cát Tốt lành, may mắn Kẻ sĩ 士khi nói 口là phải nói ra những điều hay lẽ đẹp"}, {"id": "l30", "q": "众", "answer": "Hội ý", "note": "Chúng Đám đông, nhiều người Ba người hợp lại → đám đông."}, {"id": "l31", "q": "灭", "answer": "Hội ý", "note": "Diệt Dập tắt, tiêu diệt Tay dập lửa → tắt, diệt."}, {"id": "l32", "q": "閒", "answer": "Hội ý", "note": "Gian / Nhàn Khoảng trống, yên tĩnh, nhàn rỗi Nguyệt \"月\" lai môn \"門\" hạ nhàn 月來門下閒"}, {"id": "l33", "q": "好", "answer": "Hội ý", "note": "Hảo Tốt, đẹp Mẹ \"女\" đứng gần con \"子\" là điều tuyệt vời nhất và tốt đẹp nhất."}, {"id": "l34", "q": "休", "answer": "Hội ý", "note": "Hưu Nghỉ ngơi \"亻\" (người) dựa vào \"木\" (cây) → nghỉ ngơi."}, {"id": "l35", "q": "看", "answer": "Hội ý", "note": "Khán Nhìn, xem \"手\" (tay) trên \"目\" (mắt) → tay che mắt để nhìn."}, {"id": "l36", "q": "林", "answer": "Hội ý", "note": "Lâm Rừng Hai cây \"木\" → rừng cây."}, {"id": "l37", "q": "明", "answer": "Hội ý", "note": "Minh Sáng, rõ ràng \"日\" (mặt trời) + \"月\" (mặt trăng) → ánh sáng, rõ ràng."}, {"id": "l38", "q": "男", "answer": "Hội ý", "note": "Nam Nam giới, đàn ông Người đàn ông男 phải bỏ sức \"力 \\\" ra cày ruộng \\\"田\\\" (ruộng)"}, {"id": "l39", "q": "閙", "answer": "Hội ý", "note": "Náo Ồn ào, náo nhiệt Thị 市 tại môn tiền 門 náo 閙 市 在門前閙 (Chợ ở trước cửa, ồn ào)"}, {"id": "l40", "q": "森", "answer": "Hội ý", "note": "Sâm Rừng rậm Ba cây \"木\" → rừng rậm."}, {"id": "l41", "q": "採", "answer": "Hội ý", "note": "Thái Hái trảo ở trên mộc là dùng tay 扌\"để lấy trái cây: là “hái”"}, {"id": "l42", "q": "天", "answer": "Hội ý", "note": "Thiên Trời Nhất đại vi thiên 一大為天"}, {"id": "l43", "q": "尖", "answer": "Hội ý", "note": "Tiêm Nhọn, sắc nhọn cái gì lớn 大mà nhỏ 小 dần thì sẽ nhọn"}, {"id": "l44", "q": "仙", "answer": "Hội ý", "note": "Tiên Người siêu thoát, thần tiên Muốn đắc đạo thành tiên 仙 thì con người 亻phải lên núi 山 tu luyện"}, {"id": "l45", "q": "信", "answer": "Hội ý", "note": "Tín Niềm tin, tin tưởng, lời hứa người 亻 đã nói ra lời 言thì phải giữ lời, tạo uy tín 信"}, {"id": "l46", "q": "尘", "answer": "Hội ý", "note": "Trần Bụi bặm, trần gian Bộ 小\" (nhỏ) + 土\" (đất) biểu âm → bụi đất nhỏ."}, {"id": "l47", "q": "囚", "answer": "Hội ý", "note": "Tù Bị giam giữ, tù nhân \\ 人\" bị nhốt trong 囗\" (khung) → tù nhân."}, {"id": "l48", "q": "問", "answer": "Hội ý", "note": "Vấn Hỏi, vấn đề Muốn hỏi 口 thì phải đến cửa nhà 門 người ta mà hỏi 問"}, {"id": "l49", "q": "王", "answer": "Hội ý", "note": "Vương Vua, vương giả Ba nét ngang tượng trưng cho thiên – địa – nhân, nối lại bởi nét sổ → ông vua làm chủ khắp 3 cõi"}, {"id": "l50", "q": "胡", "answer": "Hình thanh", "note": "Hồ Họ Hồ 胡志明"}, {"id": "l51", "q": "湖", "answer": "Hình thanh", "note": "Hồ Hồ nước Bộ 氵\" (nước) và âm hồ 胡 thành ao hồ"}, {"id": "l52", "q": "煳", "answer": "Hình thanh", "note": "Hồ Khét, cháy \\ 米\" (hỏa) + 胡\" (hồ) → khét, cháy"}, {"id": "l53", "q": "瑚", "answer": "Hình thanh", "note": "Hồ San hô Bộ 玉\" (ngọc – ) + 胡\" (hồ) → một loại ngọc quý."}, {"id": "l54", "q": "糊", "answer": "Hình thanh", "note": "Hồ Hồ đồ \\ 米\" (gạo) + 胡\" (hồ) → Hồ đồ 糊塗 lộn xộn"}, {"id": "l55", "q": "葫", "answer": "Hình thanh", "note": "Hồ quả bầu \\ 艹\" (cỏ, thực vật) và âm hồ 胡 thành bầu bí"}, {"id": "l56", "q": "蝴", "answer": "Hình thanh", "note": "Hồ Hồ điệp \\ 虫\" (sâu bọ) + 胡\" (hồ) → con bướm."}, {"id": "l57", "q": "青", "answer": "Hình thanh", "note": "Thanh Màu xanh, tuổi trẻ Bộ thanh 青"}, {"id": "l58", "q": "清", "answer": "Hình thanh", "note": "Thanh Trong sạch Bộ 氵\" (nước, ) + 青\" (thanh) → trong, sạch."}, {"id": "l59", "q": "請", "answer": "Hình thanh", "note": "Thỉnh Mời, xin, thỉnh cầu Bộ 言\" (lời nói ) + 青\" (thanh) → mời, thỉnh cầu."}, {"id": "l60", "q": "睛", "answer": "Hình thanh", "note": "Tinh Con ngươi, tròng mắt Bộ 目\" (mắt) + 青\" (thanh) → con ngươi."}, {"id": "l61", "q": "精", "answer": "Hình thanh", "note": "Tinh Tinh chất, tinh luyện Bộ 米\" (gạo) + 青\" (thanh) giã trắng, thuần, sạch, tốt, đẹp"}, {"id": "l62", "q": "情", "answer": "Hình thanh", "note": "Tình Tình cảm Bộ \"忄\" (tâm) + \"青\" (thanh) → tình cảm."}, {"id": "l63", "q": "晴", "answer": "Hình thanh", "note": "Tình Trời trong sáng Bộ \"日\" (trời) + \"青\" (thanh) → nắng, quang đãng."}, {"id": "l64", "q": "下", "answer": "Chuyển chú", "note": "Há Đi xuống Hạ下 nghĩa “ở dưới”, chuyển thành nghĩa đi xuống, đọc là há"}, {"id": "l65", "q": "月", "answer": "Chuyển chú", "note": "Nguyệt Tháng Nguyệt月 mặt trăng có nghĩa “tháng”"}, {"id": "l66", "q": "日", "answer": "Chuyển chú", "note": "Nhật Ngày Nhật日 là mặt trời, chuyển thành nghĩa “ngày”"}, {"id": "l67", "q": "少", "answer": "Chuyển chú", "note": "Thiểu / Thiếu Ít / Nhỏ tuổi Chữ 少 “thiểu” chuyển chú đọc thành “thiếu”"}, {"id": "l68", "q": "上", "answer": "Chuyển chú", "note": "Thướng Đi lên Thượng上 nghĩa “ở trên”, chuyển thành nghĩa “đi lên”,đọc là thướng"}, {"id": "l69", "q": "中", "answer": "Chuyển chú", "note": "Trúng / Trung Đúng / ở giữa Chữ 中 “trúng” chuyển chú thành “trung”"}, {"id": "l70", "q": "道", "answer": "Giả tá", "note": "Đạo Con đường/ Đạo đức Con đường => Đạo đức, đạo lý"}, {"id": "l71", "q": "好", "answer": "Giả tá", "note": "Hảo/ Hiếu Tốt / Yêu thích Hảo (tốt) => Hiếu (thích) - Hiếu học"}, {"id": "l72", "q": "和", "answer": "Giả tá", "note": "Hòa/ Họa Hòa hợp / Xướng họa Hòa (hòa hợp) => Họa trong xướng họa"}, {"id": "l73", "q": "令", "answer": "Giả tá", "note": "Lệnh Hiệu lệnh / Huyện lệnh Hiệu lệnh => Huyện lệnh (Chức quan)"}, {"id": "l74", "q": "離", "answer": "Giả tá", "note": "Ly Tên chim / Rời xa ly tên chim => ly trong ly biệt"}, {"id": "l75", "q": "長", "answer": "Giả tá", "note": "Trường / Trưởng Dài / Trưởng thành Trường dài => Trưởng lớn"}], "analysis": [{"id": "a1", "q": "安", "reading": "An", "type": "Hội ý", "answer": "Bộ Miên (宀) mái nhà ở trên, bộ Nữ (女) bên dưới. Phụ nữ ở trong nhà thì an ổn."}, {"id": "a2", "q": "好", "reading": "Hảo", "type": "Hội ý", "answer": "Bộ Nữ (女) cạnh chữ Tử (子). Người mẹ bên cạnh con là điều tốt đẹp."}, {"id": "a3", "q": "採", "reading": "Thái", "type": "Hội ý", "answer": "Gồm bộ Trảo (爫), bộ Mộc (木) và bộ Thủ (扌). Dùng tay hái trái trên cây."}, {"id": "a4", "q": "明", "reading": "Minh", "type": "Hội ý", "answer": "Ghép từ Nhật (日) và Nguyệt (月). Hai vầng sáng lớn nhất tạo nên sự sáng sủa."}, {"id": "a5", "q": "众", "reading": "Chúng", "type": "Hội ý", "answer": "Ba chữ Nhân (人) đứng cạnh nhau biểu thị số đông, quần chúng."}, {"id": "a6", "q": "林", "reading": "Lâm", "type": "Hội ý", "answer": "Hai chữ Mộc (木) ghép lại thành rừng."}, {"id": "a7", "q": "森", "reading": "Sâm", "type": "Hội ý", "answer": "Ba chữ Mộc (木) ghép lại thành rừng rậm rạp."}, {"id": "a8", "q": "本", "reading": "Bản", "type": "Chỉ sự", "answer": "Chữ Mộc (木) thêm gạch ngang ở dưới để chỉ phần gốc rễ."}, {"id": "a9", "q": "末", "reading": "Mạt", "type": "Chỉ sự", "answer": "Chữ Mộc (木) thêm gạch ngang ở trên để chỉ phần ngọn."}, {"id": "a10", "q": "休", "reading": "Hưu", "type": "Hội ý", "answer": "Chữ Nhân (亻) tựa vào chữ Mộc (木). Người tựa gốc cây để nghỉ ngơi."}, {"id": "a11", "q": "信", "reading": "Tín", "type": "Hội ý", "answer": "Lòng tin. Chữ Nhân (人) và chữ Ngôn (言). Lời con người nói ra phải đáng tin."}, {"id": "a12", "q": "囚", "reading": "Tù", "type": "Hội ý", "answer": "Bị tù. Chữ Nhân (人) nằm trong bộ Vi (囗). Người bị nhốt trong bốn bức tường là tù."}, {"id": "a13", "q": "鬧", "reading": "Náo", "type": "Hội ý", "answer": "Náo nhiệt. Bộ Thị (巿) trong bộ Môn (門). Nhà ở gần cửa chợ thì ồn ào, náo nhiệt."}, {"id": "a14", "q": "閒", "reading": "Nhàn", "type": "Hội ý", "answer": "Nhàn rỗi, rãnh rang. Bộ Nguyệt (月) dưới bộ Môn (門). Ngắm trăng qua khe cửa lúc nhàn rỗi."}, {"id": "a15", "q": "天", "reading": "Thiên", "type": "Hội ý", "answer": "Trời, ngày Chữ Đại (大) thêm nét ngang trên đầu để chỉ bầu trời."}, {"id": "a16", "q": "王", "reading": "Vương", "type": "Hội ý", "answer": "Ông vua. Ba nét ngang 三 (Trời - Đất – Người) kết hợp lại bằng nét sổ 丨, ý nói là ông vua làm chủ khắp 3 cõi."}, {"id": "a17", "q": "問", "reading": "Vấn", "type": "Hội ý", "answer": "Hỏi. Bộ Khẩu (口) trong bộ Môn (門). muốn hỏi thì phải đến cửa nhà người ta mà hỏi."}, {"id": "a18", "q": "男", "reading": "Nam", "type": "Hội ý", "answer": "Bộ Điền – Ruộng (田) trên bộ Lực – sức mạnh (力). Người đàn ông phải bỏ sức ra cày ruộng (vì là chủ gia đình)."}, {"id": "a19", "q": "仙", "reading": "Tiên", "type": "Hội ý", "answer": "Bộ Nhân (亻) cạnh chữ Sơn (山). Muốn đắc đạo thành tiên 仙 thì con người 亻 phải lên núi 山 tu luyện."}, {"id": "a20", "q": "吉", "reading": "Cát", "type": "Hội ý", "answer": "Tốt lành. Bộ Sĩ (士) trên bộ Khẩu (口). Kẻ sĩ nói lời hay là điều tốt lành."}, {"id": "a21", "q": "看", "reading": "Khán", "type": "Hội ý", "answer": "Nhìn, xem. Bộ Thủ (手) trên bộ Mục (目). Dùng tay che mắt để nhìn xa."}, {"id": "a22", "q": "灭", "reading": "Diệt", "type": "Hội ý", "answer": "Nét ngang trên bộ Hỏa (火). Đậy lửa lại thì lửa tắt (diệt)."}, {"id": "a23", "q": "尖", "reading": "Tiêm", "type": "Hội ý", "answer": "Nhọn. Chữ Tiểu (小) trên chữ Đại (大). Dưới to trên nhỏ là hình dáng nhọn."}, {"id": "a24", "q": "尘", "reading": "Trần", "type": "Hội ý", "answer": "Bụi bậm. Chữ Tiểu (小) trên bộ Thổ (土). Đất nhỏ li ti là bụi trần."}, {"id": "a25", "q": "古", "reading": "Cổ", "type": "Hội ý", "answer": "Chữ Thập (十) trên bộ Khẩu (口). Lời nói qua 10 đời trở thành chuyện cũ."}, {"id": "a26", "q": "章", "reading": "Chương", "type": "Hội ý", "answer": "Chữ lập 立đập chữ viết 曰, chữ viết 曰 đập chữ thập 十. Kết hợp chữ Lập (立), Viết (曰) và Thập (十) tạo thành chương sách."}, {"id": "a27", "q": "德", "reading": "Đức", "type": "Hội ý", "answer": "Ghép từ Xích (彳), Thập (十), Mục (目), Nhất (一), Tâm ( tâm). Tu dưỡng đạo đức. Câu thơ: Chim trích ( 彳) mà đậu cành tre, Thập trên (十) tứ dưới (四) nhất(一) đè chữ tâm (心)"}, {"id": "a28", "q": "孝", "reading": "Hiếu", "type": "Hội ý", "answer": "Nửa chữ Lão (老) trên chữ Tử (子). Con cái phụng dưỡng, cõng cha mẹ già. Câu thơ: “Đất (土) thì là đất bùn ao/ Ai cắm cây sào sao lại chẳng ngay/Con ai mà đứng ở đây/ Đứng thì chẳng đứng, vịn ngay vào sào”."}, {"id": "a29", "q": "時", "reading": "Thời", "type": "Hội ý", "answer": "Ghép từ Nhật (日), Thổ (土), Thốn (寸). Theo dõi bóng mặt trời để đo thời gian. Câu thơ gợi nhớ: “Mặt trời (日) đã xế về chùa (寺)”"}, {"id": "a30", "q": "思", "reading": "Tư", "type": "Hội ý", "answer": "Bộ Điền (田) trên bộ Tâm (心). Suy nghĩ, lo toan xuất phát từ tâm trí. Câu thơ: “Ruộng田kia ai cất lên cao/ Nửa vầng trăng khuyết, ba sao giữa trời”"}, {"id": "a31", "q": "想", "reading": "Tưởng", "type": "Hội ý", "answer": "Chữ Tương (相) trên bộ Tâm (心). Tưởng tượng, thương nhớ người phương xa. Câu thơ: Tựa cây (木) mỏi mắt (目) chờ mong, Người nơi xa ấy trong lòng (心) có hay?"}], "radicals": [{"id": "r1", "q": "丨", "answer": "Cổn", "strokes": 1, "note": "Nét sổ"}, {"id": "r2", "q": "人", "answer": "Nhân", "strokes": 2, "note": "Người"}, {"id": "r3", "q": "入", "answer": "Nhập", "strokes": 2, "note": "Vào"}, {"id": "r4", "q": "八", "answer": "Bát", "strokes": 2, "note": "Số 8"}, {"id": "r5", "q": "冫", "answer": "Băng", "strokes": 2, "note": "Nước đá, tuyết"}, {"id": "r6", "q": "刀", "answer": "Đao", "strokes": 2, "note": "Con dao"}, {"id": "r7", "q": "力", "answer": "Lực", "strokes": 2, "note": "Sức mạnh"}, {"id": "r8", "q": "十", "answer": "Thập", "strokes": 2, "note": "Số 10"}, {"id": "r9", "q": "口", "answer": "Khẩu", "strokes": 3, "note": "Miệng"}, {"id": "r10", "q": "土", "answer": "Thổ", "strokes": 3, "note": "Đất"}, {"id": "r11", "q": "士", "answer": "Sĩ", "strokes": 3, "note": "Kẻ sĩ, người học trò"}, {"id": "r12", "q": "大", "answer": "Đại", "strokes": 3, "note": "To, Lớn"}, {"id": "r13", "q": "女", "answer": "Nữ", "strokes": 3, "note": "Con gái, nữ giới"}, {"id": "r14", "q": "子", "answer": "Tử", "strokes": 3, "note": "Con (trai)"}, {"id": "r15", "q": "宀", "answer": "Miên", "strokes": 3, "note": "Mái nhà, mái che"}, {"id": "r16", "q": "小", "answer": "Tiểu", "strokes": 3, "note": "Nhỏ"}, {"id": "r17", "q": "山", "answer": "Sơn", "strokes": 3, "note": "Núi non"}, {"id": "r18", "q": "川", "answer": "Xuyên", "strokes": 3, "note": "Sông ngòi"}, {"id": "r19", "q": "工", "answer": "Công", "strokes": 3, "note": "Công việc, thợ"}, {"id": "r20", "q": "己", "answer": "Kỷ", "strokes": 3, "note": "Bản thân"}, {"id": "r21", "q": "干", "answer": "Can", "strokes": 3, "note": "Thiên Can,"}, {"id": "r22", "q": "心", "answer": "Tâm", "strokes": 4, "note": "tim"}, {"id": "r23", "q": "户", "answer": "Hộ", "strokes": 4, "note": "Cửa 1 cánh, hộ gia đình"}, {"id": "r24", "q": "手", "answer": "Thủ", "strokes": 4, "note": "tay"}, {"id": "r25", "q": "文", "answer": "Văn", "strokes": 4, "note": "Văn chương, môn văn"}, {"id": "r26", "q": "斤", "answer": "Cân", "strokes": 4, "note": "Cái búa, cái rìu ( 1 cân= 1⁄2 kg)"}, {"id": "r27", "q": "方", "answer": "Phương", "strokes": 4, "note": "Hình vuông, phương hướng"}, {"id": "r28", "q": "日", "answer": "Nhật", "strokes": 4, "note": "Mặt trời, ngày"}, {"id": "r29", "q": "月", "answer": "Nguyệt", "strokes": 4, "note": "Mặt trăng, tháng"}, {"id": "r30", "q": "木", "answer": "Mộc", "strokes": 4, "note": "Gỗ, cây cối"}, {"id": "r31", "q": "气", "answer": "Khí", "strokes": 4, "note": "Khí, không khí, Hơi"}, {"id": "r32", "q": "水", "answer": "Thủy", "strokes": 4, "note": "Nước"}, {"id": "r33", "q": "火", "answer": "Hỏa", "strokes": 4, "note": "Lửa"}, {"id": "r34", "q": "父", "answer": "Phụ", "strokes": 4, "note": "Cha"}, {"id": "r35", "q": "牛", "answer": "Ngưu", "strokes": 4, "note": "Con trâu"}, {"id": "r36", "q": "犬", "answer": "Khuyển", "strokes": 4, "note": "Con chó"}, {"id": "r37", "q": "玄", "answer": "Huyền", "strokes": 5, "note": "Màu Đen"}, {"id": "r38", "q": "玉", "answer": "Ngọc", "strokes": 5, "note": "Ngọc , đá quý"}, {"id": "r39", "q": "甘", "answer": "Cam", "strokes": 5, "note": "Ngọt"}, {"id": "r40", "q": "生", "answer": "Sinh", "strokes": 5, "note": "Sinh sôi, nảy nở"}, {"id": "r41", "q": "用", "answer": "Dụng", "strokes": 5, "note": "Dùng"}, {"id": "r42", "q": "田", "answer": "Điền", "strokes": 5, "note": "Ruộng"}, {"id": "r43", "q": "白", "answer": "Bạch", "strokes": 5, "note": "Màu trắng"}, {"id": "r44", "q": "皮", "answer": "Bì", "strokes": 5, "note": "Da"}, {"id": "r45", "q": "目", "answer": "Mục", "strokes": 5, "note": "Con mắt"}, {"id": "r46", "q": "矛", "answer": "Mâu", "strokes": 5, "note": "Mâu thuẫn"}, {"id": "r47", "q": "石", "answer": "Thạch", "strokes": 5, "note": "Đá"}, {"id": "r48", "q": "禾", "answer": "Hòa", "strokes": 5, "note": "Lúa"}, {"id": "r49", "q": "穴", "answer": "Huyệt", "strokes": 5, "note": "Huyệt vị, chỗ rỗng trống"}, {"id": "r50", "q": "立", "answer": "Lập", "strokes": 5, "note": "Đứng, thành lập"}], "groups": [{"lesson": 1, "grid": ["佛", "匝", "下", "交", "乃", "京", "三", "之", "仁", "先", "其", "兒", "六", "共", "元", "僧", "切", "冷", "刃", "冰", "則", "匡", "動", "助", "上", "勞", "匠", "亦", "乎", "冬"], "groups": [{"id": "g1-1", "q": "人(亻)", "reading": "Nhân", "positions": [1, 9, 16], "chars": ["佛", "仁", "僧"], "note": "Phật, Nhân, Tăng"}, {"id": "g1-2", "q": "一", "reading": "Nhất", "positions": [3, 7, 25], "chars": ["下", "三", "上"], "note": "Hạ, Tam, Thượng"}, {"id": "g1-3", "q": "丿", "reading": "Phiệt", "positions": [5, 8, 29], "chars": ["乃", "之", "乎"], "note": "Nãi, Chi, Hồ"}, {"id": "g1-4", "q": "亠", "reading": "Đầu", "positions": [4, 6, 28], "chars": ["交", "京", "亦"], "note": "Giao, Kinh, Diệc"}, {"id": "g1-5", "q": "儿", "reading": "Nhi", "positions": [10, 12, 15], "chars": ["先", "兒", "元"], "note": "Tiên, Nhi, Nguyên"}, {"id": "g1-6", "q": "八", "reading": "Bát", "positions": [11, 13, 14], "chars": ["其", "六", "共"], "note": "Kỳ, Lục, Cộng"}, {"id": "g1-7", "q": "冫", "reading": "Băng", "positions": [18, 20, 30], "chars": ["冷", "冰", "冬"], "note": "Lãnh, Băng, Đông"}, {"id": "g1-8", "q": "刀(刂)", "reading": "Đao", "positions": [17, 19, 21], "chars": ["切", "刃", "則"], "note": "Thiết, Nhận, Tắc"}, {"id": "g1-9", "q": "力", "reading": "Lực", "positions": [23, 24, 26], "chars": ["動", "助", "勞"], "note": "Động, Trợ, Lao"}, {"id": "g1-10", "q": "匚", "reading": "Phương", "positions": [2, 22, 27], "chars": ["匝", "匡", "匠"], "note": "Táp, Khuông, Tượng"}]}, {"lesson": 2, "grid": ["三", "匝", "下", "交", "千", "京", "佛", "半", "仁", "先", "其", "兒", "六", "共", "元", "冬", "切", "冷", "刃", "冰", "則", "匡", "動", "助", "上", "勞", "匠", "亦", "午", "僧"], "groups": [{"id": "g2-1", "q": "一", "reading": "Nhất", "positions": [1, 3, 25], "chars": ["三", "下", "上"], "note": "Tam, Hạ, Thượng"}, {"id": "g2-2", "q": "亠", "reading": "Đầu", "positions": [4, 6, 28], "chars": ["交", "京", "亦"], "note": "Giao, Kinh, Diệc"}, {"id": "g2-3", "q": "人(亻)", "reading": "Nhân", "positions": [7, 9, 30], "chars": ["佛", "仁", "僧"], "note": "Phật, Nhân, Tăng"}, {"id": "g2-4", "q": "儿", "reading": "Nhi", "positions": [10, 12, 15], "chars": ["先", "兒", "元"], "note": "Tiên, Nhi, Nguyên"}, {"id": "g2-5", "q": "八", "reading": "Bát", "positions": [11, 13, 14], "chars": ["其", "六", "共"], "note": "Kỳ, Lục, Cộng"}, {"id": "g2-6", "q": "冫", "reading": "Băng", "positions": [16, 18, 20], "chars": ["冬", "冷", "冰"], "note": "Đông, Lãnh, Băng"}, {"id": "g2-7", "q": "刀(刂)", "reading": "Đao", "positions": [17, 19, 21], "chars": ["切", "刃", "則"], "note": "Thiết, Nhận, Tắc"}, {"id": "g2-8", "q": "力", "reading": "Lực", "positions": [23, 24, 26], "chars": ["動", "助", "勞"], "note": "Động, Trợ, Lao"}, {"id": "g2-9", "q": "匚", "reading": "Phương", "positions": [2, 22, 27], "chars": ["匝", "匡", "匠"], "note": "Táp, Khuông, Tượng"}, {"id": "g2-10", "q": "十", "reading": "Thập", "positions": [5, 8, 29], "chars": ["千", "半", "午"], "note": "Thiên, Bán, Ngọ"}]}, {"lesson": 3, "grid": ["法", "天", "她", "品", "峨", "地", "少", "海", "坐", "堂", "很", "峰", "姐", "安", "孔", "姑", "吸", "味", "尖", "家", "往", "尚", "季", "夫", "宅", "律", "太", "嵋", "學", "渴"], "groups": [{"id": "g3-1", "q": "彳", "reading": "Xích", "positions": [11, 21, 26], "chars": ["很", "往", "律"], "note": "Ngận, Vãng, Luật"}, {"id": "g3-2", "q": "口", "reading": "Khẩu", "positions": [4, 17, 18], "chars": ["品", "吸", "味"], "note": "Phẩm, Hấp, Vị"}, {"id": "g3-3", "q": "大", "reading": "Đại", "positions": [2, 24, 27], "chars": ["天", "夫", "太"], "note": "Thiên, Phu, Thái"}, {"id": "g3-4", "q": "山", "reading": "Sơn", "positions": [5, 12, 28], "chars": ["峨", "峰", "嵋"], "note": "Nga, Phong, My"}, {"id": "g3-5", "q": "土", "reading": "Thổ", "positions": [6, 9, 10], "chars": ["地", "坐", "堂"], "note": "Địa, Tọa, Đường"}, {"id": "g3-6", "q": "女", "reading": "Nữ", "positions": [3, 13, 16], "chars": ["她", "姐", "姑"], "note": "Tha, Tỷ, Cô"}, {"id": "g3-7", "q": "水(氵)", "reading": "Thủy", "positions": [1, 8, 30], "chars": ["法", "海", "渴"], "note": "Pháp, Hải, Khát"}, {"id": "g3-8", "q": "小", "reading": "Tiểu", "positions": [7, 19, 22], "chars": ["少", "尖", "尚"], "note": "Thiểu, Tiêm, Thượng"}, {"id": "g3-9", "q": "宀", "reading": "Miên", "positions": [14, 20, 25], "chars": ["安", "家", "宅"], "note": "An, Gia, Trạch"}, {"id": "g3-10", "q": "子", "reading": "Tử", "positions": [15, 23, 29], "chars": ["孔", "季", "學"], "note": "Khổng, Quý, Học"}]}, {"lesson": 4, "grid": ["佛", "盂", "品", "牟", "很", "物", "天", "你", "河", "海", "朋", "朕", "時", "太", "春", "往", "牧", "益", "律", "家", "宅", "吾", "他", "盅", "法", "服", "夫", "安", "古", "是"], "groups": [{"id": "g4-1", "q": "人(亻)", "reading": "Nhân", "positions": [1, 8, 23], "chars": ["佛", "你", "他"], "note": "Phật, nhĩ, tha"}, {"id": "g4-2", "q": "皿", "reading": "Mãnh", "positions": [2, 18, 24], "chars": ["盂", "益", "盅"], "note": "Vu, ích, trung"}, {"id": "g4-3", "q": "牛", "reading": "Ngưu", "positions": [4, 6, 17], "chars": ["牟", "物", "牧"], "note": "Mưu, vật, mục"}, {"id": "g4-4", "q": "水(氵)", "reading": "Thủy", "positions": [9, 10, 25], "chars": ["河", "海", "法"], "note": "Hà, hải, pháp"}, {"id": "g4-5", "q": "月", "reading": "Nguyệt", "positions": [11, 12, 26], "chars": ["朋", "朕", "服"], "note": "Bằng, trẫm, phục"}, {"id": "g4-6", "q": "日", "reading": "Nhật", "positions": [13, 15, 30], "chars": ["時", "春", "是"], "note": "Thời, xuân, thị"}, {"id": "g4-7", "q": "彳", "reading": "Xích (Xước)", "positions": [5, 16, 19], "chars": ["很", "往", "律"], "note": "Ngận, vãng, luật"}, {"id": "g4-8", "q": "宀", "reading": "Miên", "positions": [20, 21, 28], "chars": ["家", "宅", "安"], "note": "Gia, trạch, an"}, {"id": "g4-9", "q": "口", "reading": "Khẩu", "positions": [3, 22, 29], "chars": ["品", "吾", "古"], "note": "Phẩm, ngô, cổ"}, {"id": "g4-10", "q": "大", "reading": "Đại", "positions": [7, 14, 27], "chars": ["天", "太", "夫"], "note": "Thiên, thái, phu"}]}, {"lesson": 5, "grid": ["天", "囚", "峨", "客", "學", "海", "因", "地", "堂", "太", "姐", "季", "夫", "姑", "悲", "法", "渴", "悟", "宅", "孔", "枯", "家", "森", "她", "坐", "林", "峰", "忠", "國", "嵋"], "groups": [{"id": "g5-1", "q": "山", "reading": "Sơn", "positions": [3, 27, 30], "chars": ["峨", "峰", "嵋"], "note": "Nga, Phong, My"}, {"id": "g5-2", "q": "大", "reading": "Đại", "positions": [1, 10, 13], "chars": ["天", "太", "夫"], "note": "Thiên, Thái, Phu"}, {"id": "g5-3", "q": "囗", "reading": "Vi", "positions": [2, 7, 29], "chars": ["囚", "因", "國"], "note": "Tù, Nhân, Quốc"}, {"id": "g5-4", "q": "土", "reading": "Thổ", "positions": [8, 9, 25], "chars": ["地", "堂", "坐"], "note": "Địa, Đường, Tọa"}, {"id": "g5-5", "q": "女", "reading": "Nữ", "positions": [11, 14, 24], "chars": ["姐", "姑", "她"], "note": "Tỷ, Cô, Tha"}, {"id": "g5-6", "q": "心忄", "reading": "Tâm", "positions": [15, 18, 28], "chars": ["悲", "悟", "忠"], "note": "Bi, Ngộ, Trung"}, {"id": "g5-7", "q": "水氵", "reading": "Thủy", "positions": [6, 16, 17], "chars": ["海", "法", "渴"], "note": "Hải, Pháp, Khát"}, {"id": "g5-8", "q": "宀", "reading": "Miên", "positions": [4, 19, 22], "chars": ["客", "宅", "家"], "note": "Khách, Trạch, Gia"}, {"id": "g5-9", "q": "子", "reading": "Tử", "positions": [5, 12, 20], "chars": ["學", "季", "孔"], "note": "Học, Quý, Khổng"}, {"id": "g5-10", "q": "木", "reading": "Mộc", "positions": [21, 23, 26], "chars": ["枯", "森", "林"], "note": "Khô, Sâm, Lâm"}]}, {"lesson": 6, "grid": ["爺", "下", "吸", "彼", "往", "疫", "爹", "受", "想", "晚", "律", "品", "爸", "痣", "時", "祖", "神", "姑", "姓", "上", "性", "奶", "反", "是", "取", "祝", "味", "病", "三", "慈"], "groups": [{"id": "g6-1", "q": "一", "reading": "Nhất", "positions": [2, 20, 29], "chars": ["下", "上", "三"], "note": "Hạ, thượng, tam"}, {"id": "g6-2", "q": "口", "reading": "Khẩu", "positions": [3, 12, 27], "chars": ["吸", "品", "味"], "note": "Hấp, phẩm, vị"}, {"id": "g6-3", "q": "彳", "reading": "Xích (Xước)", "positions": [4, 5, 11], "chars": ["彼", "往", "律"], "note": "Bỉ, vãng, luật"}, {"id": "g6-4", "q": "日", "reading": "Nhật", "positions": [10, 15, 24], "chars": ["晚", "時", "是"], "note": "Vãn, thời, thị"}, {"id": "g6-5", "q": "女", "reading": "Nữ", "positions": [18, 19, 22], "chars": ["姑", "姓", "奶"], "note": "Cô, tính, nãi"}, {"id": "g6-6", "q": "心(忄)", "reading": "Tâm", "positions": [9, 21, 30], "chars": ["想", "性", "慈"], "note": "Tưởng, tính, từ"}, {"id": "g6-7", "q": "父", "reading": "Phụ", "positions": [1, 7, 13], "chars": ["爺", "爹", "爸"], "note": "Gia, đa, ba"}, {"id": "g6-8", "q": "疒", "reading": "Nạch", "positions": [6, 14, 28], "chars": ["疫", "痣", "病"], "note": "Dịch, chí, bệnh"}, {"id": "g6-9", "q": "示(礻)", "reading": "Thị", "positions": [16, 17, 26], "chars": ["祖", "神", "祝"], "note": "Tổ, thần, chúc"}, {"id": "g6-10", "q": "又", "reading": "Hựu", "positions": [8, 23, 25], "chars": ["受", "反", "取"], "note": "Thụ, phản, thủ"}]}, {"lesson": 7, "grid": ["尚", "尺", "居", "姑", "氛", "店", "每", "府", "斥", "悲", "尼", "想", "悟", "斬", "斧", "根", "母", "奶", "毒", "廟", "毬", "姓", "毯", "林", "毧", "尖", "氣", "枯", "氧", "少"], "groups": [{"id": "g7-1", "q": "小", "reading": "Tiểu", "positions": [1, 26, 30], "chars": ["尚", "尖", "少"], "note": "Thượng, Tiêm, Thiếu"}, {"id": "g7-2", "q": "尸", "reading": "Thi", "positions": [2, 3, 11], "chars": ["尺", "居", "尼"], "note": "Xích, Cư, Ni"}, {"id": "g7-3", "q": "女", "reading": "Nữ", "positions": [4, 18, 22], "chars": ["姑", "奶", "姓"], "note": "Cô, Nãi, Tính"}, {"id": "g7-4", "q": "广", "reading": "Nghiễm", "positions": [6, 8, 20], "chars": ["店", "府", "廟"], "note": "Điếm, Phủ, Miếu"}, {"id": "g7-5", "q": "斤", "reading": "Cân", "positions": [9, 14, 15], "chars": ["斥", "斬", "斧"], "note": "Xích, Trảm, Phủ"}, {"id": "g7-6", "q": "心(忄)", "reading": "Tâm", "positions": [10, 12, 13], "chars": ["悲", "想", "悟"], "note": "Bi, Tưởng, Ngộ"}, {"id": "g7-7", "q": "木", "reading": "Mộc", "positions": [16, 24, 28], "chars": ["根", "林", "枯"], "note": "Căn, Lâm, Khô"}, {"id": "g7-8", "q": "毋", "reading": "Vô", "positions": [7, 17, 19], "chars": ["每", "母", "毒"], "note": "Mỗi, Mẫu, Độc"}, {"id": "g7-9", "q": "毛", "reading": "Mao", "positions": [21, 23, 25], "chars": ["毬", "毯", "毧"], "note": "Cầu, Thảm, Nhung"}, {"id": "g7-10", "q": "气", "reading": "Khí", "positions": [5, 27, 29], "chars": ["氛", "氣", "氧"], "note": "Phân, Khí, Dưỡng"}]}, {"lesson": 8, "grid": ["炒", "版", "空", "狗", "瑪", "燈", "琉", "由", "犯", "申", "百", "眼", "的", "砂", "眉", "研", "狼", "私", "皇", "科", "究", "瑙", "牌", "甲", "牒", "硯", "眠", "窗", "種", "灶"], "groups": [{"id": "g8-1", "q": "火", "reading": "Hỏa", "positions": [1, 6, 30], "chars": ["炒", "燈", "灶"], "note": "Xào, Đăng, Táo"}, {"id": "g8-2", "q": "片", "reading": "Phiến", "positions": [2, 23, 25], "chars": ["版", "牌", "牒"], "note": "Bản, Bài, Điệp"}, {"id": "g8-3", "q": "犬(犭)", "reading": "Khuyển", "positions": [4, 9, 17], "chars": ["狗", "犯", "狼"], "note": "Cẩu, Phạm, Lang"}, {"id": "g8-4", "q": "玉", "reading": "Ngọc", "positions": [5, 7, 22], "chars": ["瑪", "琉", "瑙"], "note": "Mã, Lưu, Não"}, {"id": "g8-5", "q": "田", "reading": "Điền", "positions": [8, 10, 24], "chars": ["由", "申", "甲"], "note": "Do, Thân, Giáp"}, {"id": "g8-6", "q": "白", "reading": "Bạch", "positions": [11, 13, 19], "chars": ["百", "的", "皇"], "note": "Bách, Đích, Hoàng"}, {"id": "g8-7", "q": "目", "reading": "Mục", "positions": [12, 15, 27], "chars": ["眼", "眉", "眠"], "note": "Nhãn, My, Miên"}, {"id": "g8-8", "q": "石", "reading": "Thạch", "positions": [14, 16, 26], "chars": ["砂", "研", "硯"], "note": "Sa, Nghiên, Nghiễn"}, {"id": "g8-9", "q": "禾", "reading": "Hòa", "positions": [18, 20, 29], "chars": ["私", "科", "種"], "note": "Tư, Khoa, Chủng"}, {"id": "g8-10", "q": "穴", "reading": "Huyệt", "positions": [3, 21, 28], "chars": ["空", "究", "窗"], "note": "Không, Cứu, Song"}]}, {"lesson": 9, "grid": ["朕", "知", "欣", "朋", "步", "甩", "短", "爭", "校", "爲", "此", "有", "武", "禺", "离", "疏", "矩", "甫", "爬", "故", "欲", "末", "疎", "禹", "甬", "放", "歡", "材", "改", "疑"], "groups": [{"id": "g9-1", "q": "欠", "reading": "Khiếm", "positions": [3, 21, 27], "chars": ["欣", "欲", "歡"], "note": "Hân, dục, hoan"}, {"id": "g9-2", "q": "止", "reading": "Chỉ", "positions": [5, 11, 13], "chars": ["步", "此", "武"], "note": "Bộ, thử, vũ"}, {"id": "g9-3", "q": "爪", "reading": "Trảo", "positions": [8, 10, 19], "chars": ["爭", "爲", "爬"], "note": "Tranh, vi, ba"}, {"id": "g9-4", "q": "用", "reading": "Dụng", "positions": [6, 18, 25], "chars": ["甩", "甫", "甬"], "note": "Suất, phủ, dũng"}, {"id": "g9-5", "q": "疋(匹)", "reading": "Sơ", "positions": [16, 23, 30], "chars": ["疏", "疎", "疑"], "note": "Sơ, sơ, nghi"}, {"id": "g9-6", "q": "矢", "reading": "Thỉ", "positions": [2, 7, 17], "chars": ["知", "短", "矩"], "note": "Tri, đoản, củ"}, {"id": "g9-7", "q": "禸", "reading": "Nhựu", "positions": [14, 15, 24], "chars": ["禺", "离", "禹"], "note": "Ngung, li, vũ"}, {"id": "g9-8", "q": "木", "reading": "Mộc", "positions": [9, 22, 28], "chars": ["校", "末", "材"], "note": "Giáo, mạt, tài"}, {"id": "g9-9", "q": "月", "reading": "Nguyệt", "positions": [1, 4, 12], "chars": ["朕", "朋", "有"], "note": "Trẫm, bằng, hữu"}, {"id": "g9-10", "q": "攴(攵)", "reading": "Phộc", "positions": [20, 26, 29], "chars": ["故", "放", "改"], "note": "Cố, phóng, cải"}]}]};
+    body {
+      font-family: var(--ui-font);
+      color: var(--text-main);
+      background: var(--bg-deep);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.58;
+    }
 
-const sections=[
-{id:'vocab',name:'Từ vựng',desc:'Phiên âm Hán Việt',icon:'文',pages:'Trang 2–13',count:216,unit:'cụm từ',test:20},
-{id:'classify',name:'Phân loại Lục thư',desc:'6 loại cấu tạo chữ Hán',icon:'六',pages:'Trang 14–20',count:75,unit:'mục',test:75},
-{id:'analysis',name:'Phân tích Lục thư',desc:'Luyện trình bày tự luận và câu thơ',icon:'解',pages:'Trang 21–28',count:31,unit:'chữ',test:10},
-{id:'radicals',name:'Tên bộ, số nét, ý nghĩa',desc:'Ghi nhớ bộ thủ',icon:'部',pages:'Trang 29–32',count:50,unit:'bộ thủ',test:10},
-{id:'groups',name:'Nhận diện bộ thủ',desc:'Xếp 30 chữ vào 10 bộ theo từng bảng',icon:'字',pages:'Trang 33–42',count:90,unit:'nhóm · 9 bài',test:10}];
-const types=['Tượng hình','Chỉ sự','Hội ý','Hình thanh','Chuyển chú','Giả tá'];
-const theory=[
-['Tượng hình','Mô phỏng hình dạng vật cụ thể.','日 月 山 水'],
-['Chỉ sự','Thêm ký hiệu hoặc dùng nét để chỉ khái niệm, vị trí.','一 二 三 上 下'],
-['Hội ý','Kết hợp ý nghĩa các thành phần để tạo ý mới.','安 好 林 明'],
-['Hình thanh','Một phần gợi nghĩa, một phần gợi âm đọc.','清 情 晴 精'],
-['Chuyển chú','Theo đề cương: mở rộng từ nghĩa gốc sang nghĩa liên quan.','日 月 上 下'],
-['Giả tá','Theo đề cương: dùng chữ theo âm đọc mượn hoặc nghĩa khác.','好 長 和 令']];
-let store={history:{},exams:[]};try{store=JSON.parse(localStorage.getItem('han-co-xii-v1-offline')||'null')||store}catch(e){}
-store.history=store.history||{};store.exams=store.exams||[];
-const root=document.querySelector('#main-content'),nav=document.querySelector('#nav');let page='home',section='vocab',mode='flash',filter='all',lesson=1,query='',listPage=1,queue=[],idx=0,revealed=false,feedback=null,picks=[],exam=null;
-const all={...DATA,groups:DATA.groups.flatMap(x=>x.groups.map(g=>({...g,lesson:x.lesson,grid:x.grid,answer:g.chars.join('、')})))};
-const allItems=sections.flatMap(s=>all[s.id].map(x=>({...x,section:s.id})));
-const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const norm=s=>String(s??'').normalize('NFC').toLowerCase().trim().replace(/\s+/g,' ').replace(/oà/g,'òa').replace(/oá/g,'óa').replace(/oả/g,'ỏa').replace(/uỷ/g,'ủy').replace(/uý/g,'úy').replace(/uỳ/g,'ùy');
-const shuf=x=>{x=[...x];for(let i=x.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x};
-const def=()=>sections.find(x=>x.id===section);
-const hist=id=>store.history[id]||{seen:0,wrong:0,status:'new'};
-const status=id=>hist(id).status==='mastered'?'Đã thuộc':hist(id).status==='review'?'Cần ôn':'Chưa học';
-function save(){try{localStorage.setItem('han-co-xii-v1-offline',JSON.stringify(store))}catch(e){toast('Không thể lưu tiến độ trên trình duyệt này.')}}
-function record(item,correct){let p=hist(item.id);store.history[item.id]={seen:p.seen+1,wrong:p.wrong+(correct?0:1),status:correct?'mastered':'review',last:Date.now()};save()}
-function toast(t){const el=document.querySelector('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toast.timeout);toast.timeout=setTimeout(()=>el.classList.remove('show'),2200)}
-function toggleNav(){document.querySelector('aside').classList.toggle('open')}
-function move(target){if(exam&&!exam.done&&target!=='exam'&&!confirm('Thoát đề thi hiện tại? Bài đang làm chưa được chấm điểm.'))return;exam=target==='exam'?exam:null;page=target;document.querySelector('aside').classList.remove('open');window.scrollTo({top:0});render()}
-function openSection(id,m='flash'){if(exam&&!exam.done&&!confirm('Thoát đề thi hiện tại?'))return;exam=null;section=id;page='study';mode=m;filter='all';lesson=id==='groups'?1:0;query='';listPage=1;startQueue();render();window.scrollTo({top:0});document.querySelector('aside').classList.remove('open')}
-function navRender(){nav.innerHTML='<div class="nav-section">Không gian học tập</div>'+navItem('home','⌂','Tổng quan')+'<div class="nav-section">5 phần ôn thi</div>'+sections.map(x=>'<button class="nav-link '+(page==='study'&&section===x.id?'active':'')+'" onclick="openSection(\''+x.id+'\')"><span class="ni">'+x.icon+'</span>'+x.name+'</button>').join('')+'<div class="nav-section">Luyện tập</div>'+navItem('review','↻','Câu chưa thuộc')+navItem('exam','▤','Thi thử 100 điểm')+navItem('progress','◫','Tiến độ học');document.querySelector('#breadcrumb').textContent='Ôn tập / '+(page==='study'?def().name:({home:'Tổng quan',review:'Câu chưa thuộc',exam:'Thi thử',progress:'Tiến độ học'})[page]);}
-function navItem(id,ic,t){return '<button class="nav-link '+(page===id?'active':'')+'" onclick="move(\''+id+'\')"><span class="ni">'+ic+'</span>'+t+'</button>'}
-function count(id,st){return all[id].filter(x=>hist(x.id).status===st).length}
-function total(st){return allItems.filter(x=>hist(x.id).status===st).length}
-function stat(label,val,note){return '<article class="stat"><div class="stat-label">'+label+'</div><div class="stat-value">'+val+'</div><div class="stat-description">'+note+'</div></article>'}
-function progressBar(n,max){return '<div class="progress"><i style="width:'+Math.round(n/max*100)+'%"></i></div>'}
-function lessonRow(s){let n=count(s.id,'mastered');return '<div class="lesson"><div class="lesson-icon">'+s.icon+'</div><div><h3>'+s.name+'</h3><p>'+s.count+' '+s.unit+' · 20 điểm</p></div><div class="lesson-progress"><div class="progress-label"><span>Đã thuộc</span><span>'+n+'/'+s.count+'</span></div>'+progressBar(n,s.count)+'</div><button class="btn" onclick="openSection(\''+s.id+'\')">Bắt đầu</button></div>'}
-function home(){let n=total('mastered'),review=total('review'),seen=allItems.filter(x=>hist(x.id).seen).length;return '<section class="hero"><div class="hero-content"><div class="eyebrow">KHÓA XII · HỌC KỲ I</div><h1>Ôn thi Hán Cổ 1</h1><p>Học từng chữ, nhớ từng bộ. Nắm vững 5 phần trong đề cương để tự tin bước vào kỳ thi.</p><button class="btn gold" onclick="openSection(\'vocab\')">Bắt đầu ôn tập</button></div><div class="hero-char" aria-hidden="true">學</div></section><div class="stats">'+stat('Ngân hàng ôn tập','462','Mục học trong 5 phần')+stat('Đã học',seen,'Mục đã luyện ít nhất 1 lần')+stat('Đã thuộc',Math.round(n/462*100)+'%',n+' / 462 mục')+stat('Cần ôn lại',review,'Mục được đánh dấu chưa thuộc')+'</div><div class="section-head"><h2>5 phần trong đề thi</h2><span class="muted">Tổng 100 điểm</span></div><div class="lesson-list">'+sections.map(lessonRow).join('')+'</div><div class="bottom-grid"><div class="panel"><h2>Ôn lại câu chưa thuộc</h2><p>Chỉ tập trung vào những mục bạn chưa nhớ hoặc từng trả lời sai.</p><button class="btn" onclick="move(\'review\')">Ôn lại '+review+' mục</button></div><div class="panel"><h2>Thi thử theo đề cương</h2><p>5 phần, thang điểm 100. Tự chấm câu tự luận sau khi làm bài.</p><button class="btn primary" onclick="move(\'exam\')">Vào thi thử</button></div></div>'}
-function startQueue(random=false){let data=all[section];if(section==='groups'&&lesson)data=data.filter(x=>x.lesson===lesson);if(filter!=='all')data=data.filter(x=>hist(x.id).status===filter);queue=random?shuf(data):data.slice();idx=0;resetCard()}
-function resetCard(){revealed=false;feedback=null;picks=[]}
-function setMode(m){mode=m;resetCard();render()}
-function setFilter(v){filter=v;listPage=1;startQueue();render()}
-function setLesson(v){lesson=+v;listPage=1;startQueue();render()}
-function searchList(v){query=v;listPage=1;document.querySelector('#list-output').innerHTML=listRows()}
-function shuffleQueue(){startQueue(true);render();toast('Đã xáo thứ tự học')}
-function next(delta=1){idx+=delta;if(idx<0)idx=0;resetCard();render()}
-function mark(ok){if(!queue[idx])return;record(queue[idx],ok);next()}
-function reveal(){revealed=true;render()}
-function study(){const s=def();return '<div class="subhead"><div><h1>'+s.name+'</h1><p>'+s.desc+' · '+s.pages+' · '+s.count+' '+s.unit+'</p></div><button class="btn" onclick="move(\'home\')">Tổng quan</button></div>'+(section==='classify'?'<div class="note">Đáp án được giữ theo đề cương. Những chữ trùng ở nhiều loại có gợi ý âm/ nghĩa để phân biệt.</div>':'')+'<div class="tabs">'+[['flash','Thẻ ghi nhớ'],['practice',section==='vocab'?'Điền Hán Việt':section==='analysis'?'Tự luận':'Luyện tập'],['list','Bảng kiến thức'],...(section==='classify'?[['theory','Lý thuyết']]:[])].map(([id,t])=>'<button class="tab '+(mode===id?'active':'')+'" onclick="setMode(\''+id+'\')">'+t+'</button>').join('')+'</div>'+((mode==='theory')?theoryView():('<div class="toolbar">'+(section==='groups'?'<label for="lesson">Bài</label><select id="lesson" onchange="setLesson(this.value)"><option value="0">Tất cả 9 bài</option>'+DATA.groups.map(g=>'<option value="'+g.lesson+'" '+(lesson===g.lesson?'selected':'')+'>Bài '+g.lesson+'</option>').join('')+'</select>':'')+'<label for="filter">Lọc</label><select id="filter" onchange="setFilter(this.value)">'+[['all','Tất cả'],['new','Chưa học'],['review','Cần ôn lại'],['mastered','Đã thuộc']].map(([v,t])=>'<option value="'+v+'" '+(filter===v?'selected':'')+'>'+t+'</option>').join('')+'</select><div class="grow"></div>'+(mode==='list'?'<input type="search" aria-label="Tìm kiến thức" placeholder="Tìm chữ Hán hoặc Hán Việt…" value="'+E(query)+'" oninput="searchList(this.value)">':'<button class="btn" onclick="shuffleQueue()">⤨ Xáo thứ tự</button>')+'</div>'+(mode==='list'?'<div id="list-output">'+listRows()+'</div>':sessionView())))}
-function theoryView(){return '<div class="bottom-grid">'+theory.map(t=>'<article class="panel"><h2>'+t[0]+'</h2><p>'+t[1]+'</p><div class="han small">'+t[2]+'</div></article>').join('')+'</div>'}
-function hint(i){if(section!=='classify'&&i.section!=='classify')return '';const m={l11:'Mặt trăng',l12:'Mặt trời',l22:'Hạ — phía dưới',l26:'Thượng — phía trên',l33:'Hảo — tốt, đẹp',l64:'Há — đi xuống',l65:'Tháng',l66:'Ngày',l68:'Thướng — đi lên',l71:'Hiếu — thích'};return m[i.id]||''}
-function response(i,sec){if(sec==='vocab')return '<strong>'+E(i.answer)+'</strong><p>'+E(i.note)+'</p>';if(sec==='classify')return '<strong>'+E(i.answer)+'</strong><p>'+E(i.note)+'</p>';if(sec==='analysis')return '<strong>'+E(i.reading)+' · '+E(i.type)+'</strong><p>'+E(i.answer)+'</p>';if(sec==='radicals')return '<strong>'+E(i.answer)+' · '+i.strokes+' nét</strong><p>'+E(i.note)+'</p>';return '<strong>'+E(i.reading)+' · '+E(i.chars.join('、'))+'</strong><p>STT: '+i.positions.join(', ')+' · '+E(i.note)+'</p>'}
-function grid(i,selected=[],show=false,isExam=false){return '<div class="gridhan">'+i.grid.map((c,n)=>{let cl=show?(i.positions.includes(n+1)?' correct':selected.includes(n+1)?' wrong':''):selected.includes(n+1)?' selected':'';return '<button type="button" class="gridcell'+cl+'" '+(show?'disabled':'')+' onclick="'+(isExam?'examPick':'pick')+'('+(n+1)+')" aria-pressed="'+selected.includes(n+1)+'"><small>'+(n+1)+'</small>'+E(c)+'</button>'}).join('')+'</div>'}
-function pick(n){if(revealed||feedback)return;picks=picks.includes(n)?picks.filter(x=>x!==n):picks.length<3?[...picks,n]:picks;if(picks.length===3&&!picks.includes(n))toast('Chọn 3 chữ. Bỏ chọn một chữ để đổi.');render()}
-function sessionView(){if(!queue.length)return '<div class="empty"><h2>Không có mục nào trong bộ lọc này</h2><p>Thử đổi bộ lọc để tiếp tục học.</p><button class="btn" onclick="setFilter(\'all\')">Xem tất cả</button></div>';if(idx>=queue.length)return '<div class="empty"><h1>Hoàn thành lượt ôn!</h1><p>Bạn đã đi qua '+queue.length+' mục. Tiến độ được lưu tự động.</p><button class="btn primary" onclick="shuffleQueue()">Học lại</button> <button class="btn" onclick="move(\'review\')">Ôn câu chưa thuộc</button></div>';
-let i=queue[idx],sec=i.section||section,read=mode==='flash',question=sec==='vocab'?'Đọc âm Hán Việt của cụm từ':sec==='classify'?'Chữ này thuộc loại Lục thư nào?':sec==='analysis'?'Phân tích cấu tạo chữ và ý nghĩa':sec==='radicals'?'Tên bộ, số nét và ý nghĩa?':'Chọn ba chữ thuộc bộ thủ này';
-let body='<div class="kicker">'+(sec==='groups'?'BÀI '+i.lesson+' · BỘ THỦ':def().name)+'</div><div class="han">'+E(i.q)+'</div><p class="prompt">'+question+(hint(i)?' · '+E(hint(i)):'')+'</p>';
-if(read){if(sec==='groups')body+=grid(i,[],revealed);if(revealed)body+='<div class="answer">'+response(i,sec)+'</div><div class="control-row"><button class="btn danger" onclick="mark(false)">Chưa thuộc</button><button class="btn good" onclick="mark(true)">Đã thuộc</button></div>';else body+='<div class="control-row"><button class="btn primary" onclick="reveal()">Xem đáp án</button></div><div class="muted-hint">Hãy tự nhớ trước khi lật thẻ.</div>'}
-else {if(sec==='classify'){body+='<div class="choices">'+types.map((t,n)=>'<button class="choice '+(feedback&&(t===i.answer?'correct':t===feedback.chosen?'wrong':'')||'')+'" '+(feedback?'disabled':'')+' onclick="checkChoice('+n+')">'+t+'</button>').join('')+'</div>'}else if(sec==='groups'){body+=grid(i,picks,!!feedback)+(feedback?'':'<button class="btn primary" '+(picks.length!==3?'disabled':'')+' onclick="checkInput()">Kiểm tra</button>')}else if(sec==='vocab'){body+=feedback?'<div class="fieldwrap"><p>Bạn trả lời: <b>'+E(feedback.typed)+'</b></p></div>':'<form onsubmit="event.preventDefault();checkInput()"><div class="fieldwrap"><label for="answer-input">Phiên âm Hán Việt</label><input class="field" id="answer-input" autocomplete="off" placeholder="Nhập phiên âm…" required></div><button class="btn primary" type="submit">Kiểm tra</button></form>'}else if(sec==='analysis'){body+=revealed?'<div class="fieldwrap"><label>Bài làm của bạn</label><p>'+E(feedback?.typed||'Chưa viết')+'</p></div>':'<div class="fieldwrap"><label for="answer-input">Bài làm tự luận</label><textarea class="field" id="answer-input" placeholder="Nêu các thành phần và giải thích ý nghĩa…"></textarea></div><button class="btn primary" onclick="checkInput()">So sánh với đáp án</button>'}else{body+=revealed?'<div class="fieldwrap"><p>Tên bộ: <b>'+E(feedback.typed)+'</b> · Số nét: <b>'+E(feedback.strokes)+'</b></p><p>Ý nghĩa bạn viết: '+E(feedback.meaning||'Chưa viết')+'</p></div>':'<div class="fieldwrap"><label for="answer-input">Tên bộ</label><input class="field" id="answer-input" placeholder="Tên bộ…"><label for="stroke-input">Số nét</label><input class="field" id="stroke-input" type="number" min="1" max="30" placeholder="Số nét…"><label for="meaning-input">Ý nghĩa</label><textarea class="field" id="meaning-input" placeholder="Ý nghĩa của bộ thủ…"></textarea></div><button class="btn primary" onclick="checkInput()">So sánh với đáp án</button>'}
-if(feedback){if(sec==='analysis'||sec==='radicals'){body+='<div class="answer">'+response(i,sec)+'</div>'+(sec==='radicals'?'<div class="feedback '+(feedback.ok?'':'fail')+'">'+(feedback.ok?'Tên bộ và số nét đúng.':'Tên bộ hoặc số nét chưa đúng.')+' Đối chiếu thêm ý nghĩa.</div>':'')+'<div class="control-row"><button class="btn danger" onclick="mark(false)">Cần ôn lại</button><button class="btn good" onclick="mark('+(sec==='radicals'?!!feedback.ok:'true')+')">Đã thuộc</button></div>'}else{body+='<div class="feedback '+(feedback.ok?'':'fail')+'">'+(feedback.ok?'Chính xác!':'Chưa chính xác. Hãy ghi nhớ đáp án.')+'</div><div class="answer">'+response(i,sec)+'</div><div class="control-row"><button class="btn primary" onclick="next()">Câu tiếp theo</button></div>'}}}
-return '<div class="study-wrap"><div class="session-top"><span>Mục '+(idx+1)+' / '+queue.length+'</span><span class="tag '+(hist(i.id).status==='mastered'?'good':hist(i.id).status==='review'?'bad':'')+'">'+status(i.id)+'</span></div><div class="session-progress">'+progressBar(idx,queue.length)+'</div><article class="study-card">'+body+'</article><div class="control-row"><button class="btn" '+(idx===0?'disabled':'')+' onclick="next(-1)">Câu trước</button><button class="btn" onclick="next()">Bỏ qua</button></div></div>'}
-function checkChoice(n){let i=queue[idx];feedback={chosen:types[n],ok:types[n]===i.answer};record(i,feedback.ok);render()}
-function checkInput(){let i=queue[idx],sec=i.section||section;let typed=document.querySelector('#answer-input')?.value||'';if(sec==='groups'){feedback={ok:i.positions.every(x=>picks.includes(x))&&picks.length===3};record(i,feedback.ok)}else if(sec==='vocab'){if(!typed.trim())return;feedback={typed,ok:norm(typed)===norm(i.answer)};record(i,feedback.ok)}else if(sec==='analysis'){feedback={typed};revealed=true}else{let strokes=document.querySelector('#stroke-input').value,meaning=document.querySelector('#meaning-input').value;feedback={typed,strokes,meaning,ok:norm(typed)===norm(i.answer)&&+strokes===i.strokes};revealed=true}render()}
-function listRows(){let data=queue.filter(i=>norm([i.q,i.answer,i.reading,i.note,i.type].join(' ')).includes(norm(query))),max=Math.max(1,Math.ceil(data.length/30));listPage=Math.min(listPage,max);return '<div class="section-head"><span class="muted">'+data.length+' mục</span><span class="muted">Trang '+listPage+'/'+max+'</span></div><div class="table-wrap"><table><thead><tr><th>Chữ Hán</th><th>'+({vocab:'Âm Hán Việt',classify:'Loại Lục thư',analysis:'Âm · loại',radicals:'Tên bộ · số nét',groups:'Tên bộ · bài'})[section]+'</th><th>Đáp án / Ghi nhớ</th><th>Trạng thái</th></tr></thead><tbody>'+data.slice((listPage-1)*30,listPage*30).map(i=>'<tr><td class="tablehan">'+E(i.q)+'</td><td>'+E(section==='analysis'?i.reading+' · '+i.type:section==='radicals'?i.answer+' · '+i.strokes+' nét':section==='groups'?i.reading+' · Bài '+i.lesson:i.answer)+'</td><td>'+E(section==='analysis'?i.answer:section==='groups'?i.chars.join('、')+' (STT '+i.positions.join(', ')+') · '+i.note:i.note)+'</td><td><span class="tag '+(hist(i.id).status==='mastered'?'good':hist(i.id).status==='review'?'bad':'')+'">'+status(i.id)+'</span></td></tr>').join('')+'</tbody></table></div><div class="control-row"><button class="btn" '+(listPage===1?'disabled':'')+' onclick="listStep(-1)">Trang trước</button><button class="btn" '+(listPage===max?'disabled':'')+' onclick="listStep(1)">Trang sau</button></div>'}
-function listStep(n){listPage+=n;document.querySelector('#list-output').innerHTML=listRows()}
-function reviewPage(){let rows=allItems.filter(x=>hist(x.id).status==='review');return '<div class="subhead"><div><h1>Câu chưa thuộc</h1><p>'+rows.length+' mục cần ôn lại. Khi trả lời đúng, mục sẽ chuyển sang đã thuộc.</p></div></div>'+(rows.length?'<div class="lesson-list">'+sections.filter(s=>count(s.id,'review')).map(s=>'<div class="lesson"><div class="lesson-icon">'+s.icon+'</div><div><h3>'+s.name+'</h3><p>'+count(s.id,'review')+' mục cần ôn</p></div><div></div><button class="btn primary" onclick="reviewSection(\''+s.id+'\')">Ôn lại</button></div>').join('')+'</div>':'<div class="empty"><h2>Chưa có mục cần ôn lại</h2><p>Học các thẻ, đánh dấu “Chưa thuộc” hoặc luyện tập để tạo danh sách này.</p><button class="btn primary" onclick="openSection(\'vocab\')">Bắt đầu học</button></div>')}
-function reviewSection(id){openSection(id,'practice');lesson=0;filter='review';startQueue(true);render()}
-function progressPage(){let n=total('mastered'),r=total('review'),u=462-n-r;return '<div class="subhead"><div><h1>Tiến độ học tập</h1><p>Dữ liệu được lưu cục bộ trên trình duyệt.</p></div></div><div class="stats">'+stat('Đã thuộc',n,'Mục')+stat('Cần ôn',r,'Mục')+stat('Chưa học',u,'Mục')+stat('Bài thi thử',store.exams.length,'Lần đã hoàn thành')+'</div><div class="panel"><h2>Mức độ nắm vững</h2>'+sections.map(s=>'<div class="exam-line"><div style="flex:1"><h3>'+s.name+'</h3>'+progressBar(count(s.id,'mastered'),s.count)+'</div><b>'+count(s.id,'mastered')+'/'+s.count+'</b></div>').join('')+'</div><div class="panel" style="margin-top:18px"><h2>Lịch sử thi thử</h2>'+(store.exams.length?store.exams.slice().reverse().map(x=>'<div class="exam-line"><span>'+E(new Date(x.date).toLocaleString('vi-VN'))+'</span><b>'+x.score.toFixed(1)+'/100</b></div>').join(''):'<p>Chưa có bài thi nào.</p>')+'<button class="btn" onclick="move(\'exam\')">Thi thử</button></div>'}
-function examStart(){let items=[];sections.forEach(s=>{let pool=s.id==='groups'?all.groups.filter(x=>x.lesson===Math.floor(Math.random()*9)+1):all[s.id];if(s.id==='groups'){const n=Math.floor(Math.random()*9)+1;pool=all.groups.filter(x=>x.lesson===n)}items.push(...shuf(pool).slice(0,s.test).map(i=>({...i,section:s.id}))) });exam={items,at:0,answers:{},done:false,grades:{},saved:false,start:Date.now()};render()}
-function examCurrent(){return exam.items[exam.at]}
-function examValue(key,value){let i=examCurrent();exam.answers[i.id]={...(exam.answers[i.id]||{}),[key]:value};}
-function examPick(n){let i=examCurrent(),a=exam.answers[i.id]?.picks||[];examValue('picks',a.includes(n)?a.filter(x=>x!==n):a.length<3?[...a,n]:a);render()}
-function examStep(d){exam.at=Math.min(exam.items.length-1,Math.max(0,exam.at+d));render();window.scrollTo({top:0})}
-function hasAnswer(i){let a=exam.answers[i.id]||{};return i.section==='groups'?(a.picks||[]).length===3:i.section==='radicals'?!!(a.typed&&a.strokes&&a.meaning):!!a.typed?.trim()}
-function examFinish(){let left=exam.items.filter(i=>!hasAnswer(i)).length;if(left&&!confirm('Còn '+left+' mục chưa trả lời đầy đủ. Nộp bài ngay?'))return;exam.done=true;render();window.scrollTo({top:0})}
-function examPage(){if(!exam)return '<div class="subhead"><div><h1>Thi thử 100 điểm</h1><p>Đề được xáo từ ngân hàng theo đúng 5 phần ôn tập.</p></div></div><div class="panel"><h2>Cấu trúc bài thi</h2><div class="exam-summary">'+sections.map(s=>'<div class="exam-line"><div><h3>'+s.name+'</h3><span class="muted">'+(s.id==='classify'?'75 mục xếp vào 6 loại':s.id==='groups'?'10 bộ trong một bảng ngẫu nhiên':s.test+' câu')+'</span></div><strong>20 điểm</strong></div>').join('')+'</div><p>Không hiện đáp án khi đang làm. Sau khi nộp, hệ thống chấm các mục khách quan; bạn tự đối chiếu và chấm phần phân tích, nghĩa bộ thủ.</p><button class="btn primary" onclick="examStart()">Bắt đầu thi thử</button></div>';if(exam.done)return examResult();
-let i=examCurrent(),a=exam.answers[i.id]||{},s=sections.find(x=>x.id===i.section),n=exam.items.filter(hasAnswer).length;let sectionAt=exam.items.filter((x,k)=>k<=exam.at&&x.section===s.id).length;let body='<div class="kicker">'+E(s.name)+' · '+sectionAt+'/'+s.test+'</div><div class="han">'+E(i.q)+'</div><p class="prompt">'+(s.id==='vocab'?'Điền âm Hán Việt':s.id==='classify'?'Chọn loại Lục thư'+(hint(i)?' · '+hint(i):''):s.id==='analysis'?'Phân tích Lục thư và giải thích ý nghĩa':s.id==='radicals'?'Điền tên bộ, số nét, ý nghĩa':'Chọn 3 chữ thuộc bộ này · Bài '+i.lesson)+'</p>';
-if(s.id==='groups')body+=grid(i,a.picks||[],false,true);
-else if(s.id==='classify')body+='<div class="choices">'+types.map(t=>'<button class="choice '+(a.typed===t?'correct':'')+'" onclick="examValue(\'typed\',\''+t+'\');render()">'+t+'</button>').join('')+'</div>';
-else if(s.id==='analysis')body+='<div class="fieldwrap"><textarea class="field" aria-label="Bài tự luận" placeholder="Viết phần phân tích…" oninput="examValue(\'typed\',this.value)">'+E(a.typed||'')+'</textarea></div>';
-else {body+='<div class="fieldwrap"><label for="ex-typed">'+(s.id==='vocab'?'Âm Hán Việt':'Tên bộ')+'</label><input id="ex-typed" class="field" autocomplete="off" value="'+E(a.typed||'')+'" oninput="examValue(\'typed\',this.value)">'+(s.id==='radicals'?'<label for="ex-strokes">Số nét</label><input id="ex-strokes" type="number" min="1" class="field" value="'+E(a.strokes||'')+'" oninput="examValue(\'strokes\',this.value)"><label for="ex-meaning">Ý nghĩa</label><textarea id="ex-meaning" class="field" oninput="examValue(\'meaning\',this.value)">'+E(a.meaning||'')+'</textarea>':'')+'</div>'}
-return '<div class="subhead"><div><h1>Thi thử Hán Cổ 1</h1><p>Đề 5 phần · 100 điểm</p></div><button class="btn danger" onclick="examFinish()">Nộp bài</button></div><div class="study-wrap"><div class="session-top"><span>Mục '+(exam.at+1)+' / '+exam.items.length+'</span><span class="exam-pill">'+n+' đã trả lời</span></div><div class="session-progress">'+progressBar(exam.at+1,exam.items.length)+'</div><div class="toolbar">'+sections.map(x=>'<button class="btn tiny '+(x.id===s.id?'primary':'')+'" onclick="exam.at=exam.items.findIndex(i=>i.section===\''+x.id+'\');render()">'+x.name+'</button>').join('')+'</div><article class="study-card">'+body+'</article><div class="control-row"><button class="btn" '+(exam.at===0?'disabled':'')+' onclick="examStep(-1)">Câu trước</button><button class="btn primary" onclick="'+(exam.at===exam.items.length-1?'examFinish()':'examStep(1)')+'">'+(exam.at===exam.items.length-1?'Nộp bài':'Câu tiếp theo')+'</button></div></div>'}
-function calc(i){let a=exam.answers[i.id]||{},g=exam.grades[i.id];if(i.section==='vocab'||i.section==='classify')return norm(a.typed)===norm(i.answer)?1:0;if(i.section==='groups')return i.positions.every(x=>(a.picks||[]).includes(x))&&(a.picks||[]).length===3?1:0;if(i.section==='analysis')return g==null?0:g;if(i.section==='radicals')return ((norm(a.typed)===norm(i.answer)?1:0)+(+a.strokes===i.strokes?1:0)+(g||0))/3;return 0}
-function examScore(){return sections.map(s=>({s,score:exam.items.filter(i=>i.section===s.id).reduce((n,i)=>n+calc(i),0)*20/s.test}))}
-function grade(id,v){if(exam.saved)return;exam.grades[id]=+v;const scores=examScore();document.querySelector('#score-number').textContent=scores.reduce((n,x)=>n+x.score,0).toFixed(1);scores.forEach(x=>document.querySelector('#score-'+x.s.id).textContent=x.score.toFixed(1)+' / 20');const pending=exam.items.filter(i=>['analysis','radicals'].includes(i.section)&&exam.grades[i.id]==null).length;document.querySelector('#pending-grade').textContent=pending?'Còn '+pending+' mục cần tự chấm.':'Đã tự chấm đủ.';document.querySelector('#save-grade').disabled=!!pending}
-function examSave(){if(exam.saved)return;if(exam.items.some(i=>['analysis','radicals'].includes(i.section)&&exam.grades[i.id]==null))return;const score=examScore().reduce((n,x)=>n+x.score,0);exam.items.forEach(i=>record(i,calc(i)===1));store.exams.push({date:Date.now(),score});exam.saved=true;save();render();toast('Đã lưu kết quả thi và cập nhật câu cần ôn')}
-function examResult(){let scores=examScore(),sum=scores.reduce((n,x)=>n+x.score,0),pending=exam.items.filter(i=>['analysis','radicals'].includes(i.section)&&exam.grades[i.id]==null).length;
-let html='<div class="subhead"><div><h1>Kết quả thi thử</h1><p>'+ (exam.saved?'Kết quả đã được lưu.':'Đối chiếu bài làm và tự chấm các mục bên dưới.')+'</p></div><button class="btn" onclick="exam=null;render()">Đề mới</button></div><div class="panel"><div class="score-big"><span id="score-number">'+sum.toFixed(1)+'</span><small> / 100</small></div><p id="pending-grade">'+(pending?'Còn '+pending+' mục cần tự chấm.':'Đã tự chấm đủ.')+'</p>'+scores.map(x=>'<div class="exam-line"><span>'+x.s.name+'</span><b id="score-'+x.s.id+'">'+x.score.toFixed(1)+' / 20</b></div>').join('')+'<button id="save-grade" class="btn primary" '+(pending||exam.saved?'disabled':'')+' onclick="examSave()">'+(exam.saved?'Đã lưu kết quả':'Lưu kết quả')+'</button></div>';
-html+='<h2 style="margin-top:25px">Tự chấm phần phân tích và nghĩa bộ thủ</h2><div class="lesson-list">'+exam.items.filter(i=>['analysis','radicals'].includes(i.section)).map(i=>{let a=exam.answers[i.id]||{},isRad=i.section==='radicals';return '<div class="panel"><div class="section-head"><div class="tablehan">'+E(i.q)+'</div><span class="tag">'+(isRad?'Nghĩa bộ thủ':'Phân tích Lục thư')+'</span></div><p><b>Bài làm:</b> '+E(isRad?(a.typed||'—')+' · '+(a.strokes||'—')+' nét · '+(a.meaning||'—'):a.typed||'Chưa trả lời')+'</p><div class="answer" style="text-align:left">'+response(i,i.section)+'</div><label><b>'+ (isRad?'Bạn tự đánh giá phần ý nghĩa:':'Bạn tự đánh giá đáp án:')+'</b> <select aria-label="Tự chấm '+E(i.q)+'" '+(exam.saved?'disabled':'')+' onchange="grade(\''+i.id+'\',this.value)"><option value="" disabled '+(exam.grades[i.id]==null?'selected':'')+'>Chọn mức</option>'+[[0,'Sai / chưa trả lời'],[0.5,'Đúng một phần'],[1,'Đúng đầy đủ']].map(([v,t])=>'<option value="'+v+'" '+(exam.grades[i.id]===v?'selected':'')+'>'+t+'</option>').join('')+'</select></label></div>'}).join('')+'</div>';
-html+='<h2 style="margin-top:25px">Đáp án phần khách quan</h2><div class="table-wrap"><table><thead><tr><th>Chữ Hán</th><th>Trả lời</th><th>Đáp án</th><th>Kết quả</th></tr></thead><tbody>'+exam.items.filter(i=>!['analysis','radicals'].includes(i.section)).map(i=>{let a=exam.answers[i.id]||{},correct=calc(i)===1;return '<tr><td class="tablehan">'+E(i.q)+(hint(i)?'<div class="muted-hint">'+E(hint(i))+'</div>':'')+'</td><td>'+E(i.section==='groups'?(a.picks||[]).map(p=>i.grid[p-1]).join('、'):a.typed||'—')+'</td><td>'+E(i.answer)+'</td><td><span class="tag '+(correct?'good':'bad')+'">'+(correct?'Đúng':'Sai')+'</span></td></tr>'}).join('')+'</tbody></table></div>';return html}
-function render(){navRender();root.innerHTML=({home,study,review:reviewPage,exam:examPage,progress:progressPage}[page])();if(page==='study'&&mode==='practice'&&!feedback&&section==='vocab'){document.querySelector('#answer-input')?.focus({preventScroll:true})}}
-document.addEventListener('keydown',e=>{if(page!=='study'||mode!=='flash'||['INPUT','SELECT','TEXTAREA','BUTTON'].includes(document.activeElement?.tagName))return;if(e.code==='Space'){e.preventDefault();revealed?null:reveal()}if(e.key==='ArrowRight'&&queue[idx])next();if(e.key==='ArrowLeft'&&idx>0)next(-1)});
-render();
+    /* Animated Starfield & Cosmic Nebula */
+    #cosmos {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
 
-</script></body></html>
+    .nebula-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 62% 52% at 15% 18%, rgba(109, 40, 217, 0.3), transparent 70%),
+        radial-gradient(ellipse 56% 48% at 86% 22%, rgba(14, 165, 233, 0.24), transparent 70%),
+        radial-gradient(ellipse 55% 55% at 50% 92%, rgba(217, 70, 239, 0.18), transparent 75%);
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    /* Hero Header */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 34px 28px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5), inset 0 0 60px rgba(56, 189, 248, 0.06);
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 99px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: #fde68a;
+      background: rgba(251, 191, 36, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 4vw, 2.7rem);
+      font-weight: 800;
+      background: linear-gradient(90deg, #e0f2fe 0%, #c4b5fd 48%, #fde68a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Overall Progress Summary Strip */
+    .overview-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (max-width: 680px) {
+      .overview-strip { grid-template-columns: 1fr; }
+    }
+
+    .ov-box {
+      background: rgba(6, 10, 28, 0.6);
+      border: 1px solid rgba(148, 179, 255, 0.16);
+      border-radius: 16px;
+      padding: 14px 16px;
+      text-align: center;
+    }
+
+    .ov-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .ov-val {
+      font-size: 1.55rem;
+      font-weight: 800;
+      margin-top: 4px;
+    }
+
+    .ov-val.gold { color: var(--accent-gold); }
+    .ov-val.cyan { color: var(--accent-cyan); }
+    .ov-val.green { color: var(--accent-green); }
+
+    /* Section Heading */
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 26px 4px 14px;
+    }
+
+    .section-title h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* 5 Portal Cards Grid */
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+    }
+
+    .portal-card {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      text-decoration: none;
+      color: inherit;
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-top: 3px solid var(--card-accent, var(--accent-cyan));
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.42);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s, box-shadow 0.25s, background 0.25s;
+    }
+
+    .portal-card:hover {
+      transform: translateY(-6px);
+      background: var(--glass-hover);
+      border-color: var(--card-accent, var(--accent-cyan));
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55), 0 0 28px var(--card-glow, rgba(56, 189, 248, 0.22));
+    }
+
+    /* Decorative Hanzi Watermark */
+    .card-watermark {
+      position: absolute;
+      right: -6px;
+      bottom: -18px;
+      font-family: var(--hanzi-font);
+      font-size: 7.2rem;
+      font-weight: 900;
+      color: var(--card-accent, #38bdf8);
+      opacity: 0.08;
+      pointer-events: none;
+      line-height: 1;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+
+    .portal-card:hover .card-watermark {
+      transform: scale(1.08) rotate(-4deg);
+      opacity: 0.14;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .part-tag {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 99px;
+      color: var(--card-accent);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--card-accent);
+    }
+
+    .pts-pill {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #fde68a;
+      background: rgba(251, 191, 36, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.38);
+      padding: 4px 10px;
+      border-radius: 99px;
+    }
+
+    .card-body h3 {
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .card-body p {
+      font-size: 0.89rem;
+      color: #cbd5e1;
+    }
+
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 12px;
+    }
+
+    .meta-tag {
+      font-size: 0.77rem;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+    }
+
+    /* Card Progress Bar */
+    .card-progress-wrap {
+      margin-top: 4px;
+    }
+
+    .card-progress-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .card-progress-head strong { color: #f8fafc; }
+
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 99px;
+      background: linear-gradient(90deg, var(--card-accent), #ffffff);
+      transition: width 0.6s ease;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.86rem;
+    }
+
+    .file-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      background: rgba(0, 0, 0, 0.32);
+      padding: 3px 9px;
+      border-radius: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .cta-arrow {
+      font-weight: 700;
+      color: var(--card-accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.2s ease;
+    }
+
+    .portal-card:hover .cta-arrow {
+      transform: translateX(4px);
+    }
+
+    /* Footer Exam Tips */
+    .tips-card {
+      margin-top: 24px;
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .tips-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      list-style: none;
+    }
+
+    .tips-list li::before {
+      content: "✦ ";
+      color: var(--accent-gold);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cosmos"></canvas>
+  <div class="nebula-overlay"></div>
+
+  <div class="container">
+    <header class="hero">
+      <div class="hero-badge">✦ Khóa XII • Ôn Thi Cuối Học Kỳ I</div>
+      <h1>VŨ TRỤ ÔN THI HÁN CỔ 1</h1>
+      <p>Hệ thống tổng hợp trọn bộ 5 phần thi (100 điểm) gồm Thư viện ôn tập, Flashcard 3D, Đố từ tương tác và Thi thử chấm điểm tự động.</p>
+
+      <div class="overview-strip">
+        <div class="ov-box">
+          <div class="ov-label">Cấu trúc đề thi</div>
+          <div class="ov-val cyan">5 Phần • 100đ</div>
+        </div>
+        <div class="ov-box">
+          <div class="ov-label">Tổng điểm thi thử cao nhất</div>
+          <div class="ov-val gold" id="total-best-score">0 / 100đ</div>
+        </div>
+        <div class="ov-box">
+          <div class="ov-label">Tiến độ đã thuộc (Câu 1–4)</div>
+          <div class="ov-val green" id="total-learned">0 / 372 mục</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="section-title">
+      <h2>🌌 Chọn chặng hành trình ôn tập</h2>
+      <span>Đặt file này cùng thư mục với index1.html → index5.html</span>
+    </div>
+
+    <main class="portal-grid">
+      <!-- CÂU 1 -->
+      <a href="index1.html" class="portal-card" style="--card-accent: #38bdf8; --card-glow: rgba(56, 189, 248, 0.25);">
+        <span class="card-watermark">文</span>
+        <div>
+          <div class="card-top">
+            <span class="part-tag">Câu 1</span>
+            <span class="pts-pill">20 điểm</span>
+          </div>
+          <div class="card-body" style="margin-top: 14px;">
+            <h3>Từ vựng (Phiên âm Hán Việt)</h3>
+            <p>Đề cho chữ Hán, điền phiên âm Hán Việt cạnh bên. Bao gồm 178 từ ghép 2 chữ và 38 cụm từ dài 3–7 chữ.</p>
+            <div class="meta-tags">
+              <span class="meta-tag">216 từ &amp; cụm từ</span>
+              <span class="meta-tag">Đề thi 20 câu</span>
+              <span class="meta-tag">Flashcard &amp; Đố từ</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card-progress-wrap">
+            <div class="card-progress-head">
+              <span>Đã thuộc: <strong id="p1-learned">0/216</strong></span>
+              <span>Điểm cao nhất: <strong id="p1-best">—</strong></span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="p1-bar"></div></div>
+          </div>
+          <div class="card-footer" style="margin-top: 14px;">
+            <span class="file-pill">index1.html</span>
+            <span class="cta-arrow">Vào học ngay →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- CÂU 2 -->
+      <a href="index2.html" class="portal-card" style="--card-accent: #a78bfa; --card-glow: rgba(167, 139, 250, 0.25);">
+        <span class="card-watermark">書</span>
+        <div>
+          <div class="card-top">
+            <span class="part-tag">Câu 2</span>
+            <span class="pts-pill">20 điểm</span>
+          </div>
+          <div class="card-body" style="margin-top: 14px;">
+            <h3>Phân loại Chữ Hán theo Lục thư</h3>
+            <p>Lý thuyết 6 loại (Tượng hình, Chỉ sự, Hội ý, Hình thanh, Chuyển chú, Giả tá) và thi xếp 75 Hán tự chuẩn đề.</p>
+            <div class="meta-tags">
+              <span class="meta-tag">75 chữ Hán</span>
+              <span class="meta-tag">Xếp 6 nhóm</span>
+              <span class="meta-tag">Lưu ý 5 chữ trùng</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card-progress-wrap">
+            <div class="card-progress-head">
+              <span>Đã thuộc: <strong id="p2-learned">0/75</strong></span>
+              <span>Điểm cao nhất: <strong id="p2-best">—</strong></span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="p2-bar"></div></div>
+          </div>
+          <div class="card-footer" style="margin-top: 14px;">
+            <span class="file-pill">index2.html</span>
+            <span class="cta-arrow">Vào học ngay →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- CÂU 3 -->
+      <a href="index3.html" class="portal-card" style="--card-accent: #f472b6; --card-glow: rgba(244, 114, 182, 0.25);">
+        <span class="card-watermark">詩</span>
+        <div>
+          <div class="card-top">
+            <span class="part-tag">Câu 3</span>
+            <span class="pts-pill">20 điểm</span>
+          </div>
+          <div class="card-body" style="margin-top: 14px;">
+            <h3>Phân tích Chữ Hán theo Lục thư</h3>
+            <p>31 chữ phân tích cấu tạo kèm mẫu trình bày tự luận chi tiết, góc học 5 bài thơ gợi nhớ và thi thử 10 câu tự luận.</p>
+            <div class="meta-tags">
+              <span class="meta-tag">31 chữ trọng tâm</span>
+              <span class="meta-tag">5 bài thơ gợi nhớ</span>
+              <span class="meta-tag">Đề thi 10 câu</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card-progress-wrap">
+            <div class="card-progress-head">
+              <span>Đã thuộc: <strong id="p3-learned">0/31</strong></span>
+              <span>Điểm cao nhất: <strong id="p3-best">—</strong></span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="p3-bar"></div></div>
+          </div>
+          <div class="card-footer" style="margin-top: 14px;">
+            <span class="file-pill">index3.html</span>
+            <span class="cta-arrow">Vào học ngay →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- CÂU 4 -->
+      <a href="index4.html" class="portal-card" style="--card-accent: #fbbf24; --card-glow: rgba(251, 191, 36, 0.25);">
+        <span class="card-watermark">部</span>
+        <div>
+          <div class="card-top">
+            <span class="part-tag">Câu 4</span>
+            <span class="pts-pill">20 điểm</span>
+          </div>
+          <div class="card-body" style="margin-top: 14px;">
+            <h3>Tên bộ, Số nét &amp; Ý nghĩa Bộ thủ</h3>
+            <p>Hệ thống hóa 50 bộ thủ (từ 1 đến 5 nét), cảnh báo các cặp bộ dễ nhầm, đố số nét siêu tốc và thi thử 10 câu.</p>
+            <div class="meta-tags">
+              <span class="meta-tag">50 bộ thủ (1–5 nét)</span>
+              <span class="meta-tag">Đố số nét phím 1–5</span>
+              <span class="meta-tag">Đề thi 10 câu</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card-progress-wrap">
+            <div class="card-progress-head">
+              <span>Đã thuộc: <strong id="p4-learned">0/50</strong></span>
+              <span>Điểm cao nhất: <strong id="p4-best">—</strong></span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="p4-bar"></div></div>
+          </div>
+          <div class="card-footer" style="margin-top: 14px;">
+            <span class="file-pill">index4.html</span>
+            <span class="cta-arrow">Vào học ngay →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- CÂU 5 -->
+      <a href="index5.html" class="portal-card" style="--card-accent: #34d399; --card-glow: rgba(52, 211, 153, 0.25);">
+        <span class="card-watermark">字</span>
+        <div>
+          <div class="card-top">
+            <span class="part-tag">Câu 5</span>
+            <span class="pts-pill">20 điểm</span>
+          </div>
+          <div class="card-body" style="margin-top: 14px;">
+            <h3>Xác định Chữ Hán thuộc Bộ nào</h3>
+            <p>Ôn tương tác 9 bảng chuẩn đề (30 chữ × 10 bộ mỗi bảng), tra cứu chữ theo bộ thủ và thi thử xếp chữ cực nhanh.</p>
+            <div class="meta-tags">
+              <span class="meta-tag">9 bảng ôn tập</span>
+              <span class="meta-tag">30 chữ × 10 bộ</span>
+              <span class="meta-tag">Đề chuẩn &amp; Đề trộn</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card-progress-wrap">
+            <div class="card-progress-head">
+              <span>Bảng đạt ≥18đ: <strong id="p5-learned">0/9</strong></span>
+              <span>Điểm cao nhất: <strong id="p5-best">—</strong></span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="p5-bar"></div></div>
+          </div>
+          <div class="card-footer" style="margin-top: 14px;">
+            <span class="file-pill">index5.html</span>
+            <span class="cta-arrow">Vào học ngay →</span>
+          </div>
+        </div>
+      </a>
+    </main>
+
+    <section class="tips-card">
+      <div>
+        <strong style="color: var(--accent-gold); display:block; margin-bottom:6px;">🚀 Lộ trình ôn nước rút hiệu quả:</strong>
+        <ul class="tips-list">
+          <li>Học <strong>Câu 4 (50 bộ thủ)</strong> trước để nhận mặt bộ cực nhanh cho <strong>Câu 3 &amp; Câu 5</strong>.</li>
+          <li>Dùng nút <strong>★ Cần ôn</strong> khi làm sai để gom riêng danh sách từ khó.</li>
+          <li>Thi thử đạt từ <strong>18/20 mỗi phần</strong> trước ngày thi để nắm chắc 90–100 điểm.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      Chúc bạn ôn tập thật nhẹ nhàng và đạt điểm tối đa môn Hán Cổ 1 — Khóa XII ✦
+    </footer>
+  </div>
+
+  <script>
+    // =========================================================
+    // 1. COSMIC ANIMATED BACKGROUND (STARS & SHOOTING STARS)
+    // =========================================================
+    (function initCosmos() {
+      const canvas = document.getElementById("cosmos");
+      const ctx = canvas.getContext("2d");
+      let w = (canvas.width = window.innerWidth);
+      let h = (canvas.height = window.innerHeight);
+
+      const stars = [];
+      const shootingStars = [];
+
+      function createStars() {
+        stars.length = 0;
+        for (let i = 0; i < 230; i++) {
+          stars.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: Math.random() * 1.7 + 0.3,
+            alpha: Math.random() * 0.8 + 0.2,
+            speed: Math.random() * 0.014 + 0.004,
+            phase: Math.random() * Math.PI * 2,
+            hue: Math.random() < 0.22 ? 200 : Math.random() < 0.38 ? 265 : 48
+          });
+        }
+      }
+
+      function spawnShootingStar() {
+        shootingStars.push({
+          x: Math.random() * w * 0.8 + w * 0.1,
+          y: Math.random() * h * 0.35,
+          vx: (Math.random() * 6 + 7) * (Math.random() < 0.5 ? 1 : -1),
+          vy: Math.random() * 4 + 3.5,
+          life: 1
+        });
+      }
+
+      createStars();
+      window.addEventListener("resize", () => {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+        createStars();
+      });
+
+      let frame = 0;
+      function animate() {
+        frame++;
+        ctx.fillStyle = "#050714";
+        ctx.fillRect(0, 0, w, h);
+
+        for (const s of stars) {
+          s.phase += s.speed;
+          const a = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(s.phase));
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = `hsla(${s.hue}, 85%, 90%, ${a * s.alpha})`;
+          ctx.fill();
+        }
+
+        if (frame % 240 === 0 && Math.random() < 0.8) spawnShootingStar();
+
+        for (let i = shootingStars.length - 1; i >= 0; i--) {
+          const st = shootingStars[i];
+          st.x += st.vx;
+          st.y += st.vy;
+          st.life -= 0.022;
+          if (st.life <= 0) { shootingStars.splice(i, 1); continue; }
+          const grad = ctx.createLinearGradient(st.x, st.y, st.x - st.vx * 8, st.y - st.vy * 8);
+          grad.addColorStop(0, `rgba(255,255,255,${st.life})`);
+          grad.addColorStop(1, "rgba(56,189,248,0)");
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.moveTo(st.x, st.y);
+          ctx.lineTo(st.x - st.vx * 8, st.y - st.vy * 8);
+          ctx.stroke();
+        }
+
+        requestAnimationFrame(animate);
+      }
+      animate();
+    })();
+
+    // =========================================================
+    // 2. AUTO-SYNC PROGRESS FROM index1.html -> index5.html
+    // =========================================================
+    function readStore(keys) {
+      for (const k of keys) {
+        try {
+          const raw = localStorage.getItem(k);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+      }
+      return null;
+    }
+
+    function syncProgress() {
+      const parts = [
+        { id: "p1", keys: ["hanco1_khoa12_state_v1"], total: 216, field: "learned" },
+        { id: "p2", keys: ["hanco1_cau2_lucthu_v1"], total: 75, field: "learned" },
+        { id: "p3", keys: ["hanco1_cau3_phantich_v1"], total: 31, field: "learned" },
+        { id: "p4", keys: ["hanco1_cau4_bothu_v1"], total: 50, field: "learned" },
+        { id: "p5", keys: ["hanco1_cau5_timbo_v1", "hanco1_cau5_bothu_v1"], total: 9, field: "passedLessons" }
+      ];
+
+      let totalBest = 0;
+      let totalLearned14 = 0;
+
+      parts.forEach((p, idx) => {
+        const data = readStore(p.keys);
+        const count = data && Array.isArray(data[p.field]) ? data[p.field].length : 0;
+        const best = data && typeof data.bestScore === "number" ? data.bestScore : null;
+        const pct = Math.min(100, Math.round((count / p.total) * 100));
+
+        document.getElementById(`${p.id}-learned`).textContent = `${count}/${p.total}`;
+        document.getElementById(`${p.id}-best`).textContent = best !== null ? `${best}/20đ` : "—";
+        document.getElementById(`${p.id}-bar`).style.width = `${pct}%`;
+
+        if (best !== null) totalBest += best;
+        if (idx < 4) totalLearned14 += count;
+      });
+
+      document.getElementById("total-best-score").textContent = `${Number(totalBest.toFixed(1))} / 100đ`;
+      document.getElementById("total-learned").textContent = `${totalLearned14} / 372 mục`;
+    }
+
+    syncProgress();
+    window.addEventListener("focus", syncProgress);
+  </script>
+</body>
+</html>
