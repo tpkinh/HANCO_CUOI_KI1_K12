@@ -1,0 +1,2202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hán Cổ 1 - Câu 3: Phân Tích Lục Thư (31 Chữ) | Vũ Trụ Ôn Thi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #050714;
+      --glass: rgba(15, 22, 48, 0.72);
+      --glass-border: rgba(148, 179, 255, 0.22);
+      --accent-cyan: #38bdf8;
+      --accent-purple: #a78bfa;
+      --accent-gold: #fbbf24;
+      --accent-green: #34d399;
+      --accent-red: #fb7185;
+      --accent-pink: #f472b6;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --hanzi-font: 'Noto Serif TC', 'KaiTi', 'PMingLiU', 'Songti SC', serif;
+      --ui-font: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--ui-font);
+      color: var(--text-main);
+      background: var(--bg-deep);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.58;
+    }
+
+    #cosmos {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .nebula-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 60% 50% at 15% 20%, rgba(109, 40, 217, 0.28), transparent 70%),
+        radial-gradient(ellipse 55% 45% at 85% 25%, rgba(14, 165, 233, 0.22), transparent 70%),
+        radial-gradient(ellipse 50% 55% at 50% 90%, rgba(217, 70, 239, 0.16), transparent 75%);
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    header {
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand h1 {
+      font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+      font-weight: 700;
+      background: linear-gradient(90deg, #e0f2fe, #c4b5fd, #fde68a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.3px;
+    }
+
+    .brand p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .stat-pill strong { color: var(--accent-gold); font-size: 0.96rem; }
+    .stat-pill.green strong { color: var(--accent-green); }
+    .stat-pill.cyan strong { color: var(--accent-cyan); }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .tab-btn {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-muted);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .tab-btn:hover {
+      background: rgba(167, 139, 250, 0.16);
+      color: #fff;
+      border-color: rgba(167, 139, 250, 0.4);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.28), rgba(167, 139, 250, 0.34));
+      color: #fff;
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.25);
+    }
+
+    .panel { display: none; animation: fadeIn 0.28s ease; }
+    .panel.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 34px rgba(0, 0, 0, 0.38);
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    input[type="text"], select, textarea {
+      background: rgba(5, 9, 24, 0.78);
+      border: 1px solid rgba(148, 179, 255, 0.28);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input[type="text"]:focus, select:focus, textarea:focus {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
+    }
+
+    textarea {
+      width: 100%;
+      resize: vertical;
+      min-height: 76px;
+      line-height: 1.5;
+    }
+
+    .search-input { flex: 1 1 230px; }
+
+    .btn {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn:hover:not(:disabled) { background: rgba(255, 255, 255, 0.16); transform: translateY(-1px); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #7c3aed);
+      border-color: rgba(196, 181, 253, 0.45);
+      box-shadow: 0 4px 18px rgba(124, 58, 237, 0.35);
+    }
+    .btn-primary:hover:not(:disabled) { filter: brightness(1.12); }
+
+    .btn-success { background: rgba(16, 185, 129, 0.22); border-color: var(--accent-green); color: #a7f3d0; }
+    .btn-warn { background: rgba(251, 191, 36, 0.18); border-color: var(--accent-gold); color: #fde68a; }
+    .btn-danger { background: rgba(244, 63, 94, 0.18); border-color: var(--accent-red); color: #fecdd3; }
+
+    .hanzi { font-family: var(--hanzi-font); }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 99px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+    .badge-hoiy { background: rgba(52, 211, 153, 0.18); border-color: rgba(52, 211, 153, 0.5); color: #6ee7b7; }
+    .badge-chisu { background: rgba(251, 191, 36, 0.18); border-color: rgba(251, 191, 36, 0.5); color: #fde68a; }
+    .badge-poem { background: rgba(244, 114, 182, 0.18); border-color: rgba(244, 114, 182, 0.5); color: #fbcfe8; }
+
+    .part-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0;
+    }
+
+    .part-chip {
+      font-size: 0.8rem;
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: #bae6fd;
+    }
+
+    /* Library Grid */
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(335px, 1fr));
+      gap: 14px;
+    }
+
+    .vocab-item {
+      background: rgba(8, 13, 32, 0.72);
+      border: 1px solid rgba(148, 179, 255, 0.18);
+      border-radius: 16px;
+      padding: 16px 18px;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .vocab-item:hover {
+      border-color: rgba(56, 189, 248, 0.5);
+      transform: translateY(-2px);
+      background: rgba(14, 22, 52, 0.84);
+    }
+
+    .vocab-item.learned { border-color: rgba(52, 211, 153, 0.45); }
+    .vocab-item.starred { box-shadow: inset 0 0 0 1px rgba(251, 191, 36, 0.45); }
+
+    .vocab-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .vocab-hanzi {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 0 16px rgba(56, 189, 248, 0.35);
+      line-height: 1.1;
+    }
+
+    .vocab-hv {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+    }
+
+    .vocab-analysis {
+      font-size: 0.88rem;
+      color: #e2e8f0;
+    }
+
+    .poem-box {
+      background: rgba(244, 114, 182, 0.1);
+      border-left: 3px solid var(--accent-pink);
+      border-radius: 0 10px 10px 0;
+      padding: 9px 12px;
+      font-size: 0.85rem;
+      color: #fce7f3;
+      font-style: italic;
+      margin-top: 8px;
+      white-space: pre-line;
+    }
+
+    .essay-box {
+      background: rgba(167, 139, 250, 0.1);
+      border: 1px dashed rgba(167, 139, 250, 0.4);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      color: #e9d5ff;
+      margin-top: 8px;
+      white-space: pre-line;
+    }
+
+    .maskable { cursor: pointer; transition: opacity 0.15s; }
+    .maskable.masked {
+      filter: blur(7px);
+      user-select: none;
+      opacity: 0.45;
+    }
+    .maskable.masked:hover { opacity: 0.7; }
+
+    .vocab-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .icon-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-muted);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.18s;
+    }
+    .icon-btn:hover { color: #fff; border-color: rgba(255, 255, 255, 0.32); }
+    .icon-btn.on-green { background: rgba(52, 211, 153, 0.2); border-color: var(--accent-green); color: #a7f3d0; }
+    .icon-btn.on-gold { background: rgba(251, 191, 36, 0.2); border-color: var(--accent-gold); color: #fde68a; }
+    .icon-btn.on-purple { background: rgba(167, 139, 250, 0.22); border-color: var(--accent-purple); color: #ede9fe; }
+
+    /* Poem & Mnemonics Tab */
+    .poem-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .poem-feature-card {
+      background: linear-gradient(155deg, rgba(44, 18, 66, 0.72), rgba(10, 16, 42, 0.85));
+      border: 1px solid rgba(244, 114, 182, 0.35);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .compare-box {
+      background: rgba(8, 13, 34, 0.72);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.88rem;
+    }
+
+    /* Flashcards */
+    .fc-stage { perspective: 1200px; max-width: 660px; margin: 18px auto; }
+
+    .fc-card {
+      width: 100%;
+      min-height: 390px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+    .fc-card.flipped { transform: rotateY(180deg); }
+
+    .fc-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: linear-gradient(155deg, rgba(20, 29, 68, 0.92), rgba(9, 13, 35, 0.95));
+      border: 1px solid rgba(148, 179, 255, 0.32);
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 0 40px rgba(56, 189, 248, 0.08);
+    }
+
+    .fc-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(155deg, rgba(31, 20, 68, 0.93), rgba(10, 16, 40, 0.96));
+      border-color: rgba(167, 139, 250, 0.45);
+      overflow-y: auto;
+    }
+
+    .fc-hanzi {
+      font-size: clamp(4rem, 10vw, 5.5rem);
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 0 28px rgba(56, 189, 248, 0.48);
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    .fc-hv {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      margin: 6px 0;
+    }
+
+    .fc-meta {
+      position: absolute;
+      top: 16px;
+      left: 20px;
+      right: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .fc-hint {
+      position: absolute;
+      bottom: 14px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .fc-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    /* Quiz */
+    .quiz-box { max-width: 780px; margin: 0 auto; }
+
+    .quiz-prompt-card {
+      text-align: center;
+      padding: 26px 20px;
+      background: rgba(7, 11, 28, 0.72);
+      border: 1px solid rgba(148, 179, 255, 0.25);
+      border-radius: 18px;
+      margin-bottom: 18px;
+    }
+
+    .quiz-question-big {
+      font-size: clamp(3rem, 7vw, 4.4rem);
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 0 22px rgba(167, 139, 250, 0.45);
+      margin: 8px 0;
+      line-height: 1.25;
+    }
+
+    .quiz-sub { font-size: 0.92rem; color: var(--text-muted); }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    @media (max-width: 640px) {
+      .options-grid { grid-template-columns: 1fr; }
+    }
+
+    .opt-btn {
+      background: rgba(15, 23, 54, 0.82);
+      border: 1px solid rgba(148, 179, 255, 0.24);
+      color: #f8fafc;
+      padding: 15px 16px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .opt-btn.correct { background: rgba(16, 185, 129, 0.28); border-color: var(--accent-green); color: #d1fae5; }
+    .opt-btn.wrong { background: rgba(244, 63, 94, 0.26); border-color: var(--accent-red); color: #ffe4e6; }
+
+    .opt-key {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+
+    .guess-form { display: flex; gap: 10px; flex-wrap: wrap; }
+    .guess-form input { flex: 1 1 220px; font-size: 1.05rem; padding: 13px 16px; }
+
+    .feedback-banner {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      font-size: 0.92rem;
+      display: none;
+    }
+    .feedback-banner.show { display: block; }
+    .feedback-banner.ok { background: rgba(16, 185, 129, 0.18); border: 1px solid var(--accent-green); color: #d1fae5; }
+    .feedback-banner.bad { background: rgba(244, 63, 94, 0.18); border: 1px solid var(--accent-red); color: #ffe4e6; }
+
+    /* Mock Exam (10 Essay Questions - 20 Points) */
+    .exam-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      background: rgba(8, 12, 32, 0.8);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 14px;
+      margin-bottom: 18px;
+    }
+
+    .timer-badge {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .exam-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .exam-q-card {
+      background: rgba(8, 13, 34, 0.78);
+      border: 1px solid rgba(148, 179, 255, 0.22);
+      border-radius: 16px;
+      padding: 18px;
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 680px) {
+      .exam-q-card { grid-template-columns: 1fr; }
+    }
+
+    .exam-q-card.graded-high { border-color: var(--accent-green); background: rgba(16, 185, 129, 0.08); }
+    .exam-q-card.graded-mid { border-color: var(--accent-gold); background: rgba(251, 191, 36, 0.08); }
+    .exam-q-card.graded-low { border-color: var(--accent-red); background: rgba(244, 63, 94, 0.08); }
+
+    .exam-char-col {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 12px 8px;
+    }
+
+    .exam-char-big {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.15;
+    }
+
+    .exam-inputs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .exam-inputs-row input { flex: 1 1 180px; }
+    .exam-inputs-row select { flex: 0 1 190px; }
+
+    .exam-review-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(5, 9, 24, 0.78);
+      border: 1px solid rgba(167, 139, 250, 0.32);
+      font-size: 0.87rem;
+    }
+
+    .self-grade-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.83rem;
+    }
+
+    .sg-btn {
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.06);
+      color: #cbd5e1;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .sg-btn.active-ok { background: rgba(16, 185, 129, 0.28); border-color: var(--accent-green); color: #d1fae5; }
+    .sg-btn.active-mid { background: rgba(251, 191, 36, 0.26); border-color: var(--accent-gold); color: #fef08a; }
+    .sg-btn.active-no { background: rgba(244, 63, 94, 0.26); border-color: var(--accent-red); color: #fecdd3; }
+
+    .score-hero {
+      text-align: center;
+      padding: 22px;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.18), rgba(124, 58, 237, 0.24));
+      border: 1px solid rgba(196, 181, 253, 0.4);
+      border-radius: 18px;
+      margin-bottom: 18px;
+    }
+
+    .score-hero .big-score {
+      font-size: 2.7rem;
+      font-weight: 800;
+      color: var(--accent-gold);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--text-muted);
+    }
+
+    .pill-info {
+      display: inline-block;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 99px;
+      background: rgba(167, 139, 250, 0.18);
+      border: 1px solid rgba(167, 139, 250, 0.35);
+      color: #ddd6fe;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cosmos"></canvas>
+  <div class="nebula-overlay"></div>
+
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div class="brand">
+          <h1>✦ HÁN CỔ 1 — CÂU 3: PHÂN TÍCH LỤC THƯ (31 CHỮ)</h1>
+          <p>Không gian vũ trụ ôn tập 31 chữ phân tích tự luận • 5 bài thơ gợi nhớ • Đố ghép bộ • Thi thử 10 câu (20 điểm)</p>
+        </div>
+        <div class="stats-bar">
+          <div class="stat-pill green">Đã thuộc: <strong id="stat-learned">0</strong>/31</div>
+          <div class="stat-pill">Cần ôn: <strong id="stat-starred">0</strong></div>
+          <div class="stat-pill cyan">Điểm thi cao nhất: <strong id="stat-best">—</strong></div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs">
+        <button class="tab-btn active" data-tab="library">📚 31 Chữ &amp; Mẫu tự luận</button>
+        <button class="tab-btn" data-tab="poems">📜 Góc Thơ &amp; Mẹo nhớ</button>
+        <button class="tab-btn" data-tab="flashcards">🃏 Flashcard 3D</button>
+        <button class="tab-btn" data-tab="quiz">🎯 Đố từ &amp; Ghép bộ</button>
+        <button class="tab-btn" data-tab="exam">📝 Thi thử Câu 3 (10 câu - 20đ)</button>
+      </nav>
+    </header>
+
+    <!-- TAB 1: LIBRARY 31 -->
+    <section id="tab-library" class="panel active">
+      <div class="card">
+        <div class="controls-row">
+          <input type="text" id="lib-search" class="search-input" placeholder="Tìm chữ Hán, Hán Việt, bộ thủ, câu thơ hoặc nội dung phân tích..." />
+          <select id="lib-filter">
+            <option value="all">Tất cả 31 chữ</option>
+            <option value="hoiy">Hội ý (29 chữ)</option>
+            <option value="chisu">Chỉ sự (2 chữ: 本, 末)</option>
+            <option value="poem">5 chữ phân tích bằng thơ (德, 孝, 時, 思, 想)</option>
+            <option value="regular">26 chữ phân tích trực tiếp</option>
+            <option value="unlearned">Chưa thuộc</option>
+            <option value="learned">Đã thuộc</option>
+            <option value="starred">Đánh dấu cần ôn ★</option>
+          </select>
+          <button class="btn" id="btn-toggle-mask">👁️ Ẩn phân tích để tự nhẩm</button>
+          <button class="btn" id="btn-toggle-essays">📄 Hiện hết mẫu tự luận</button>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:14px; font-size:0.85rem; color:var(--text-muted);">
+          <span id="lib-count">Hiển thị 31 / 31 chữ</span>
+          <span>Mẹo: Khi bật chế độ ẩn, bấm trực tiếp vào phần mờ để hé lộ đáp án từng chữ.</span>
+        </div>
+        <div id="vocab-grid" class="vocab-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: POEMS & MNEMONICS -->
+    <section id="tab-poems" class="panel">
+      <div class="card">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+          <div>
+            <h2 style="font-size:1.3rem;">📜 5 Chữ Hán Phân Tích Bằng Thơ (Rất dễ ra thi!)</h2>
+            <p style="color:var(--text-muted); font-size:0.9rem; margin-top:2px;">
+              Thuộc 5 bài thơ ngắn này giúp bạn nhớ chính xác từng bộ thủ cấu tạo và ghi trọn điểm tự luận.
+            </p>
+          </div>
+          <button class="btn btn-primary" onclick="switchTab('exam')">🚀 Vào thi thử 10 câu ngay</button>
+        </div>
+
+        <div class="poem-cards-grid" id="poems-grid"></div>
+
+        <h3 style="margin-top:24px; font-size:1.12rem; color:var(--accent-cyan);">⚡ Mẹo phân nhóm 31 chữ để học trong 15 phút</h3>
+        <div class="compare-grid">
+          <div class="compare-box">
+            <strong style="color:var(--accent-gold);">1. Chỉ có ĐÚNG 2 chữ Chỉ sự</strong>
+            <p style="margin-top:6px; color:#cbd5e1;">
+              Trong 31 chữ này, chỉ có <strong class="hanzi" style="font-size:1.2rem; color:#fff;">本</strong> (Bản — gạch <strong>dưới</strong> chữ Mộc 木 chỉ gốc) và <strong class="hanzi" style="font-size:1.2rem; color:#fff;">末</strong> (Mạt — gạch <strong>trên</strong> chữ Mộc 木 chỉ ngọn) là <strong>Chỉ sự</strong>. Còn lại <strong>29 chữ đều là Hội ý</strong>!
+            </p>
+          </div>
+          <div class="compare-box">
+            <strong style="color:var(--accent-green);">2. Cụm có bộ Môn 門 (3 chữ)</strong>
+            <p style="margin-top:6px; color:#cbd5e1;">
+              • <strong class="hanzi">鬧/閙</strong> (Náo): 門 + 市 (chợ ở cửa → ồn ào)<br />
+              • <strong class="hanzi">閒</strong> (Nhàn): 門 + 月 (trăng qua khe cửa → nhàn)<br />
+              • <strong class="hanzi">問</strong> (Vấn): 門 + 口 (đến cửa hỏi → hỏi)
+            </p>
+          </div>
+          <div class="compare-box">
+            <strong style="color:var(--accent-cyan);">3. Cụm có bộ Nhân 人 / 亻 (5 chữ)</strong>
+            <p style="margin-top:6px; color:#cbd5e1;">
+              • <strong class="hanzi">众</strong> (3 人 → đông) • <strong class="hanzi">休</strong> (亻+ 木 → nghỉ)<br />
+              • <strong class="hanzi">信</strong> (亻+ 言 → tin) • <strong class="hanzi">仙</strong> (亻+ 山 → tiên)<br />
+              • <strong class="hanzi">囚</strong> (人 trong 囗 → tù)
+            </p>
+          </div>
+          <div class="compare-box">
+            <strong style="color:var(--accent-purple);">4. Cụm Mộc 木 &amp; Nhỏ Tiểu 小</strong>
+            <p style="margin-top:6px; color:#cbd5e1;">
+              • <strong class="hanzi">林</strong> (2 木 → rừng) • <strong class="hanzi">森</strong> (3 木 → rừng rậm)<br />
+              • <strong class="hanzi">採</strong> (扌+ 爫 + 木 → hái trái trên cây)<br />
+              • <strong class="hanzi">尖</strong> (小 trên 大 → nhọn) • <strong class="hanzi">尘</strong> (小 trên 土 → bụi)
+            </p>
+          </div>
+          <div class="compare-box">
+            <strong style="color:var(--accent-pink);">5. Cụm Khẩu 口 &amp; Thần chú nhớ chữ 章</strong>
+            <p style="margin-top:6px; color:#cbd5e1;">
+              • <strong class="hanzi">吉</strong> (士 trên 口 → kẻ sĩ nói lời hay)<br />
+              • <strong class="hanzi">古</strong> (十 trên 口 → lời qua 10 đời → cũ)<br />
+              • <strong class="hanzi">章</strong> (Chương): <em>“Chữ Lập 立 đập chữ Viết 曰, chữ Viết 曰 đập chữ Thập 十”</em>.
+            </p>
+          </div>
+          <div class="compare-box">
+            <strong style="color:#fda4af;">6. Các chữ cặp đôi dễ nhớ</strong>
+            <p style="margin-top:6px; color:#cbd5e1;">
+              • <strong class="hanzi">安</strong> (宀+女) &amp; <strong class="hanzi">好</strong> (女+子)<br />
+              • <strong class="hanzi">明</strong> (日+月) &amp; <strong class="hanzi">看</strong> (手+目)<br />
+              • <strong class="hanzi">天</strong> (一+大) &amp; <strong class="hanzi">王</strong> (三+丨)<br />
+              • <strong class="hanzi">男</strong> (田+力) &amp; <strong class="hanzi">灭</strong> (一+火)
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top:18px; display:flex; justify-content:flex-end;">
+          <button class="btn btn-danger" id="btn-reset-progress">🗑️ Đặt lại tiến độ đã lưu</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: FLASHCARDS 3D -->
+    <section id="tab-flashcards" class="panel">
+      <div class="card">
+        <div class="controls-row" style="justify-content:space-between;">
+          <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+            <select id="fc-deck">
+              <option value="all">Toàn bộ 31 thẻ</option>
+              <option value="poem">5 thẻ phân tích bằng thơ</option>
+              <option value="chisu">2 thẻ Chỉ sự (本, 末)</option>
+              <option value="unlearned">Chỉ thẻ chưa thuộc</option>
+              <option value="starred">Chỉ thẻ đánh dấu ★</option>
+            </select>
+            <button class="btn" id="fc-shuffle">🔀 Trộn thẻ</button>
+          </div>
+          <span class="pill-info" id="fc-progress">Thẻ 1 / 31</span>
+        </div>
+
+        <div class="fc-stage">
+          <div class="fc-card" id="fc-card">
+            <div class="fc-face fc-front">
+              <div class="fc-meta">
+                <span id="fc-front-id">#1</span>
+                <span id="fc-front-tag"></span>
+              </div>
+              <div class="fc-hanzi hanzi" id="fc-hanzi">安</div>
+              <div id="fc-front-cue" style="font-size:0.9rem; color:var(--text-muted);">Hãy nhẩm: Hán Việt • Lục thư • Các bộ cấu tạo • Câu tự luận</div>
+              <div class="fc-hint">Bấm vào thẻ hoặc phím Space để lật xem đáp án chi tiết</div>
+            </div>
+            <div class="fc-face fc-back">
+              <div class="fc-meta">
+                <span id="fc-back-id">#1</span>
+                <span id="fc-back-hanzi" class="hanzi" style="font-size:1.4rem; color:#fff;">安</span>
+              </div>
+              <div id="fc-badges" style="display:flex; gap:6px; justify-content:center; margin-top:16px;"></div>
+              <div class="fc-hv" id="fc-hv">An</div>
+              <div id="fc-parts" class="part-chips" style="justify-content:center;"></div>
+              <div id="fc-essay" style="font-size:0.9rem; color:#e2e8f0; max-width:540px; margin-top:6px; white-space:pre-line;"></div>
+              <div id="fc-poem" class="poem-box" style="display:none; text-align:left; width:100%; max-width:540px;"></div>
+              <div class="fc-hint">Phím ← / → chuyển thẻ • Phím 1: Cần ôn • Phím 2: Đã thuộc</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fc-controls">
+          <button class="btn" id="fc-prev">← Trước</button>
+          <button class="btn btn-warn" id="fc-star">☆ Đánh dấu cần ôn</button>
+          <button class="btn btn-success" id="fc-learned">✓ Đã thuộc</button>
+          <button class="btn btn-primary" id="fc-next">Tiếp →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: QUIZ & COMPONENT MATCHING -->
+    <section id="tab-quiz" class="panel">
+      <div class="card">
+        <div class="controls-row" style="justify-content:space-between;">
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <select id="quiz-mode">
+              <option value="mc-parts">Đố ghép bộ: Nhìn Chữ Hán → Chọn bộ thủ cấu tạo đúng</option>
+              <option value="mc-exp-hz">Đố phân tích / thơ: Đọc mô tả → Chọn Chữ Hán</option>
+              <option value="mc-hz-hv">Trắc nghiệm: Chữ Hán → Hán Việt &amp; Lục thư</option>
+              <option value="type-hv">Đố gõ từ: Nhìn Chữ Hán → Gõ Hán Việt</option>
+            </select>
+            <select id="quiz-scope">
+              <option value="all">Toàn bộ 31 chữ</option>
+              <option value="poem">Chỉ 5 chữ có thơ</option>
+              <option value="starred">Chỉ chữ đánh dấu ★</option>
+              <option value="unlearned">Chỉ chữ chưa thuộc</option>
+            </select>
+            <button class="btn btn-primary" id="quiz-new">↻ Đổi câu</button>
+          </div>
+          <div style="display:flex; gap:12px; align-items:center; font-size:0.9rem;">
+            <span>Chuỗi đúng: <strong id="quiz-streak" style="color:var(--accent-gold);">0</strong> 🔥</span>
+            <span>Đúng: <strong id="quiz-score" style="color:var(--accent-green);">0/0</strong></span>
+          </div>
+        </div>
+
+        <div class="quiz-box">
+          <div class="quiz-prompt-card">
+            <div class="quiz-sub" id="quiz-label">Chọn tổ hợp thành phần cấu tạo đúng của chữ Hán này:</div>
+            <div class="quiz-question-big hanzi" id="quiz-question">安</div>
+            <div class="quiz-sub" id="quiz-extra"></div>
+          </div>
+
+          <div id="quiz-mc-area" class="options-grid"></div>
+
+          <div id="quiz-type-area" style="display:none;">
+            <form class="guess-form" id="quiz-type-form">
+              <input type="text" id="quiz-type-input" placeholder="Nhập Hán Việt (vd: An)..." autocomplete="off" />
+              <button type="submit" class="btn btn-primary">Kiểm tra</button>
+              <button type="button" class="btn" id="quiz-hint-btn">💡 Gợi ý cấu tạo</button>
+            </form>
+          </div>
+
+          <div id="quiz-feedback" class="feedback-banner"></div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:16px; flex-wrap:wrap; gap:10px;">
+            <button class="btn btn-warn" id="quiz-star-cur">★ Lưu chữ này vào Cần ôn</button>
+            <button class="btn btn-primary" id="quiz-next-btn" style="display:none;">Câu tiếp theo (Enter) →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: MOCK EXAM (10 ESSAY QUESTIONS - 20 POINTS) -->
+    <section id="tab-exam" class="panel">
+      <div class="card">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px;">
+          <div>
+            <h2 style="font-size:1.25rem;">📝 Đề thi thử Câu 3: Phân tích Lục thư tự luận (10 câu — 20 điểm)</h2>
+            <p style="font-size:0.88rem; color:var(--text-muted);">
+              Mỗi câu <strong>2 điểm</strong>: Hán Việt (0.5đ) + Loại Lục thư (0.5đ) + Phân tích cấu tạo tự luận (1.0đ). Khi nộp bài, hệ thống tự chấm từ khóa và hiện <strong>đáp án mẫu</strong> để bạn đối chiếu &amp; tinh chỉnh điểm tự luận.
+            </p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <select id="exam-mix">
+              <option value="balanced">Đề chuẩn (8 chữ thường + 2 chữ thơ)</option>
+              <option value="random">Ngẫu nhiên 10 chữ trong 31 chữ</option>
+              <option value="poems-first">Ưu tiên đủ 5 chữ thơ + 5 chữ khác</option>
+              <option value="focus">Ưu tiên chữ Cần ôn / Chưa thuộc</option>
+            </select>
+            <button class="btn btn-primary" id="btn-start-exam">🚀 Tạo đề thi mới</button>
+          </div>
+        </div>
+
+        <div id="exam-intro" class="empty-state">
+          <p style="font-size:1.05rem; color:#e2e8f0; margin-bottom:8px;">Sẵn sàng luyện viết tự luận chuẩn xác để ăn trọn 20/20 Câu 3?</p>
+          <p>Nhấn <strong>"Tạo đề thi mới"</strong> để nhận 10 chữ ngẫu nhiên (thời gian đề xuất 20 phút).</p>
+        </div>
+
+        <div id="exam-active-area" style="display:none;">
+          <div class="exam-header-bar">
+            <div>Đã làm: <strong id="exam-filled" style="color:var(--accent-cyan);">0</strong> / 10 câu</div>
+            <div class="timer-badge">⏱ <span id="exam-timer">20:00</span></div>
+            <div style="display:flex; gap:8px;">
+              <button class="btn btn-success" id="btn-submit-exam">✓ Nộp bài &amp; Chấm điểm</button>
+            </div>
+          </div>
+
+          <div id="exam-result-box" style="display:none;" class="score-hero"></div>
+          <div id="exam-list" class="exam-list"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // =========================================================
+    // 1. COMPLETE DATASET: ALL 31 CHARACTERS + ESSAY SAMPLES
+    // =========================================================
+    const DATA = [
+      {
+        id: 1,
+        hanzi: "安",
+        hv: "An",
+        lucthu: "Hội ý",
+        parts: ["宀 (Miên - mái nhà)", "女 (Nữ - phụ nữ)"],
+        keywords: ["miên", "mái nhà", "nữ", "phụ nữ", "đàn bà", "an ổn", "yên ổn", "宀", "女"],
+        analysis: "Bộ Miên (宀) mái nhà ở trên, bộ Nữ (女) bên dưới. Phụ nữ ở trong nhà thì an ổn.",
+        essay: "An 安: gồm nữ 女 đàn bà ở dưới miên 宀 mái nhà nên có nghĩa là an (an ổn); trong nhà có người phụ nữ chăm lo thì yên ổn.",
+        poem: ""
+      },
+      {
+        id: 2,
+        hanzi: "好",
+        hv: "Hảo",
+        lucthu: "Hội ý",
+        parts: ["女 (Nữ - người mẹ)", "子 (Tử - đứa con)"],
+        keywords: ["nữ", "mẹ", "phụ nữ", "tử", "con", "tốt đẹp", "女", "子"],
+        analysis: "Bộ Nữ (女) cạnh chữ Tử (子). Người mẹ bên cạnh con là điều tốt đẹp.",
+        essay: "Hảo 好: Bên trái là bộ nữ 女 nghĩa là phụ nữ, người mẹ, bên phải là chữ tử 子, nghĩa là đứa con, trẻ con. Mẹ đứng gần con là điều tuyệt vời nhất và tốt đẹp nhất.",
+        poem: ""
+      },
+      {
+        id: 3,
+        hanzi: "採",
+        hv: "Thái",
+        lucthu: "Hội ý",
+        parts: ["扌/手 (Thủ - tay)", "爫/爪 (Trảo - tay hái)", "木 (Mộc - cây)"],
+        keywords: ["trảo", "mộc", "thủ", "tay", "cây", "hái", "trái", "扌", "爫", "木"],
+        analysis: "Gồm bộ Trảo (爫), bộ Mộc (木) và bộ Thủ (扌). Dùng tay hái trái trên cây.",
+        essay: "Chữ (採: thái): 扌 + 采 thái: Hái, ngắt.\nBộ mộc 木 với trảo 爪 (爫), trảo (tay) ở trên mộc (cây) là dùng tay để hái trái cây. Thêm bộ 手 (tay) càng nhấn mạnh hành động hái trái.",
+        poem: ""
+      },
+      {
+        id: 4,
+        hanzi: "明",
+        hv: "Minh",
+        lucthu: "Hội ý",
+        parts: ["日 (Nhật - mặt trời)", "月 (Nguyệt - mặt trăng)"],
+        keywords: ["nhật", "mặt trời", "nguyệt", "mặt trăng", "sáng", "日", "月"],
+        analysis: "Ghép từ Nhật (日) và Nguyệt (月). Hai vầng sáng lớn nhất tạo nên sự sáng sủa.",
+        essay: "明 minh: gồm nhật 日 mặt trời và nguyệt 月 mặt trăng nên có nghĩa là sáng.",
+        poem: ""
+      },
+      {
+        id: 5,
+        hanzi: "众",
+        altHanzi: "眾",
+        hv: "Chúng",
+        lucthu: "Hội ý",
+        parts: ["人 + 人 + 人 (3 chữ Nhân)"],
+        keywords: ["ba", "3", "nhân", "người", "đông", "quần chúng", "人"],
+        analysis: "Ba chữ Nhân (人) đứng cạnh nhau biểu thị số đông, quần chúng.",
+        essay: "众 / 眾 chúng: nhiều người, đông người, được tạo thành bằng cách ghép ba chữ nhân 人.",
+        poem: ""
+      },
+      {
+        id: 6,
+        hanzi: "林",
+        hv: "Lâm",
+        lucthu: "Hội ý",
+        parts: ["木 + 木 (2 chữ Mộc)"],
+        keywords: ["hai", "2", "mộc", "cây", "rừng", "木"],
+        analysis: "Hai chữ Mộc (木) ghép lại thành rừng.",
+        essay: "林 Lâm, rừng nơi có nhiều cây, có hai chữ Mộc 木 xếp hàng đứng cạnh nhau.",
+        poem: ""
+      },
+      {
+        id: 7,
+        hanzi: "森",
+        hv: "Sâm",
+        lucthu: "Hội ý",
+        parts: ["木 + 木 + 木 (3 chữ Mộc)"],
+        keywords: ["ba", "3", "mộc", "cây", "rừng rậm", "木"],
+        analysis: "Ba chữ Mộc (木) ghép lại thành rừng rậm rạp.",
+        essay: "森 Sâm, rừng rậm nơi có rất nhiều cây, được tạo thành bằng cách ghép ba chữ Mộc 木.",
+        poem: ""
+      },
+      {
+        id: 8,
+        hanzi: "本",
+        hv: "Bản",
+        altHv: ["Bổn"],
+        lucthu: "Chỉ sự",
+        parts: ["木 (Mộc - cây)", "一 (gạch ngang ở dưới - gốc)"],
+        keywords: ["mộc", "cây", "gạch ngang", "dưới", "gốc", "rễ", "木"],
+        analysis: "Chữ Mộc (木) thêm gạch ngang ở dưới để chỉ phần gốc rễ.",
+        essay: "本 Bản/bổn (gốc rễ của cây) thì người ta dùng chữ Mộc 木 và thêm gạch ngang ở dưới biểu thị phần gốc của cây.",
+        poem: ""
+      },
+      {
+        id: 9,
+        hanzi: "末",
+        hv: "Mạt",
+        lucthu: "Chỉ sự",
+        parts: ["木 (Mộc - cây)", "一 (gạch ngang ở trên - ngọn)"],
+        keywords: ["mộc", "cây", "gạch ngang", "trên", "ngọn", "木"],
+        analysis: "Chữ Mộc (木) thêm gạch ngang ở trên để chỉ phần ngọn.",
+        essay: "Chữ Mộc (木) thêm gạch ngang ở trên để chỉ phần ngọn.",
+        poem: ""
+      },
+      {
+        id: 10,
+        hanzi: "休",
+        hv: "Hưu",
+        lucthu: "Hội ý",
+        parts: ["亻 (Nhân đứng - người)", "木 (Mộc - cây)"],
+        keywords: ["nhân", "người", "mộc", "cây", "tựa", "dựa", "nghỉ ngơi", "亻", "木"],
+        analysis: "Chữ Nhân (亻) tựa vào chữ Mộc (木). Người tựa gốc cây để nghỉ ngơi.",
+        essay: "休 Hưu là nghỉ ngơi, ghép từ bộ nhân đứng 亻 và chữ Mộc 木, nghĩa là “người dựa vào gốc cây”, biểu thị người đang nghỉ ngơi.",
+        poem: ""
+      },
+      {
+        id: 11,
+        hanzi: "信",
+        hv: "Tín",
+        lucthu: "Hội ý",
+        parts: ["亻/人 (Nhân - người)", "言 (Ngôn - lời nói)"],
+        keywords: ["nhân", "người", "ngôn", "lời nói", "tin", "uy tín", "giữ lời", "亻", "人", "言"],
+        analysis: "Lòng tin. Chữ Nhân (人) và chữ Ngôn (言). Lời con người nói ra phải đáng tin.",
+        essay: "信 Tín: lòng tin; tin tức: gồm chữ nhân 人 người + ngôn 言 lời nói. Có nghĩa là lời người nói đáng tin. Hoặc con người 亻 đã nói ra lời 言 thì phải giữ lời nói của mình, tạo uy tín 信 cho bản thân.",
+        poem: ""
+      },
+      {
+        id: 12,
+        hanzi: "囚",
+        hv: "Tù",
+        lucthu: "Hội ý",
+        parts: ["囗 (Vi - tường vây)", "人 (Nhân - người bên trong)"],
+        keywords: ["nhân", "người", "vi", "tường", "nhốt", "bên trong", "tù", "人", "囗"],
+        analysis: "Bị tù. Chữ Nhân (人) nằm trong bộ Vi (囗). Người bị nhốt trong bốn bức tường là tù.",
+        essay: "囚 tù: bị tù. (Bộ 人 bên trong, bộ 囗 vi bao bên ngoài) Người bị nhốt lại ở trong có nghĩa là bị tù.",
+        poem: ""
+      },
+      {
+        id: 13,
+        hanzi: "鬧",
+        altHanzi: "閙",
+        hv: "Náo",
+        lucthu: "Hội ý",
+        parts: ["門 (Môn - cửa)", "市/巿 (Thị - chợ)"],
+        keywords: ["thị", "chợ", "môn", "cửa", "ồn ào", "náo nhiệt", "門", "市", "巿"],
+        analysis: "Náo nhiệt. Bộ Thị (巿) trong bộ Môn (門). Nhà ở gần cửa chợ thì ồn ào, náo nhiệt.",
+        essay: "鬧/閙 náo: náo nhiệt, ồn ào. Bộ Thị (巿) trong bộ Môn (門). Nhà ở gần cửa chợ thì ồn ào, náo nhiệt.",
+        poem: ""
+      },
+      {
+        id: 14,
+        hanzi: "閒",
+        hv: "Nhàn",
+        lucthu: "Hội ý",
+        parts: ["門 (Môn - cửa)", "月 (Nguyệt - mặt trăng)"],
+        keywords: ["nguyệt", "trăng", "môn", "cửa", "nhàn", "rảnh", "月", "門"],
+        analysis: "Nhàn rỗi, rảnh rang. Bộ Nguyệt (月) dưới bộ Môn (門). Ngắm trăng qua khe cửa lúc nhàn rỗi.",
+        essay: "閒 nhàn: Nhàn rỗi, rảnh rang. Bộ Nguyệt (月) dưới bộ Môn (門). Ngắm trăng qua khe cửa lúc nhàn rỗi.",
+        poem: ""
+      },
+      {
+        id: 15,
+        hanzi: "天",
+        hv: "Thiên",
+        lucthu: "Hội ý",
+        parts: ["一 (Nhất - trên đầu)", "大 (Đại - to lớn)"],
+        keywords: ["đại", "nét ngang", "nhất", "trên đầu", "bầu trời", "trời", "大", "一"],
+        analysis: "Trời, ngày. Chữ Đại (大) thêm nét ngang trên đầu để chỉ bầu trời.",
+        essay: "天 Thiên: Trời, ngày. Chữ Đại (大) thêm nét ngang trên đầu để chỉ bầu trời.",
+        poem: ""
+      },
+      {
+        id: 16,
+        hanzi: "王",
+        hv: "Vương",
+        lucthu: "Hội ý",
+        parts: ["三 (Trời - Đất - Người)", "丨 (nét sổ nối 3 cõi)"],
+        keywords: ["ba nét ngang", "hoành", "trời", "đất", "người", "nét sổ", "3 cõi", "vua", "三", "丨"],
+        analysis: "Ông vua. Ba nét ngang 三 (Trời - Đất – Người) kết hợp lại bằng nét sổ 丨, ý nói ông vua làm chủ khắp 3 cõi.",
+        essay: "王 Vương: ông vua. Trời - Đất – Người 三 (3 nét hoành) kết hợp lại bằng nét sổ 丨, ý nói là ông vua làm chủ khắp 3 cõi.",
+        poem: ""
+      },
+      {
+        id: 17,
+        hanzi: "問",
+        hv: "Vấn",
+        lucthu: "Hội ý",
+        parts: ["門 (Môn - cửa)", "口 (Khẩu - miệng)"],
+        keywords: ["khẩu", "miệng", "môn", "cửa", "hỏi", "口", "門"],
+        analysis: "Hỏi. Bộ Khẩu (口) trong bộ Môn (門). Muốn hỏi thì phải đến cửa nhà người ta mà hỏi.",
+        essay: "問 vấn: hỏi. Gồm chữ môn 門 cái cửa và chữ khẩu 口 cái miệng. Nghĩa là muốn hỏi thì phải đến cửa nhà người ta mà hỏi.",
+        poem: ""
+      },
+      {
+        id: 18,
+        hanzi: "男",
+        hv: "Nam",
+        lucthu: "Hội ý",
+        parts: ["田 (Điền - ruộng)", "力 (Lực - sức mạnh)"],
+        keywords: ["điền", "ruộng", "lực", "sức", "cày ruộng", "đàn ông", "田", "力"],
+        analysis: "Bộ Điền – Ruộng (田) trên bộ Lực – sức mạnh (力). Người đàn ông phải bỏ sức ra cày ruộng (vì là chủ gia đình).",
+        essay: "男 nam: gồm chữ điền 田 (ruộng) và chữ lực 力 (sức mạnh). Nghĩa là: người đàn ông phải bỏ sức ra cày ruộng (vì là chủ gia đình).",
+        poem: ""
+      },
+      {
+        id: 19,
+        hanzi: "仙",
+        hv: "Tiên",
+        lucthu: "Hội ý",
+        parts: ["亻 (Nhân đứng - người)", "山 (Sơn - núi)"],
+        keywords: ["nhân", "người", "sơn", "núi", "tu luyện", "tiên", "亻", "山"],
+        analysis: "Bộ Nhân (亻) cạnh chữ Sơn (山). Muốn đắc đạo thành tiên 仙 thì con người 亻 phải lên núi 山 tu luyện.",
+        essay: "仙 tiên: tiên, muốn đắc đạo thành tiên 仙 thì con người 亻 phải lên núi 山 tu luyện.",
+        poem: ""
+      },
+      {
+        id: 20,
+        hanzi: "吉",
+        hv: "Cát",
+        lucthu: "Hội ý",
+        parts: ["士 (Sĩ - kẻ sĩ)", "口 (Khẩu - miệng)"],
+        keywords: ["sĩ", "kẻ sĩ", "khẩu", "nói", "lời hay", "tốt lành", "士", "口"],
+        analysis: "Tốt lành. Bộ Sĩ (士) trên bộ Khẩu (口). Kẻ sĩ nói lời hay là điều tốt lành.",
+        essay: "吉 cát: Tốt lành. Phàm việc gì vui mừng đều gọi là cát 吉, đối lại với chữ hung 凶. Như: cát tường 吉祥 điềm lành. Kẻ sĩ 士 khi nói 口 là phải nói ra những điều hay lẽ đẹp.",
+        poem: ""
+      },
+      {
+        id: 21,
+        hanzi: "看",
+        hv: "Khán",
+        lucthu: "Hội ý",
+        parts: ["手 (Thủ - tay)", "目 (Mục - mắt)"],
+        keywords: ["thủ", "tay", "mục", "mắt", "che mắt", "nhìn", "xem", "手", "目"],
+        analysis: "Nhìn, xem. Bộ Thủ (手) trên bộ Mục (目). Dùng tay che mắt để nhìn xa.",
+        essay: "看 khán: nhìn, xem (Đgt, 9 nét, bộ 目 mục). Trên là bộ thủ 手: tay, dưới là bộ mục 目: mắt, lấy tay che mắt để nhìn.",
+        poem: ""
+      },
+      {
+        id: 22,
+        hanzi: "灭",
+        altHanzi: "滅",
+        hv: "Diệt",
+        lucthu: "Hội ý",
+        parts: ["一 (nét ngang đậy lên)", "火 (Hỏa - lửa)"],
+        keywords: ["nét ngang", "hỏa", "lửa", "đậy", "tắt", "diệt", "火", "一"],
+        analysis: "Nét ngang trên bộ Hỏa (火). Đậy lửa lại thì lửa tắt (diệt).",
+        essay: "灭 / 滅 diệt: lửa 火 lấy gì đó đậy lên thì sẽ bị tắt: diệt.",
+        poem: ""
+      },
+      {
+        id: 23,
+        hanzi: "尖",
+        hv: "Tiêm",
+        lucthu: "Hội ý",
+        parts: ["小 (Tiểu - nhỏ ở trên)", "大 (Đại - lớn ở dưới)"],
+        keywords: ["tiểu", "nhỏ", "đại", "lớn", "to", "nhọn", "小", "大"],
+        analysis: "Nhọn. Chữ Tiểu (小) trên chữ Đại (大). Dưới to trên nhỏ là hình dáng nhọn.",
+        essay: "尖 tiêm: nhọn — cái gì lớn 大 mà nhỏ 小 dần thì sẽ nhọn.",
+        poem: ""
+      },
+      {
+        id: 24,
+        hanzi: "尘",
+        altHanzi: "塵",
+        hv: "Trần",
+        lucthu: "Hội ý",
+        parts: ["小 (Tiểu - nhỏ)", "土 (Thổ - đất)"],
+        keywords: ["tiểu", "nhỏ", "thổ", "đất", "bụi", "小", "土"],
+        analysis: "Bụi bặm. Chữ Tiểu (小) trên bộ Thổ (土). Đất nhỏ li ti là bụi trần.",
+        essay: "尘 / 塵 trần: bụi bặm. Thổ 土 đất, 小 tiểu nhỏ: đất nhỏ là bụi.",
+        poem: ""
+      },
+      {
+        id: 25,
+        hanzi: "古",
+        hv: "Cổ",
+        lucthu: "Hội ý",
+        parts: ["十 (Thập - mười)", "口 (Khẩu - miệng)"],
+        keywords: ["thập", "10", "mười", "khẩu", "lời nói", "đời", "cũ", "十", "口"],
+        analysis: "Chữ Thập (十) trên bộ Khẩu (口). Lời nói qua 10 đời trở thành chuyện cũ.",
+        essay: "Chữ 古 gồm bộ 十 (thập) phía trên và 口 (khẩu) phía dưới. Lời nói qua 10 đời trở thành chuyện cũ.",
+        poem: ""
+      },
+      {
+        id: 26,
+        hanzi: "章",
+        hv: "Chương",
+        lucthu: "Hội ý",
+        parts: ["立 (Lập)", "曰 (Viết)", "十 (Thập)"],
+        keywords: ["lập", "viết", "thập", "đập", "chương", "立", "曰", "十"],
+        analysis: "Chữ Lập 立 đập chữ Viết 曰, chữ Viết 曰 đập chữ Thập 十. Kết hợp chữ Lập (立), Viết (曰) và Thập (十) tạo thành chương sách.",
+        essay: "Chữ lập 立 đập chữ viết 曰, chữ viết 曰 đập chữ thập 十.",
+        poem: ""
+      },
+      // 5 chữ phân tích bằng thơ (27 - 31)
+      {
+        id: 27,
+        hanzi: "德",
+        hv: "Đức",
+        lucthu: "Hội ý",
+        parts: ["彳 (Xích)", "十 (Thập)", "罒/目 (Tứ/Mục)", "一 (Nhất)", "心 (Tâm)"],
+        keywords: ["xích", "trích", "thập", "tứ", "mục", "nhất", "tâm", "彳", "十", "四", "目", "一", "心"],
+        analysis: "Ghép từ Xích (彳), Thập (十), Mục (目/四), Nhất (一), Tâm (心). Tu dưỡng đạo đức.",
+        essay: "德 Đức: Chim trích (彳) mà đậu cành tre,\nThập trên (十) tứ dưới (四) nhất (一) đè chữ tâm (心).",
+        poem: "Chim trích (彳) mà đậu cành tre,\nThập trên (十) tứ dưới (四) nhất (一) đè chữ tâm (心)."
+      },
+      {
+        id: 28,
+        hanzi: "孝",
+        hv: "Hiếu",
+        lucthu: "Hội ý",
+        parts: ["耂 (nửa chữ Lão 老 = 土 + 丿)", "子 (Tử - con)"],
+        keywords: ["lão", "tử", "thổ", "đất", "sào", "con", "cha mẹ", "hiếu", "老", "耂", "土", "丿", "子"],
+        analysis: "Nửa chữ Lão (老) trên chữ Tử (子). Con cái phụng dưỡng, cõng cha mẹ già.",
+        essay: "Đất này là đất bùn ao 土,\nAi cắm cây sào sao lại chẳng ngay 丿.\nCon ai mà đứng ở đây 子,\nĐứng thì chẳng đứng, vịn ngay vào sào.\nPhận làm con 子 cháu thì phải biết HIẾU thảo với những người già 耂 (老), người lớn tuổi.",
+        poem: "Đất này là đất bùn ao (土),\nAi cắm cây sào sao lại chẳng ngay (丿).\nCon ai mà đứng ở đây (子),\nĐứng thì chẳng đứng, vịn ngay vào sào."
+      },
+      {
+        id: 29,
+        hanzi: "時",
+        hv: "Thời",
+        lucthu: "Hội ý",
+        parts: ["日 (Nhật - mặt trời)", "寺 (Tự - chùa = 土 Thổ + 寸 Thốn)"],
+        keywords: ["nhật", "mặt trời", "chùa", "tự", "thổ", "thốn", "thời gian", "日", "寺", "土", "寸"],
+        analysis: "Ghép từ Nhật (日), Thổ (土), Thốn (寸) — tức Nhật 日 + Tự 寺. Theo dõi bóng mặt trời để đo thời gian.",
+        essay: "時 thời: Mặt trời 日 đã xế về chùa 寺.",
+        poem: "Mặt trời (日) đã xế về chùa (寺)."
+      },
+      {
+        id: 30,
+        hanzi: "思",
+        hv: "Tư",
+        lucthu: "Hội ý",
+        parts: ["田 (Điền - ruộng)", "心 (Tâm - lòng)"],
+        keywords: ["điền", "ruộng", "tâm", "trăng khuyết", "ba sao", "suy nghĩ", "田", "心"],
+        analysis: "Bộ Điền (田) trên bộ Tâm (心). Suy nghĩ, lo toan xuất phát từ tâm trí.",
+        essay: "思 tư: Ruộng 田 kia ai cất lên cao,\nNửa vầng trăng khuyết, ba sao giữa trời 心.",
+        poem: "Ruộng (田) kia ai cất lên cao,\nNửa vầng trăng khuyết, ba sao giữa trời (心)."
+      },
+      {
+        id: 31,
+        hanzi: "想",
+        hv: "Tưởng",
+        lucthu: "Hội ý",
+        parts: ["相 (Tương = 木 Mộc + 目 Mục)", "心 (Tâm - lòng)"],
+        keywords: ["tương", "mộc", "cây", "mục", "mắt", "tâm", "lòng", "tưởng tượng", "chờ mong", "相", "木", "目", "心"],
+        analysis: "Chữ Tương (相 = 木 + 目) trên bộ Tâm (心). Tưởng tượng, thương nhớ người phương xa.",
+        essay: "想 tưởng: Tựa cây (木) mỏi mắt (目) chờ mong,\nNgười nơi xa ấy trong lòng (心) có hay?",
+        poem: "Tựa cây (木) mỏi mắt (目) chờ mong,\nNgười nơi xa ấy trong lòng (心) có hay?"
+      }
+    ];
+
+    // =========================================================
+    // 2. COSMIC ANIMATED BACKGROUND
+    // =========================================================
+    (function initCosmos() {
+      const canvas = document.getElementById("cosmos");
+      const ctx = canvas.getContext("2d");
+      let w = (canvas.width = window.innerWidth);
+      let h = (canvas.height = window.innerHeight);
+
+      const stars = [];
+      const shootingStars = [];
+
+      function createStars() {
+        stars.length = 0;
+        for (let i = 0; i < 210; i++) {
+          stars.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: Math.random() * 1.6 + 0.3,
+            alpha: Math.random() * 0.8 + 0.2,
+            speed: Math.random() * 0.015 + 0.004,
+            phase: Math.random() * Math.PI * 2,
+            hue: Math.random() < 0.2 ? 200 : Math.random() < 0.35 ? 265 : 48
+          });
+        }
+      }
+
+      function spawnShootingStar() {
+        shootingStars.push({
+          x: Math.random() * w * 0.8 + w * 0.1,
+          y: Math.random() * h * 0.35,
+          vx: (Math.random() * 6 + 7) * (Math.random() < 0.5 ? 1 : -1),
+          vy: Math.random() * 4 + 3.5,
+          life: 1
+        });
+      }
+
+      createStars();
+      window.addEventListener("resize", () => {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+        createStars();
+      });
+
+      let frame = 0;
+      function animate() {
+        frame++;
+        ctx.fillStyle = "#050714";
+        ctx.fillRect(0, 0, w, h);
+
+        for (const s of stars) {
+          s.phase += s.speed;
+          const a = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(s.phase));
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = `hsla(${s.hue}, 85%, 90%, ${a * s.alpha})`;
+          ctx.fill();
+        }
+
+        if (frame % 260 === 0 && Math.random() < 0.75) spawnShootingStar();
+
+        for (let i = shootingStars.length - 1; i >= 0; i--) {
+          const st = shootingStars[i];
+          st.x += st.vx;
+          st.y += st.vy;
+          st.life -= 0.022;
+          if (st.life <= 0) { shootingStars.splice(i, 1); continue; }
+          const grad = ctx.createLinearGradient(st.x, st.y, st.x - st.vx * 8, st.y - st.vy * 8);
+          grad.addColorStop(0, `rgba(255,255,255,${st.life})`);
+          grad.addColorStop(1, "rgba(56,189,248,0)");
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.moveTo(st.x, st.y);
+          ctx.lineTo(st.x - st.vx * 8, st.y - st.vy * 8);
+          ctx.stroke();
+        }
+
+        requestAnimationFrame(animate);
+      }
+      animate();
+    })();
+
+    // =========================================================
+    // 3. STATE & HELPERS
+    // =========================================================
+    const STORAGE_KEY = "hanco1_cau3_phantich_v1";
+    let state = { learned: [], starred: [], bestScore: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if (saved && Array.isArray(saved.learned) && Array.isArray(saved.starred)) state = saved;
+    } catch (e) {}
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateStatsBar();
+    }
+
+    function isLearned(id) { return state.learned.includes(id); }
+    function isStarred(id) { return state.starred.includes(id); }
+    function toggleLearned(id) {
+      state.learned = isLearned(id) ? state.learned.filter(x => x !== id) : [...state.learned, id];
+      saveState();
+    }
+    function toggleStarred(id) {
+      state.starred = isStarred(id) ? state.starred.filter(x => x !== id) : [...state.starred, id];
+      saveState();
+    }
+    function addStarred(id) {
+      if (!isStarred(id)) { state.starred.push(id); saveState(); }
+    }
+
+    function updateStatsBar() {
+      document.getElementById("stat-learned").textContent = state.learned.length;
+      document.getElementById("stat-starred").textContent = state.starred.length;
+      document.getElementById("stat-best").textContent = state.bestScore !== null ? `${state.bestScore}/20` : "—";
+    }
+
+    function normalizeText(str) {
+      return (str || "").normalize("NFC").toLowerCase().trim().replace(/\s+/g, " ");
+    }
+
+    function removeDiacritics(str) {
+      return (str || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").toLowerCase();
+    }
+
+    function matchesHV(userInput, item) {
+      const u = normalizeText(userInput);
+      if (!u) return false;
+      const valid = [item.hv, ...(item.altHv || [])].map(normalizeText);
+      return valid.includes(u);
+    }
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function formatHanzi(item) {
+      return item.altHanzi ? `${item.hanzi}/${item.altHanzi}` : item.hanzi;
+    }
+
+    // =========================================================
+    // 4. TAB NAVIGATION
+    // =========================================================
+    window.switchTab = function(tabName) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+      document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + tabName));
+      if (tabName === "library") renderLibrary();
+      if (tabName === "flashcards") buildFlashcardDeck(false);
+      if (tabName === "quiz" && !quizState.current) loadNextQuiz();
+    };
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    // =========================================================
+    // 5. TAB 1: LIBRARY 31 + ESSAY SAMPLES
+    // =========================================================
+    let maskAnalysis = false;
+    let showAllEssays = false;
+    const openEssays = new Set();
+
+    function renderLibrary() {
+      const q = document.getElementById("lib-search").value.trim();
+      const qNorm = removeDiacritics(q);
+      const filter = document.getElementById("lib-filter").value;
+
+      const filtered = DATA.filter(item => {
+        if (filter === "hoiy" && item.lucthu !== "Hội ý") return false;
+        if (filter === "chisu" && item.lucthu !== "Chỉ sự") return false;
+        if (filter === "poem" && !item.poem) return false;
+        if (filter === "regular" && item.poem) return false;
+        if (filter === "learned" && !isLearned(item.id)) return false;
+        if (filter === "unlearned" && isLearned(item.id)) return false;
+        if (filter === "starred" && !isStarred(item.id)) return false;
+
+        if (q) {
+          return (
+            item.hanzi.includes(q) ||
+            (item.altHanzi && item.altHanzi.includes(q)) ||
+            String(item.id) === q ||
+            removeDiacritics(item.hv).includes(qNorm) ||
+            removeDiacritics(item.analysis).includes(qNorm) ||
+            removeDiacritics(item.essay).includes(qNorm) ||
+            removeDiacritics(item.parts.join(" ")).includes(qNorm)
+          );
+        }
+        return true;
+      });
+
+      document.getElementById("lib-count").textContent = `Hiển thị ${filtered.length} / ${DATA.length} chữ`;
+      const grid = document.getElementById("vocab-grid");
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">Không tìm thấy chữ nào phù hợp bộ lọc.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const learned = isLearned(item.id);
+        const starred = isStarred(item.id);
+        const essayVisible = showAllEssays || openEssays.has(item.id);
+        const ltCls = item.lucthu === "Chỉ sự" ? "badge-chisu" : "badge-hoiy";
+
+        return `
+          <div class="vocab-item ${learned ? "learned" : ""} ${starred ? "starred" : ""}">
+            <div>
+              <div class="vocab-head">
+                <div style="display:flex; align-items:center; gap:12px;">
+                  <div class="vocab-hanzi hanzi">${formatHanzi(item)}</div>
+                  <div>
+                    <div class="vocab-hv maskable ${maskAnalysis ? "masked" : ""}" onclick="this.classList.toggle('masked')">${item.hv}</div>
+                    <div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:4px;">
+                      <span class="badge ${ltCls} maskable ${maskAnalysis ? "masked" : ""}" onclick="this.classList.toggle('masked')">${item.lucthu}</span>
+                      ${item.poem ? `<span class="badge badge-poem">📜 Có thơ</span>` : ""}
+                    </div>
+                  </div>
+                </div>
+                <span style="font-size:0.78rem; color:var(--text-muted);">#${item.id}</span>
+              </div>
+
+              <div class="maskable ${maskAnalysis ? "masked" : ""}" onclick="this.classList.toggle('masked')">
+                <div class="part-chips">
+                  ${item.parts.map(p => `<span class="part-chip">${p}</span>`).join("")}
+                </div>
+                <div class="vocab-analysis">${item.analysis}</div>
+                ${item.poem ? `<div class="poem-box">${item.poem}</div>` : ""}
+              </div>
+
+              ${essayVisible ? `
+                <div class="essay-box">
+                  <strong style="color:#c4b5fd; display:block; margin-bottom:4px;">📄 Mẫu trình bày tự luận:</strong>${item.essay}
+                </div>
+              ` : ""}
+            </div>
+
+            <div class="vocab-actions">
+              <button class="icon-btn ${essayVisible ? "on-purple" : ""}" onclick="toggleEssay(${item.id})">
+                ${essayVisible ? "▲ Ẩn mẫu tự luận" : "📄 Xem mẫu tự luận"}
+              </button>
+              <div style="display:flex; gap:6px;">
+                <button class="icon-btn ${starred ? "on-gold" : ""}" onclick="libToggleStar(${item.id})">${starred ? "★ Cần ôn" : "☆ Đánh dấu"}</button>
+                <button class="icon-btn ${learned ? "on-green" : ""}" onclick="libToggleLearned(${item.id})">${learned ? "✓ Đã thuộc" : "○ Chưa thuộc"}</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    window.toggleEssay = id => {
+      if (openEssays.has(id)) openEssays.delete(id);
+      else openEssays.add(id);
+      renderLibrary();
+    };
+    window.libToggleStar = id => { toggleStarred(id); renderLibrary(); };
+    window.libToggleLearned = id => { toggleLearned(id); renderLibrary(); };
+
+    document.getElementById("lib-search").addEventListener("input", renderLibrary);
+    document.getElementById("lib-filter").addEventListener("change", renderLibrary);
+
+    document.getElementById("btn-toggle-mask").addEventListener("click", function() {
+      maskAnalysis = !maskAnalysis;
+      this.textContent = maskAnalysis ? "👁️ Hiện lại toàn bộ phân tích" : "👁️ Ẩn phân tích để tự nhẩm";
+      this.classList.toggle("btn-warn", maskAnalysis);
+      renderLibrary();
+    });
+
+    document.getElementById("btn-toggle-essays").addEventListener("click", function() {
+      showAllEssays = !showAllEssays;
+      this.textContent = showAllEssays ? "📄 Thu gọn mẫu tự luận" : "📄 Hiện hết mẫu tự luận";
+      this.classList.toggle("btn-primary", showAllEssays);
+      renderLibrary();
+    });
+
+    // =========================================================
+    // 6. TAB 2: POEMS & MNEMONICS
+    // =========================================================
+    function renderPoemsTab() {
+      const poemItems = DATA.filter(x => x.poem);
+      document.getElementById("poems-grid").innerHTML = poemItems.map(item => `
+        <div class="poem-feature-card">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div style="display:flex; align-items:center; gap:12px;">
+              <span class="hanzi" style="font-size:2.8rem; font-weight:700; color:#fff; text-shadow:0 0 18px rgba(244,114,182,0.5);">${item.hanzi}</span>
+              <div>
+                <div style="font-size:1.15rem; font-weight:700; color:var(--accent-gold);">${item.hv}</div>
+                <span class="badge badge-hoiy">${item.lucthu}</span>
+              </div>
+            </div>
+            <span style="color:var(--text-muted); font-size:0.82rem;">#${item.id}</span>
+          </div>
+          <div class="part-chips">${item.parts.map(p => `<span class="part-chip">${p}</span>`).join("")}</div>
+          <div class="poem-box" style="margin-top:0; font-size:0.93rem;">${item.poem}</div>
+          <div style="font-size:0.84rem; color:#cbd5e1;"><strong>Ý nghĩa:</strong> ${item.analysis}</div>
+        </div>
+      `).join("");
+    }
+
+    // =========================================================
+    // 7. TAB 3: FLASHCARDS 3D
+    // =========================================================
+    let fcDeck = DATA.slice();
+    let fcIndex = 0;
+
+    function buildFlashcardDeck(doShuffle = false) {
+      const mode = document.getElementById("fc-deck").value;
+      let list = DATA.slice();
+      if (mode === "poem") list = list.filter(x => x.poem);
+      else if (mode === "chisu") list = list.filter(x => x.lucthu === "Chỉ sự");
+      else if (mode === "unlearned") list = list.filter(x => !isLearned(x.id));
+      else if (mode === "starred") list = list.filter(x => isStarred(x.id));
+
+      if (doShuffle) list = shuffle(list);
+      fcDeck = list;
+      fcIndex = 0;
+      renderFlashcard();
+    }
+
+    function renderFlashcard() {
+      const cardEl = document.getElementById("fc-card");
+      cardEl.classList.remove("flipped");
+
+      if (!fcDeck.length) {
+        document.getElementById("fc-progress").textContent = "0 / 0";
+        document.getElementById("fc-hanzi").textContent = "✦";
+        document.getElementById("fc-front-tag").innerHTML = "";
+        document.getElementById("fc-hv").textContent = "Bộ thẻ trống";
+        document.getElementById("fc-parts").innerHTML = "";
+        document.getElementById("fc-essay").textContent = "Hãy chọn bộ thẻ khác ở menu phía trên.";
+        document.getElementById("fc-poem").style.display = "none";
+        return;
+      }
+
+      if (fcIndex < 0) fcIndex = fcDeck.length - 1;
+      if (fcIndex >= fcDeck.length) fcIndex = 0;
+
+      const item = fcDeck[fcIndex];
+      const ltCls = item.lucthu === "Chỉ sự" ? "badge-chisu" : "badge-hoiy";
+
+      document.getElementById("fc-progress").textContent = `Thẻ ${fcIndex + 1} / ${fcDeck.length}`;
+      document.getElementById("fc-front-id").textContent = `#${item.id}`;
+      document.getElementById("fc-front-tag").innerHTML = item.poem ? `<span class="badge badge-poem">📜 Phân tích bằng thơ</span>` : "";
+      document.getElementById("fc-hanzi").textContent = formatHanzi(item);
+
+      document.getElementById("fc-back-id").textContent = `#${item.id}`;
+      document.getElementById("fc-back-hanzi").textContent = formatHanzi(item);
+      document.getElementById("fc-badges").innerHTML = `
+        <span class="badge ${ltCls}">${item.lucthu}</span>
+        ${item.poem ? `<span class="badge badge-poem">📜 Thơ gợi nhớ</span>` : ""}
+      `;
+      document.getElementById("fc-hv").textContent = item.hv;
+      document.getElementById("fc-parts").innerHTML = item.parts.map(p => `<span class="part-chip">${p}</span>`).join("");
+      document.getElementById("fc-essay").textContent = item.essay;
+
+      const poemEl = document.getElementById("fc-poem");
+      if (item.poem) {
+        poemEl.style.display = "block";
+        poemEl.textContent = item.poem;
+      } else {
+        poemEl.style.display = "none";
+      }
+
+      document.getElementById("fc-star").textContent = isStarred(item.id) ? "★ Đã lưu Cần ôn" : "☆ Đánh dấu cần ôn";
+      document.getElementById("fc-learned").textContent = isLearned(item.id) ? "✓ Đã thuộc" : "○ Đánh dấu đã thuộc";
+    }
+
+    document.getElementById("fc-card").addEventListener("click", () => document.getElementById("fc-card").classList.toggle("flipped"));
+    document.getElementById("fc-deck").addEventListener("change", () => buildFlashcardDeck(false));
+    document.getElementById("fc-shuffle").addEventListener("click", () => buildFlashcardDeck(true));
+    document.getElementById("fc-prev").addEventListener("click", () => { fcIndex--; renderFlashcard(); });
+    document.getElementById("fc-next").addEventListener("click", () => { fcIndex++; renderFlashcard(); });
+    document.getElementById("fc-star").addEventListener("click", () => { if (fcDeck.length) { toggleStarred(fcDeck[fcIndex].id); renderFlashcard(); } });
+    document.getElementById("fc-learned").addEventListener("click", () => { if (fcDeck.length) { toggleLearned(fcDeck[fcIndex].id); fcIndex++; renderFlashcard(); } });
+
+    // =========================================================
+    // 8. TAB 4: QUIZ & COMPONENT GUESSING
+    // =========================================================
+    const quizState = { current: null, answered: false, streak: 0, correct: 0, total: 0 };
+
+    function getQuizPool() {
+      const scope = document.getElementById("quiz-scope").value;
+      let pool = DATA.slice();
+      if (scope === "poem") pool = pool.filter(x => x.poem);
+      else if (scope === "starred") pool = pool.filter(x => isStarred(x.id));
+      else if (scope === "unlearned") pool = pool.filter(x => !isLearned(x.id));
+      return pool.length ? pool : DATA.slice();
+    }
+
+    function updateQuizScoreUI() {
+      document.getElementById("quiz-streak").textContent = quizState.streak;
+      document.getElementById("quiz-score").textContent = `${quizState.correct}/${quizState.total}`;
+    }
+
+    function loadNextQuiz() {
+      const mode = document.getElementById("quiz-mode").value;
+      const pool = getQuizPool();
+      const target = pool[Math.floor(Math.random() * pool.length)];
+
+      quizState.current = target;
+      quizState.answered = false;
+
+      const labelEl = document.getElementById("quiz-label");
+      const qEl = document.getElementById("quiz-question");
+      const extraEl = document.getElementById("quiz-extra");
+      const mcArea = document.getElementById("quiz-mc-area");
+      const typeArea = document.getElementById("quiz-type-area");
+      const fb = document.getElementById("quiz-feedback");
+      const nextBtn = document.getElementById("quiz-next-btn");
+
+      fb.className = "feedback-banner";
+      fb.innerHTML = "";
+      nextBtn.style.display = "none";
+      extraEl.textContent = "";
+      qEl.style.fontSize = "";
+
+      document.getElementById("quiz-star-cur").textContent = isStarred(target.id) ? "★ Đã có trong Cần ôn" : "★ Lưu chữ này vào Cần ôn";
+
+      if (mode === "type-hv") {
+        mcArea.style.display = "none";
+        typeArea.style.display = "block";
+        labelEl.textContent = `Đố gõ phiên âm Hán Việt (#${target.id} — ${target.lucthu}):`;
+        qEl.textContent = formatHanzi(target);
+        qEl.className = "quiz-question-big hanzi";
+        const inp = document.getElementById("quiz-type-input");
+        inp.value = "";
+        inp.disabled = false;
+        setTimeout(() => inp.focus(), 40);
+        return;
+      }
+
+      mcArea.style.display = "grid";
+      typeArea.style.display = "none";
+
+      const distractors = shuffle(DATA.filter(x => x.id !== target.id)).slice(0, 3);
+      const choices = shuffle([target, ...distractors]);
+      const keys = ["A", "B", "C", "D"];
+
+      if (mode === "mc-parts") {
+        labelEl.textContent = `Chọn tổ hợp bộ thủ / thành phần cấu tạo đúng của chữ Hán này (#${target.id}):`;
+        qEl.textContent = formatHanzi(target);
+        qEl.className = "quiz-question-big hanzi";
+        extraEl.textContent = `Loại Lục thư: ${target.lucthu}`;
+        mcArea.innerHTML = choices.map((c, idx) => `
+          <button class="opt-btn" data-id="${c.id}">
+            <span class="opt-key">${keys[idx]}</span>
+            <span>${c.parts.join(" + ")}</span>
+          </button>
+        `).join("");
+      } else if (mode === "mc-exp-hz") {
+        labelEl.textContent = target.poem
+          ? `Đố thơ Lục thư — Câu thơ này dùng để phân tích chữ Hán nào?`
+          : `Đố cấu tạo Lục thư (${target.lucthu}) — Đây là chữ Hán nào?`;
+        // Mask exact target Hanzi inside clue text so user really thinks
+        const rawClue = target.poem || target.analysis;
+        const safeClue = rawClue.replaceAll(target.hanzi, "【?】");
+        qEl.textContent = safeClue;
+        qEl.className = "quiz-question-big";
+        qEl.style.fontSize = "clamp(1.05rem, 2.2vw, 1.38rem)";
+        qEl.style.whiteSpace = "pre-line";
+        mcArea.innerHTML = choices.map((c, idx) => `
+          <button class="opt-btn" data-id="${c.id}">
+            <span class="opt-key">${keys[idx]}</span>
+            <span class="hanzi" style="font-size:1.75rem;">${formatHanzi(c)}</span>
+            <span style="font-size:0.88rem; color:#94a3b8;">(${c.hv})</span>
+          </button>
+        `).join("");
+      } else if (mode === "mc-hz-hv") {
+        labelEl.textContent = `Chọn Hán Việt và loại Lục thư đúng (#${target.id}):`;
+        qEl.textContent = formatHanzi(target);
+        qEl.className = "quiz-question-big hanzi";
+        mcArea.innerHTML = choices.map((c, idx) => `
+          <button class="opt-btn" data-id="${c.id}">
+            <span class="opt-key">${keys[idx]}</span>
+            <span><strong>${c.hv}</strong> — <span style="color:#cbd5e1;">${c.lucthu}</span></span>
+          </button>
+        `).join("");
+      }
+
+      mcArea.querySelectorAll(".opt-btn").forEach(btn => {
+        btn.addEventListener("click", () => handleMcChoice(btn, Number(btn.dataset.id)));
+      });
+    }
+
+    function handleMcChoice(clickedBtn, pickedId) {
+      if (quizState.answered) return;
+      quizState.answered = true;
+      quizState.total++;
+
+      const target = quizState.current;
+      const isOk = pickedId === target.id;
+      document.querySelectorAll("#quiz-mc-area .opt-btn").forEach(b => {
+        b.disabled = true;
+        if (Number(b.dataset.id) === target.id) b.classList.add("correct");
+      });
+
+      const fb = document.getElementById("quiz-feedback");
+      if (isOk) {
+        quizState.correct++;
+        quizState.streak++;
+        fb.className = "feedback-banner show ok";
+        fb.innerHTML = `<strong>✓ Chính xác!</strong> <span class="hanzi" style="font-size:1.2rem;">${formatHanzi(target)}</span> (<strong>${target.hv}</strong> — ${target.lucthu})<br><strong>Mẫu tự luận:</strong> ${target.essay.replace(/\n/g, "<br>")}`;
+      } else {
+        quizState.streak = 0;
+        clickedBtn.classList.add("wrong");
+        fb.className = "feedback-banner show bad";
+        fb.innerHTML = `<strong>✗ Chưa đúng!</strong> Đáp án: <span class="hanzi" style="font-size:1.2rem;">${formatHanzi(target)}</span> (<strong>${target.hv}</strong> — ${target.lucthu})<br><strong>Mẫu tự luận:</strong> ${target.essay.replace(/\n/g, "<br>")}`;
+      }
+
+      updateQuizScoreUI();
+      document.getElementById("quiz-next-btn").style.display = "inline-flex";
+    }
+
+    document.getElementById("quiz-type-form").addEventListener("submit", e => {
+      e.preventDefault();
+      if (quizState.answered) { loadNextQuiz(); return; }
+      const inp = document.getElementById("quiz-type-input");
+      const val = inp.value.trim();
+      if (!val) return;
+
+      quizState.answered = true;
+      quizState.total++;
+      inp.disabled = true;
+
+      const target = quizState.current;
+      const isOk = matchesHV(val, target);
+      const fb = document.getElementById("quiz-feedback");
+
+      if (isOk) {
+        quizState.correct++;
+        quizState.streak++;
+        fb.className = "feedback-banner show ok";
+        fb.innerHTML = `<strong>✓ Chuẩn xác!</strong> <span class="hanzi" style="font-size:1.2rem;">${formatHanzi(target)}</span> = <strong>${target.hv}</strong> (${target.lucthu})<br>${target.essay.replace(/\n/g, "<br>")}`;
+      } else {
+        quizState.streak = 0;
+        fb.className = "feedback-banner show bad";
+        fb.innerHTML = `<strong>✗ Chưa khớp!</strong> Đáp án đúng: <strong>${target.hv}</strong> (${target.lucthu})<br>${target.essay.replace(/\n/g, "<br>")}`;
+      }
+
+      updateQuizScoreUI();
+      document.getElementById("quiz-next-btn").style.display = "inline-flex";
+    });
+
+    document.getElementById("quiz-hint-btn").addEventListener("click", () => {
+      if (quizState.current) {
+        document.getElementById("quiz-extra").textContent = `💡 Gợi ý cấu tạo: ${quizState.current.parts.join(" + ")}`;
+      }
+    });
+
+    document.getElementById("quiz-star-cur").addEventListener("click", () => {
+      if (!quizState.current) return;
+      toggleStarred(quizState.current.id);
+      document.getElementById("quiz-star-cur").textContent = isStarred(quizState.current.id) ? "★ Đã có trong Cần ôn" : "★ Lưu chữ này vào Cần ôn";
+    });
+
+    document.getElementById("quiz-new").addEventListener("click", loadNextQuiz);
+    document.getElementById("quiz-next-btn").addEventListener("click", loadNextQuiz);
+    document.getElementById("quiz-mode").addEventListener("change", loadNextQuiz);
+    document.getElementById("quiz-scope").addEventListener("change", loadNextQuiz);
+
+    // =========================================================
+    // 9. TAB 5: MOCK EXAM (10 ESSAY QUESTIONS - 20 POINTS)
+    // =========================================================
+    let examItems = [];
+    let examSubmitted = false;
+    let examTimerId = null;
+    let examSecLeft = 1200;
+    let examScores = []; // [{ hvPts, ltPts, essayPts }]
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function stopExamTimer() {
+      if (examTimerId) { clearInterval(examTimerId); examTimerId = null; }
+    }
+
+    function startNewExam() {
+      stopExamTimer();
+      examSubmitted = false;
+      examSecLeft = 20 * 60;
+
+      const mix = document.getElementById("exam-mix").value;
+      const poems = DATA.filter(x => x.poem);
+      const regulars = DATA.filter(x => !x.poem);
+
+      if (mix === "balanced") {
+        examItems = shuffle([...shuffle(regulars).slice(0, 8), ...shuffle(poems).slice(0, 2)]);
+      } else if (mix === "poems-first") {
+        examItems = shuffle([...poems, ...shuffle(regulars).slice(0, 5)]);
+      } else if (mix === "focus") {
+        const focus = DATA.filter(x => isStarred(x.id) || !isLearned(x.id));
+        if (focus.length >= 10) examItems = shuffle(focus).slice(0, 10);
+        else {
+          const rest = DATA.filter(x => !focus.some(f => f.id === x.id));
+          examItems = shuffle([...focus, ...shuffle(rest).slice(0, 10 - focus.length)]);
+        }
+      } else {
+        examItems = shuffle(DATA.slice()).slice(0, 10);
+      }
+
+      examScores = examItems.map(() => ({ hvPts: 0, ltPts: 0, essayPts: 0 }));
+
+      document.getElementById("exam-intro").style.display = "none";
+      document.getElementById("exam-active-area").style.display = "block";
+      document.getElementById("exam-result-box").style.display = "none";
+      document.getElementById("exam-filled").textContent = "0";
+      document.getElementById("exam-timer").textContent = formatTime(examSecLeft);
+      document.getElementById("btn-submit-exam").disabled = false;
+      document.getElementById("btn-submit-exam").textContent = "✓ Nộp bài & Chấm điểm";
+
+      const listEl = document.getElementById("exam-list");
+      listEl.innerHTML = examItems.map((item, idx) => `
+        <div class="exam-q-card" id="eq-card-${idx}">
+          <div class="exam-char-col">
+            <div style="font-size:0.78rem; color:var(--accent-cyan); font-weight:700; margin-bottom:4px;">Câu ${idx + 1} (2đ)</div>
+            <div class="exam-char-big hanzi">${formatHanzi(item)}</div>
+            ${item.poem ? `<div style="margin-top:6px;"><span class="badge badge-poem" style="font-size:0.68rem;">Gợi ý: Có thơ</span></div>` : ""}
+          </div>
+          <div>
+            <div class="exam-inputs-row">
+              <input type="text" id="eq-hv-${idx}" class="eq-track" placeholder="Phiên âm Hán Việt (0.5đ)..." autocomplete="off" />
+              <select id="eq-lt-${idx}" class="eq-track">
+                <option value="">-- Chọn loại Lục thư (0.5đ) --</option>
+                <option value="Hội ý">Hội ý</option>
+                <option value="Chỉ sự">Chỉ sự</option>
+                <option value="Tượng hình">Tượng hình</option>
+                <option value="Hình thanh">Hình thanh</option>
+                <option value="Chuyển chú">Chuyển chú</option>
+                <option value="Giả tá">Giả tá</option>
+              </select>
+            </div>
+            <textarea id="eq-essay-${idx}" class="eq-track" placeholder="Viết phân tích cấu tạo Lục thư tự luận hoặc câu thơ gợi nhớ (1.0đ)..."></textarea>
+            <div id="eq-review-${idx}" class="exam-review-box" style="display:none;"></div>
+          </div>
+        </div>
+      `).join("");
+
+      listEl.querySelectorAll(".eq-track").forEach(el => {
+        el.addEventListener("input", updateExamFilled);
+        el.addEventListener("change", updateExamFilled);
+      });
+
+      examTimerId = setInterval(() => {
+        examSecLeft--;
+        document.getElementById("exam-timer").textContent = formatTime(Math.max(0, examSecLeft));
+        if (examSecLeft <= 0) {
+          stopExamTimer();
+          gradeExam();
+        }
+      }, 1000);
+    }
+
+    function updateExamFilled() {
+      let count = 0;
+      for (let i = 0; i < examItems.length; i++) {
+        const hv = document.getElementById(`eq-hv-${i}`).value.trim();
+        const lt = document.getElementById(`eq-lt-${i}`).value;
+        const es = document.getElementById(`eq-essay-${i}`).value.trim();
+        if (hv || lt || es) count++;
+      }
+      document.getElementById("exam-filled").textContent = count;
+    }
+
+    // Estimate essay score (0, 0.5, or 1.0) using keyword coverage, then let user fine-tune if desired
+    function estimateEssayScore(text, item) {
+      const clean = normalizeText(text);
+      if (clean.length < 6) return 0;
+      const normNoDia = removeDiacritics(clean);
+      let hits = 0;
+      const seen = new Set();
+      item.keywords.forEach(kw => {
+        const kwNorm = removeDiacritics(kw);
+        if (!seen.has(kwNorm) && (clean.includes(kw.toLowerCase()) || normNoDia.includes(kwNorm))) {
+          seen.add(kwNorm);
+          hits++;
+        }
+      });
+      if (hits >= 3) return 1.0;
+      if (hits >= 1) return 0.5;
+      return 0;
+    }
+
+    function renderExamTotalHero() {
+      const total = examScores.reduce((acc, s) => acc + s.hvPts + s.ltPts + s.essayPts, 0);
+      const rounded = Number(total.toFixed(1));
+      const wrongIds = examItems
+        .filter((_, i) => (examScores[i].hvPts + examScores[i].ltPts + examScores[i].essayPts) < 2)
+        .map(x => x.id);
+
+      if (state.bestScore === null || rounded > state.bestScore) {
+        state.bestScore = rounded;
+        saveState();
+      }
+
+      const usedSec = 1200 - examSecLeft;
+      let comment = "Hãy xem kỹ đáp án tự luận mẫu và lưu các chữ chưa trọn điểm vào Cần ôn nhé!";
+      if (rounded >= 19) comment = "Quá xuất sắc! Bạn đã nắm chắc cấu tạo & cách trình bày tự luận Câu 3!";
+      else if (rounded >= 16) comment = "Rất tốt! Chỉ cần trau chuốt thêm vài ý phân tích là ăn trọn 20/20.";
+      else if (rounded >= 12) comment = "Khá vững phần cơ bản, hãy ôn thêm bộ thủ và 5 bài thơ gợi nhớ.";
+
+      const resBox = document.getElementById("exam-result-box");
+      resBox.style.display = "block";
+      resBox.innerHTML = `
+        <div style="font-size:0.88rem; color:var(--text-muted);">KẾT QUẢ BÀI THI THỬ CÂU 3 (10 CÂU × 2 ĐIỂM)</div>
+        <div class="big-score">${rounded} / 20 điểm</div>
+        <div style="margin:6px 0 12px; color:#e2e8f0;">${comment} (Thời gian: ${formatTime(usedSec)})</div>
+        <div style="font-size:0.82rem; color:var(--text-muted); margin-bottom:14px;">
+          Mẹo: Hệ thống tự chấm điểm dự kiến cho phần tự luận theo từ khóa. Bạn có thể bấm nút <strong>1.0đ / 0.5đ / 0đ</strong> dưới mỗi câu sau khi đối chiếu với đáp án mẫu!
+        </div>
+        <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px;">
+          ${wrongIds.length ? `<button class="btn btn-warn" id="btn-save-wrong">★ Lưu ${wrongIds.length} chữ chưa trọn điểm vào Cần ôn</button>` : ""}
+          <button class="btn btn-primary" onclick="startNewExam()">↻ Tạo đề thi mới</button>
+        </div>
+      `;
+
+      const saveBtn = document.getElementById("btn-save-wrong");
+      if (saveBtn) {
+        saveBtn.addEventListener("click", () => {
+          wrongIds.forEach(addStarred);
+          saveBtn.textContent = `✓ Đã lưu ${wrongIds.length} chữ vào Cần ôn`;
+          saveBtn.disabled = true;
+        });
+      }
+    }
+
+    function updateCardBorder(idx) {
+      const card = document.getElementById(`eq-card-${idx}`);
+      const pts = examScores[idx].hvPts + examScores[idx].ltPts + examScores[idx].essayPts;
+      card.classList.remove("graded-high", "graded-mid", "graded-low");
+      if (pts >= 1.5) card.classList.add("graded-high");
+      else if (pts >= 1.0) card.classList.add("graded-mid");
+      else card.classList.add("graded-low");
+    }
+
+    window.setSelfEssayScore = function(idx, pts) {
+      examScores[idx].essayPts = pts;
+      updateCardBorder(idx);
+      const bar = document.getElementById(`sg-bar-${idx}`);
+      bar.querySelectorAll(".sg-btn").forEach(b => {
+        b.classList.remove("active-ok", "active-mid", "active-no");
+        const val = Number(b.dataset.val);
+        if (val === pts) {
+          b.classList.add(pts === 1 ? "active-ok" : pts === 0.5 ? "active-mid" : "active-no");
+        }
+      });
+      const qTotal = examScores[idx].hvPts + examScores[idx].ltPts + examScores[idx].essayPts;
+      document.getElementById(`eq-pts-label-${idx}`).textContent = `${qTotal} / 2đ`;
+      renderExamTotalHero();
+    };
+
+    function gradeExam() {
+      if (examSubmitted) return;
+      examSubmitted = true;
+      stopExamTimer();
+
+      examItems.forEach((item, idx) => {
+        const hvEl = document.getElementById(`eq-hv-${idx}`);
+        const ltEl = document.getElementById(`eq-lt-${idx}`);
+        const esEl = document.getElementById(`eq-essay-${idx}`);
+        hvEl.disabled = ltEl.disabled = esEl.disabled = true;
+
+        const hvOk = matchesHV(hvEl.value, item);
+        const ltOk = ltEl.value === item.lucthu;
+        const esPts = estimateEssayScore(esEl.value, item);
+
+        examScores[idx] = {
+          hvPts: hvOk ? 0.5 : 0,
+          ltPts: ltOk ? 0.5 : 0,
+          essayPts: esPts
+        };
+
+        updateCardBorder(idx);
+        const qTotal = examScores[idx].hvPts + examScores[idx].ltPts + examScores[idx].essayPts;
+
+        const rev = document.getElementById(`eq-review-${idx}`);
+        rev.style.display = "block";
+        rev.innerHTML = `
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; margin-bottom:8px;">
+            <div>
+              <span style="color:${hvOk ? "var(--accent-green)" : "var(--accent-red)"}; font-weight:700;">
+                ${hvOk ? "✓ Hán Việt đúng (+0.5đ)" : `✗ Hán Việt đúng: ${item.hv} (0đ)`}
+              </span>
+              &nbsp;•&nbsp;
+              <span style="color:${ltOk ? "var(--accent-green)" : "var(--accent-red)"}; font-weight:700;">
+                ${ltOk ? "✓ Lục thư đúng (+0.5đ)" : `✗ Lục thư đúng: ${item.lucthu} (0đ)`}
+              </span>
+            </div>
+            <strong id="eq-pts-label-${idx}" style="color:var(--accent-gold);">${qTotal} / 2đ</strong>
+          </div>
+
+          <div style="color:#bae6fd; margin-bottom:6px;"><strong>Thành phần:</strong> ${item.parts.join(" + ")}</div>
+          <div style="color:#e9d5ff; white-space:pre-line;"><strong>📄 Đáp án mẫu tự luận:</strong>\n${item.essay}</div>
+
+          <div class="self-grade-bar" id="sg-bar-${idx}">
+            <span style="color:var(--text-muted);">Điểm phần tự luận (tự đối chiếu với mẫu):</span>
+            <button type="button" class="sg-btn ${esPts === 1 ? "active-ok" : ""}" data-val="1" onclick="setSelfEssayScore(${idx}, 1)">Đủ ý (+1.0đ)</button>
+            <button type="button" class="sg-btn ${esPts === 0.5 ? "active-mid" : ""}" data-val="0.5" onclick="setSelfEssayScore(${idx}, 0.5)">Thiếu ý (+0.5đ)</button>
+            <button type="button" class="sg-btn ${esPts === 0 ? "active-no" : ""}" data-val="0" onclick="setSelfEssayScore(${idx}, 0)">Chưa đạt (0đ)</button>
+          </div>
+        `;
+      });
+
+      document.getElementById("btn-submit-exam").disabled = true;
+      document.getElementById("btn-submit-exam").textContent = "Đã chấm bài";
+      renderExamTotalHero();
+      document.getElementById("exam-result-box").scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    document.getElementById("btn-start-exam").addEventListener("click", startNewExam);
+    document.getElementById("btn-submit-exam").addEventListener("click", gradeExam);
+
+    // =========================================================
+    // 10. KEYBOARD SHORTCUTS & RESET
+    // =========================================================
+    document.addEventListener("keydown", e => {
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+      if (document.getElementById("tab-flashcards").classList.contains("active")) {
+        if (e.code === "Space") { e.preventDefault(); document.getElementById("fc-card").classList.toggle("flipped"); }
+        if (e.code === "ArrowRight") { fcIndex++; renderFlashcard(); }
+        if (e.code === "ArrowLeft") { fcIndex--; renderFlashcard(); }
+        if (e.key === "1" && fcDeck.length) { toggleStarred(fcDeck[fcIndex].id); renderFlashcard(); }
+        if (e.key === "2" && fcDeck.length) { toggleLearned(fcDeck[fcIndex].id); fcIndex++; renderFlashcard(); }
+        return;
+      }
+
+      if (document.getElementById("tab-quiz").classList.contains("active")) {
+        if (e.key === "Enter" && quizState.answered) {
+          e.preventDefault();
+          loadNextQuiz();
+        }
+      }
+    });
+
+    document.getElementById("btn-reset-progress").addEventListener("click", () => {
+      if (confirm("Bạn có chắc muốn xóa toàn bộ tiến độ Đã thuộc, Cần ôn và Điểm cao nhất của Câu 3 không?")) {
+        state = { learned: [], starred: [], bestScore: null };
+        saveState();
+        renderLibrary();
+        alert("Đã đặt lại toàn bộ tiến độ!");
+      }
+    });
+
+    // Init
+    updateStatsBar();
+    renderLibrary();
+    renderPoemsTab();
+  </script>
+</body>
+</html>
